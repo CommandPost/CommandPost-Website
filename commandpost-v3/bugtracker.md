@@ -14,6 +14,11 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
+- [Toggle Color Correction is too slow (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3589)
+- [BM Color Panel — temperature and tint are causing a command flood (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3588)
+- [The new Reset color wheels actions require a clip to be explicitly selected (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3587)
+- [Cannot delete an active device (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3586)
+
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -21,6 +26,11 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
+
+- [Toggle Color Correction is too slow (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3589)
+- [BM Color Panel — temperature and tint are causing a command flood (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3588)
+- [The new Reset color wheels actions require a clip to be explicitly selected (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3587)
+- [Cannot delete an active device (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3586)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
