@@ -1,15 +1,9 @@
 # Release Notes
 
-!!!info TestFlight Beta History
-CommandPost v3 is currently in TestFlight beta across **Mac**, **iPhone**, **iPad**, **Apple Watch** and **Apple Vision Pro**. Join the [FCP Cafe Discord](https://ltnt.tv/discord) to request TestFlight access.
-
-For macOS automation and host application control, install the matching **CommandPost Helper** build via **Settings → Software Updates** or from the [CommandPost Helper](/commandpost-v3/helper/) page.
-!!!
-
-### CommandPost v3.1.3 (Build 8180)
+### CommandPost v3.1.3 (8180)
 
 **🎉 Released:**
-- Tuesday 1st December 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Tuesday 1st December 2026
 
 **🎉 New Features**
 - Added **Avid Artist Color (Euphonix MC Color)** native Ethernet support with 59 assignable controls, in-app **Set Up Controls** guided setup, per-unit learned maps, scrubbed setup recording export and Final Cut Pro starters (no EuControl or vendor driver required).
@@ -32,15 +26,12 @@ For macOS automation and host application control, install the matching **Comman
 - Enabled Adobe Photoshop 28.x typed panel confirmation across TestFlight builds and switched new Premiere Pro 27.x starters to English menu actions for markers and Add Edit.
 - Added Browser filter rating confirmation, Browser List wheel-scroll fallback, Camera LUT route logging and RAW popup settle retries in Final Cut Pro.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.3 (Build 8180)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8180)
-
 ---
 
-### CommandPost v3.1.3 (Build 8179)
+### CommandPost v3.1.3 (8179)
 
 **🎉 Released:**
-- Monday 30th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Monday 30th November 2026
 
 **🎉 New Features**
 - Added **Behringer BCF2000** support with read-only active preset inspection, motorised faders and encoder rings supporting **Follow**, **Stay** and **Off** modes plus **Pause Output**.
@@ -55,15 +46,12 @@ For macOS automation and host application control, install the matching **Comman
 **🐞 Bug Fixes**
 - Closed the Final Cut Pro Timeline Index column chooser automatically if a Notes column visibility change fails instead of leaving it open.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.3 (Build 8179)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8179)
-
 ---
 
-### CommandPost v3.1.3 (Build 8178)
+### CommandPost v3.1.3 (8178)
 
 **🎉 Released:**
-- Sunday 29th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Sunday 29th November 2026
 
 **🎉 New Features**
 - Added **Capture One 16.9.1+** integration with Exposure and adjustment dials, ratings, colour tags, next/previous image, key actions and default starter banks.
@@ -85,15 +73,12 @@ For macOS automation and host application control, install the matching **Comman
 - Fixed DaVinci Resolve **Set Clip Volume** and audio clip value writes, and added **Reset Clip** actions.
 - Prevented Workflow Extension **Notes** from overwriting a folder after an interrupted folder change.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.3 (Build 8178)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8178)
-
 ---
 
-### CommandPost v3.1.3 (Build 8177)
+### CommandPost v3.1.3 (8177)
 
 **🎉 Released:**
-- Saturday 28th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Saturday 28th November 2026
 
 **🎉 New Features**
 - Added **Choose Frame Size** with 33 searchable presets, custom dimensions and safe-area canvas preview for Final Cut Pro project and compound clip actions.
@@ -110,15 +95,12 @@ For macOS automation and host application control, install the matching **Comman
 **🐞 Bug Fixes**
 - Fixed dial overlay highlight sizing so positive and negative steps render the same circle size ([#3560](https://github.com/CommandPost/CommandPost/issues/3560)).
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.3 (Build 8177)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8177)
-
 ---
 
-### CommandPost v3.1.2 (Build 8176)
+### CommandPost v3.1.2 (8176)
 
 **🎉 Released:**
-- Friday 27th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Friday 27th November 2026
 
 **🔨 Improvements**
 - Improved **Avid Media Composer** panel connectivity (fixing 3.2.2 stuck on "Waiting for CommandPost") and introduced the hosted 3.3.0 Media Composer panel interface.
@@ -128,15 +110,12 @@ For macOS automation and host application control, install the matching **Comman
 - Updated the **Apple Watch** and **Apple Vision Pro** app icons to fit cleanly within their circular icon masks.
 - Improved UI responsiveness when sorting, filtering and inspecting profiles with many configured devices.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.2 (Build 8176)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.2-build-8176)
-
 ---
 
-### CommandPost v3.1.1 (Build 8175)
+### CommandPost v3.1.1 (8175)
 
 **🎉 Released:**
-- Friday 27th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Friday 27th November 2026
 
 **🎉 New Features**
 - Added **Fill Empty Controls** to populate unassigned controls on an existing device bank without overwriting custom assignments, labels or artwork.
@@ -147,15 +126,12 @@ For macOS automation and host application control, install the matching **Comman
 - Updated **DaVinci Resolve Studio**, **Adobe Premiere Pro** (3.2.1 with custom Creative Cloud plugin artwork) and **Avid Media Composer** (3.2.2) host panels.
 - Continued companion polish across iPhone, iPad, Apple Watch and Apple Vision Pro.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.1 (Build 8175)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.1-build-8175)
-
 ---
 
-### CommandPost v3.1.1 (Build 8174)
+### CommandPost v3.1.1 (8174)
 
 **🎉 Released:**
-- Friday 27th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Friday 27th November 2026
 
 **🎉 New Features**
 - Added **Replace Selected Title Text**, **List Command Editor Commands** and **Read Keyword Shortcut Assignments** for Final Cut Pro.
@@ -166,15 +142,12 @@ For macOS automation and host application control, install the matching **Comman
 - Improved **Activate Main Window** explicit edition targeting across Standard and Creator Studio Final Cut Pro.
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for 3.1.1 (8174).
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.1 (Build 8174)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.1-build-8174)
-
 ---
 
-### CommandPost v3.1.1 (Build 8173)
+### CommandPost v3.1.1 (8173)
 
 **🎉 Released:**
-- Friday 27th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Friday 27th November 2026
 
 **🎉 New Features**
 - Added **Korg nanoKONTROL2** CoreMIDI CC-mode discovery, scene reading and control mapping.
@@ -188,15 +161,12 @@ For macOS automation and host application control, install the matching **Comman
 - Added **Loupedeck CT** wheel swipe and side-screen double-tap gestures plus held-Fn base-bank fallback for wheel turns.
 - Improved **Logitech Craft** Crown connection status and turn/press reliability.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.1 (Build 8173)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.1-build-8173)
-
 ---
 
-### CommandPost v3.1.1 (Build 8172)
+### CommandPost v3.1.1 (8172)
 
 **🎉 Released:**
-- Thursday 26th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Thursday 26th November 2026
 
 **🎉 New Features**
 - Added **Add Default Layouts** preview in **Device Options** to inspect and apply starter layouts for supported applications alongside existing custom banks.
@@ -211,15 +181,12 @@ For macOS automation and host application control, install the matching **Comman
 **🐞 Bug Fixes**
 - Fixed an **Apple Watch** companion crash when delivering layouts from a paired iPhone.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.1 (Build 8172)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.1-build-8172)
-
 ---
 
-### CommandPost v3.1.0 (Build 8171)
+### CommandPost v3.1.0 (8171)
 
 **🎉 Released:**
-- Wednesday 25th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Watch, Apple Vision Pro)
+- Wednesday 25th November 2026
 
 **🎉 New Features**
 - Added **CommandPost for Apple Watch** (embedded in the iPhone and iPad build, requiring watchOS 11 or later), mirroring the paired iPhone's buttons and banks.
@@ -227,15 +194,12 @@ For macOS automation and host application control, install the matching **Comman
 **🔨 Improvements**
 - Simplified **Apple Vision Pro** pairing with **Copy Pairing Code** on Mac and **Paste** on Vision Pro (in addition to manual entry and saved QR code images).
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.0 (Build 8171)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.0-build-8171)
-
 ---
 
-### CommandPost v3.1.0 (Build 8170)
+### CommandPost v3.1.0 (8170)
 
 **🎉 Released:**
-- Tuesday 24th November 2026 (TestFlight: Mac, iPhone, iPad, Apple Vision Pro)
+- Tuesday 24th November 2026
 
 **🎉 New Features**
 - Launched **CommandPost for iPhone and iPad** and **CommandPost for Apple Vision Pro** as native remote control surface companions over the local network, with **Try the Sample** mode.
@@ -253,15 +217,12 @@ For macOS automation and host application control, install the matching **Comman
 - Moved profiles to a stable `Application Support/CommandPost/Profiles` folder with automatic migration from 3.0.0.
 - Added plain-English device connection failure reasons, the **CommandPost Helper Setup** checklist and expanded MCP tools (`layout_get`, `layout_apply`, `assignments_copy`, `loupedeck_profile_import`, `profile_delete`).
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.1.0 (Build 8170)](https://github.com/CommandPost/CommandPost/releases/tag/3.1.0-build-8170)
-
 ---
 
-### CommandPost v3.0.0 (Build 8169)
+### CommandPost v3.0.0 (8169)
 
 **🎉 Released:**
-- Friday 20th November 2026 (TestFlight: Mac)
+- Friday 20th November 2026
 
 **🎉 New Features**
 - Exposed Final Cut Pro **Workflow Extension** tools (**Pasteboard Buffer**, **Notes**, **FCPXML Editor** and **Batch Rename**) as 18 standalone actions usable from any button, automation or MCP client.
@@ -280,15 +241,12 @@ For macOS automation and host application control, install the matching **Comman
 - Fixed applying titles, generators, effects and transitions in Final Cut Pro 12.4 and 13.0, and fixed Browser Search in the Workflow Extension on Final Cut Pro 13.
 - Fixed **Razer** keypad connections on macOS 27.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.0.0 (Build 8169)](https://github.com/CommandPost/CommandPost/releases/tag/3.0.0-build-8169)
-
 ---
 
-### CommandPost v3.0.0 (Build 8168)
+### CommandPost v3.0.0 (8168)
 
 **🎉 Released:**
-- Thursday 19th November 2026 (TestFlight: Mac)
+- Thursday 19th November 2026
 
 **🎉 New Features**
 - Added macOS built-in application actions covering **Open** for 48 apps, menu commands for 25 apps and 82 **System Settings** panels.
@@ -297,15 +255,12 @@ For macOS automation and host application control, install the matching **Comman
 - Added global and per-app **Keyboard Shortcuts** with modifiers, new **Triggers** (time of day, interval, app launch, device connection, disk mount, displays, audio devices and power source) and **If**, **Otherwise** and **Wait Until** automation steps.
 - Added reviewed support for **Standard Final Cut Pro 13.0** and FCPXML 1.15.
 
-**⬇️ CommandPost Helper**
-- [CommandPost Helper 3.0.0 (Build 8168)](https://github.com/CommandPost/CommandPost/releases/tag/3.0.0-build-8168)
-
 ---
 
-### CommandPost v3.0.0 (Build 8167)
+### CommandPost v3.0.0 (8167)
 
 **🎉 Released:**
-- Thursday 19th November 2026 (TestFlight: Mac)
+- Thursday 19th November 2026
 
 **🎉 New Features**
 - Added initial support for **Final Cut Pro 13.0** (both Standard and Creator Studio editions), including 15 actions backed by Final Cut Pro 13's `fcptool` and keyless Share automation.
@@ -316,10 +271,10 @@ For macOS automation and host application control, install the matching **Comman
 
 ---
 
-### CommandPost v3.0.0 (Build 8166)
+### CommandPost v3.0.0 (8166)
 
 **🎉 Released:**
-- Wednesday 18th November 2026 (TestFlight: Mac)
+- Wednesday 18th November 2026
 
 **🎉 Initial TestFlight Release**
 - First public TestFlight release of **CommandPost v3**, a complete ground-up rewrite and redesign in Swift and SwiftUI for Apple silicon Macs.
