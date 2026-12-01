@@ -45,6 +45,7 @@ These control surfaces talk directly to CommandPost v3 without needing vendor ba
 | **Ulanzi** | D200X | USB HID (keys, dial, per-key artwork & display brightness) |
 | **Work Louder** | Micro Pad, Work Board, Loop Pad, Nano Pad | USB HID (VIA switch matrix and knobs) |
 | **Xencelabs** | Quick Keys | USB HID (shortcut keys, dial, OLED key labels & brightness) |
+| **Yamaha** | Yamaha CC1 (Direct USB) | Direct USB CDC-ACM serial (12 colour 72x72 LCD keys, 15 RGB LEDs, 4 encoders, jog wheel & 100 mm touch-gated motorised fader, no Yamaha Control Center required) |
 
 ---
 
@@ -56,7 +57,7 @@ These surfaces pair cleanly with CommandPost v3 using their supplied configurato
 | --- | --- | --- |
 | **Binepad** | BN003, BN006, BN009, BNK8, BNK9, BNK16 Wired, BNK16 Wireless, BNR1, CandyPad, KN01, knobX1, Pixie | 12 named models paired individually over USB using the VIA or Vial function-key layer |
 | **BRAIN MAGIC** | Orbital2 | Uses the Orbital2 Core profile exported from Device Options (Orbital Engine and Joystick modes) |
-| **Yamaha** | Yamaha CC1 | Supported via Yamaha Control Center hotkeys and via **Yamaha CC1 (Generic MIDI)** on virtual Port 2 |
+| **Yamaha** | Yamaha CC1 (Control Center / Generic MIDI) | Also supported via Yamaha Control Center hotkeys or **Yamaha CC1 (Generic MIDI)** on virtual Port 2 alongside the direct USB driver above |
 
 ---
 
