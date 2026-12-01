@@ -1,4 +1,3 @@
-- [Suggestion for color wheels (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3590)
 - [[Feature Request] DaVinci Resolve: Add action to open "Clip Attributes" (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3585)
 - [[Feature Request] DaVinci Resolve: Add action to trigger the "Stabilize" button in Video Inspector (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3584)
 - [Better Final Cut Pro Collaboration (November 24, 2026)](https://github.com/CommandPost/CommandPost/issues/3553)
