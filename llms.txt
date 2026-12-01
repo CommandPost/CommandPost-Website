@@ -14,7 +14,7 @@
 - [Troubleshooting](https://commandpost.fcp.cafe/commandpost-v3/troubleshooting.md): Coming soon!
 - [Wish List](https://commandpost.fcp.cafe/commandpost-v3/wishlist.md): This page is dedicated to keeping track of CommandPost feature requests, via our GitHub issues site.
 - [Bug Tracker](https://commandpost.fcp.cafe/commandpost-v3/bugtracker.md): This page is dedicated to keeping track of the latest CommandPost bugs and issues.
-- [Release Notes](https://commandpost.fcp.cafe/commandpost-v3/release-notes.md): 🎉 Released:
+- [Release Notes](https://commandpost.fcp.cafe/commandpost-v3/release-notes.md): CommandPost v3 is currently in TestFlight beta across Mac, iPhone, iPad, Apple Watch and Apple Vision Pro. Join the FCP Cafe Discord to request TestFlight access.
 - [Credits](https://commandpost.fcp.cafe/commandpost-v3/credits.md): CommandPost was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
 - [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v3/privacy.md): This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.
 
