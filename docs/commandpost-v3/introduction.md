@@ -1,5 +1,7 @@
 # CommandPost v3
 
+**The Swiss Army Knife for Hardcore Mac Nerds**
+
 !!!warning Currently on TestFlight!
 Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
@@ -8,19 +10,17 @@ However, we're still waiting for Apple to approve **CommandPost v3** for Mac. �
 Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joining TestFlight.
 !!!
 
-**The Swiss Army Knife for Post Production Professionals**
-
-**CommandPost v3** is a insanely powerful software platform that makes your post production and editing life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
+**CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
 [![](/static/commandpost-logo.jpg)]()
 
-This isn't some new vibe-coded... _thing_. It's grown over the last **decade**, based on feedback from industry professionals.
+This isn't some new vibe-coded... _thing_. It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
 
 It's been used for projects at **Netflix**, **Pixar** and the **BBC**. People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
-All of the 2024-2026 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by CommandPost v2. 🎚️
+All of the 2024-2026 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
 
 **CommandPost v3** has been written in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's.
 
