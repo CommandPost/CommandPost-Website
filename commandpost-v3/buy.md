@@ -1,9 +1,9 @@
 # Buy on Mac App Store
 
 !!!warning Currently on TestFlight!
-Apple has approved the CommandPost v3 iPhone/iPad/Watch app! 🥳
+Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
-We're currently waiting for Apple to approve **CommandPost v3** for Mac & Vision Pro. Stay tuned!
+However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭
 
 Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joining TestFlight.
 !!!
@@ -13,7 +13,7 @@ Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joi
 This single payment gives you access to the **Mac**, **iPhone**, **iPad**, **Apple Watch** and **Vision** Pro versions of CommandPost v3.
 
 !!!success
-[**Buy now** on the **Mac App Store**](https://apps.apple.com/us/app/commandpost/id6749635291)
+[**Buy now** on the **App Store**](https://apps.apple.com/us/app/commandpost/id6749635291)
 !!!
 
 Alternatively, you can download the open-source [CommandPost v2](/commandpost-v2/download/).

@@ -1,9 +1,9 @@
 # CommandPost v3
 
 !!!warning Currently on TestFlight!
-Apple has approved the CommandPost v3 iPhone/iPad/Watch app! 🥳
+Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
-We're currently waiting for Apple to approve **CommandPost v3** for Mac & Vision Pro. Stay tuned!
+However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭
 
 Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joining TestFlight.
 !!!
