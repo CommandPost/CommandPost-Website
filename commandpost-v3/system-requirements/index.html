@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849048251559">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849422974518">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>System Requirements</title>
     <meta name="title" content="System Requirements">
-    <meta name="description" content="CommandPost v3 on requires macOS Sequoia 15.6 or later.">
+    <meta name="description" content="Platform">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://commandpost.fcp.cafe/commandpost-v3/system-requirements/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://commandpost.fcp.cafe/commandpost-v3/system-requirements/">
     <meta property="og:title" content="System Requirements">
-    <meta property="og:description" content="CommandPost v3 on requires macOS Sequoia 15.6 or later.">
+    <meta property="og:description" content="Platform">
     <meta property="og:image" content="https://commandpost.fcp.cafe/static/thumbnail.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://commandpost.fcp.cafe/commandpost-v3/system-requirements/">
     <meta name="twitter:title" content="System Requirements">
-    <meta name="twitter:description" content="CommandPost v3 on requires macOS Sequoia 15.6 or later.">
+    <meta name="twitter:description" content="Platform">
     <meta name="twitter:image" content="https://commandpost.fcp.cafe/static/thumbnail.png">
     <meta name="twitter:image:alt" content="System Requirements">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849048251559" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849422974518" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849048251559" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849422974518" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849048251559" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849422974518" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
@@ -289,7 +289,145 @@
 
                 <!-- Page content  -->
 <h1 id="system-requirements">System Requirements</h1>
-<p><strong>CommandPost v3</strong> on requires <strong>macOS Sequoia 15.6</strong> or later.</p>
+<h2 id="operating-systems--hardware">Operating Systems &amp; Hardware</h2>
+<retype-table copy-text="| Platform | Minimum Requirement | Notes |
+| --- | --- | --- |
+| **Mac** | **Apple silicon Mac** running **macOS Sequoia 15.6** or later | Native `arm64` app written in Swift and SwiftUI. Intel Macs are not supported. **macOS 26** or later is required for on-device **Ask Apple Intelligence** actions. |
+| **iPhone &amp; iPad** | **iOS 18.0** / **iPadOS 18.0** or later | Pairs with your Mac over your local network or cable. |
+| **Apple Watch** | **watchOS 11.0** or later | Installed alongside the iPhone companion app. |
+| **Apple Vision Pro** | **visionOS 26.0** or later | Connects over Wi-Fi or the Apple Vision Pro Developer Strap cable. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Platform</th>
+<th>Minimum Requirement</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mac</strong></td>
+<td><strong>Apple silicon Mac</strong> running <strong>macOS Sequoia 15.6</strong> or later</td>
+<td>Native <code translate="no" v-pre>arm64</code> app written in Swift and SwiftUI. Intel Macs are not supported. <strong>macOS 26</strong> or later is required for on-device <strong>Ask Apple Intelligence</strong> actions.</td>
+</tr>
+<tr>
+<td><strong>iPhone &amp; iPad</strong></td>
+<td><strong>iOS 18.0</strong> / <strong>iPadOS 18.0</strong> or later</td>
+<td>Pairs with your Mac over your local network or cable.</td>
+</tr>
+<tr>
+<td><strong>Apple Watch</strong></td>
+<td><strong>watchOS 11.0</strong> or later</td>
+<td>Installed alongside the iPhone companion app.</td>
+</tr>
+<tr>
+<td><strong>Apple Vision Pro</strong></td>
+<td><strong>visionOS 26.0</strong> or later</td>
+<td>Connects over Wi-Fi or the Apple Vision Pro Developer Strap cable.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<hr>
+<h2 id="commandpost-helper-optional">CommandPost Helper (Optional)</h2>
+<p><strong>CommandPost v3</strong> on the Mac App Store runs in Apple&#x27;s App Sandbox and works without any additional software for direct control surfaces, companion devices, MIDI, OSC, HTTP requests, file transforms and sandbox-safe Mac actions.</p>
+<p>To control other applications via macOS Accessibility, post keyboard or mouse input, run host scripts or read media sidecar files for Sony Timecode Repair, install the matching version of the signed and notarised <a href="../helper/">CommandPost Helper</a>.</p>
+<hr>
+<h2 id="supported-host-application-versions">Supported Host Application Versions</h2>
+<p>CommandPost v3 can trigger shortcuts, menu items and window actions in any macOS app. Deep integrations require at least these application versions:</p>
+<retype-table copy-text="| Application | Minimum Supported Version |
+| --- | --- |
+| **Final Cut Pro** (Standard &amp; Creator Studio) | 12.3 (`fcptool` actions require 13.0 or later) |
+| **Motion** (Standard &amp; Creator Studio) | 6.4 |
+| **Compressor** (Standard &amp; Creator Studio) | 5.4 |
+| **Logic Pro** | 13.0 |
+| **MainStage** | 4.3.1 |
+| **Pixelmator Pro** | 4.4 |
+| **Keynote, Pages &amp; Numbers** | 15.4 |
+| **DaVinci Resolve / DaVinci Resolve Studio** | 21.2 (Studio with External scripting set to Local for scripting &amp; Workflow Integration) |
+| **Adobe Premiere Pro** | 27.0.0 |
+| **Adobe Photoshop** | 28.0.0 |
+| **Adobe After Effects** | 27.0.0 |
+| **Adobe Lightroom Classic** | 16.0.1 _(Lightroom cloud is not supported)_ |
+| **Avid Media Composer** | 2023.8 |
+| **Capture One** | 16.9.1 |
+| **Jumper** | Build 3658 |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Application</th>
+<th>Minimum Supported Version</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Final Cut Pro</strong> (Standard &amp; Creator Studio)</td>
+<td>12.3 (<code translate="no" v-pre>fcptool</code> actions require 13.0 or later)</td>
+</tr>
+<tr>
+<td><strong>Motion</strong> (Standard &amp; Creator Studio)</td>
+<td>6.4</td>
+</tr>
+<tr>
+<td><strong>Compressor</strong> (Standard &amp; Creator Studio)</td>
+<td>5.4</td>
+</tr>
+<tr>
+<td><strong>Logic Pro</strong></td>
+<td>13.0</td>
+</tr>
+<tr>
+<td><strong>MainStage</strong></td>
+<td>4.3.1</td>
+</tr>
+<tr>
+<td><strong>Pixelmator Pro</strong></td>
+<td>4.4</td>
+</tr>
+<tr>
+<td><strong>Keynote, Pages &amp; Numbers</strong></td>
+<td>15.4</td>
+</tr>
+<tr>
+<td><strong>DaVinci Resolve / DaVinci Resolve Studio</strong></td>
+<td>21.2 (Studio with External scripting set to Local for scripting &amp; Workflow Integration)</td>
+</tr>
+<tr>
+<td><strong>Adobe Premiere Pro</strong></td>
+<td>27.0.0</td>
+</tr>
+<tr>
+<td><strong>Adobe Photoshop</strong></td>
+<td>28.0.0</td>
+</tr>
+<tr>
+<td><strong>Adobe After Effects</strong></td>
+<td>27.0.0</td>
+</tr>
+<tr>
+<td><strong>Adobe Lightroom Classic</strong></td>
+<td>16.0.1 <em>(Lightroom cloud is not supported)</em></td>
+</tr>
+<tr>
+<td><strong>Avid Media Composer</strong></td>
+<td>2023.8</td>
+</tr>
+<tr>
+<td><strong>Capture One</strong></td>
+<td>16.9.1</td>
+</tr>
+<tr>
+<td><strong>Jumper</strong></td>
+<td>Build 3658</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
+<p>See <a href="../integrations/">Integrations</a> for details on what each app supports and <a href="../control-surfaces/">Control Surfaces</a> for the full list of supported hardware.</p>
 <hr>
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"
@@ -331,10 +469,10 @@
                     </div>
             
                     <div class="w-1/2">
-                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../commandpost-v3/support/">
+                        <a class="px-5 py-4 -mx-px h-full flex items-center justify-end break-normal font-medium text-body-link border border-base-border hover:border-base-border-hover rounded-r-lg transition-colors duration-150 relative hover:z-5" href="../../commandpost-v3/control-surfaces/">
                             <span>
                                 <span class="block text-xs font-normal text-right text-base-text-muted">Next</span>
-                                <span class="block mt-1">Support</span>
+                                <span class="block mt-1">Control Surfaces</span>
                             </span>
                             <svg xmlns="http://www.w3.org/2000/svg" class="ml-3" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" overflow="visible"><path d="M19.92 12.38a1 1 0 00-.22-1.09l-7-7a.996.996 0 10-1.41 1.41l5.3 5.3H5c-.55 0-1 .45-1 1s.45 1 1 1h11.59l-5.29 5.29a.996.996 0 000 1.41c.19.2.44.3.7.3s.51-.1.71-.29l7-7c.09-.09.16-.21.21-.33z" /><path fill="none" d="M0 0h24v24H0z" /></svg>
                         </a>

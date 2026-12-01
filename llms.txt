@@ -6,7 +6,9 @@
 - [Buy on Mac App Store](https://commandpost.fcp.cafe/commandpost-v3/buy.md): Apple has approved the CommandPost v3 iPhone/iPad/Watch app! 🥳
 - [Download Helper](https://commandpost.fcp.cafe/commandpost-v3/helper.md): CommandPost Helper is an optional helper tool that gives Accessibility powers to CommandPost v3.
 - [Educational Pricing](https://commandpost.fcp.cafe/commandpost-v3/educational.md): Educational institutions can get a 50% discount when they purchase 20 or more copies through Apple School Manager.
-- [System Requirements](https://commandpost.fcp.cafe/commandpost-v3/system-requirements.md): CommandPost v3 on requires macOS Sequoia 15.6 or later.
+- [System Requirements](https://commandpost.fcp.cafe/commandpost-v3/system-requirements.md): Platform
+- [Control Surfaces](https://commandpost.fcp.cafe/commandpost-v3/control-surfaces.md): CommandPost v3 connects directly to a wide range of hardware control surfaces, standard Mac inputs, companion Apple devices and embedded host panels.
+- [Integrations](https://commandpost.fcp.cafe/commandpost-v3/integrations.md): CommandPost v3 can automate any macOS application through keyboard shortcuts, menu bar commands, window management and Accessibility controls, and ships with deep, purpose-built integrations for professional video, colour, audio, photo and post-production apps.
 - [Support](https://commandpost.fcp.cafe/commandpost-v3/support.md): The best place to get support is the FCP Cafe Discord.
 - [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v3/faq.md): Back in 2016, FCPX Hacks was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
 - [Troubleshooting](https://commandpost.fcp.cafe/commandpost-v3/troubleshooting.md): Coming soon!
