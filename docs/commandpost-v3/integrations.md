@@ -12,9 +12,9 @@ Main app features run inside the Mac App Store sandbox. Actions that control oth
 
 | Application | Minimum Version | What CommandPost v3 Supports |
 | --- | --- | --- |
-| **Final Cut Pro** (Standard & Creator Studio) | 12.3, 12.4, 13.0 and later | Embedded **Workflow Extension** panel, thousands of menu, command-set, Inspector, Colour, Timeline, Browser and Preference actions, `fcptool` CLI actions (13.0+), FCPXML file transforms, Sony Timecode Repair, Send Current Project (FCP 7 XML and OpenTimelineIO), Color Inspector automatic bank following, and tailored starter layouts. |
-| **DaVinci Resolve & Studio** | 21.2 or later | Embedded **Workflow Integration** panel, 224+ scripting actions (DaVinci Resolve Studio with External scripting set to Local), menu bar actions, controls, keyboard shortcuts, live state reads, OpenTimelineIO import/export options, and DaVinci Resolve starter layouts. |
-| **Adobe Premiere Pro** | 27.0.0 or later | Native **UXP panel**, menu bar actions, keyboard shortcuts, and **Send Current Project** from Final Cut Pro via FCP 7 XML or OpenTimelineIO. |
+| **Final Cut Pro** (Standard & Creator Studio) | 12.3, 12.4, 13.0 and later | Embedded **Workflow Extension** panel, thousands of menu, command-set, Inspector, Colour, Smart Trim, Timeline, Browser and Preference actions, `fcptool` CLI actions (13.0+), pure-Swift AAF audio export, FCPXML file transforms, Sony Timecode Repair, Send Current Project (FCP 7 XML and OpenTimelineIO), Color Inspector automatic bank following, and tailored starter layouts. |
+| **DaVinci Resolve & Studio** | 21.2 or later | Embedded **Workflow Integration** panel, 224+ scripting actions (DaVinci Resolve Studio with External scripting set to Local), menu bar actions, controls, keyboard shortcuts, Fusion step actions, live state reads, OpenTimelineIO import/export options, and DaVinci Resolve starter layouts. |
+| **Adobe Premiere Pro** | 27.0.0 or later | Native **UXP panel**, C++ Control Surface SDK transport bridge, menu bar actions, keyboard shortcuts, and **Send Current Project** from Final Cut Pro via FCP 7 XML or OpenTimelineIO. |
 | **Avid Media Composer** | 2023.8 or later | Native **AVPI panel**, live native command discovery and dispatch, 85 Panel SDK actions, and editing tools. |
 
 ---
@@ -54,6 +54,7 @@ CommandPost v3 ships with generated, localised menu bar inventories and starter 
 | **Jumper** (build 3658 or later) | 56 actions covering all 48 endpoints of Jumper's local API, including visual search, transcript search, people search, analysis, export and timeline conversion. |
 | **Knights of the Editing Table Spell Book** | 394+ built-in Spell Book commands plus discovery and triggering of your own custom Spell Book commands. |
 | **OpenTimelineIO** | Pure-Swift `.otio` read, write, validation and FCPXML conversion actions for exchanging timelines with Premiere Pro, DaVinci Resolve and other tools. |
+| **AAF Audio Export** | Pure-Swift Final Cut Pro FCPXML-to-AAF audio export (embedded PCM/WAV with handles or linked Broadcast Wave) for Pro Tools, DaVinci Resolve (Fairlight), Logic Pro and Adobe Audition. |
 
 ---
 
