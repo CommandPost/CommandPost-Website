@@ -1,5 +1,4 @@
+- [Suggestion for color wheels (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3590)
+- [[Feature Request] DaVinci Resolve: Add action to open "Clip Attributes" (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3585)
+- [[Feature Request] DaVinci Resolve: Add action to trigger the "Stabilize" button in Video Inspector (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3584)
 - [Better Final Cut Pro Collaboration (November 24, 2026)](https://github.com/CommandPost/CommandPost/issues/3553)
-- [Ulanzi Creative Deck Stream D200x (June 10, 2026)](https://github.com/CommandPost/CommandPost/issues/3520)
-- [Add support for Yamaha CC1 USB Controller (January 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3473)
-- [Add support for Binepad panels (October 4, 2024)](https://github.com/CommandPost/CommandPost/issues/3385)
-- [Add support for Orbital2 (February 25, 2021)](https://github.com/CommandPost/CommandPost/issues/2604)

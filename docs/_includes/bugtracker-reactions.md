@@ -1,0 +1,4 @@
+- [Toggle Color Correction is too slow (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3589)
+- [BM Color Panel — temperature and tint are causing a command flood (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3588)
+- [The new Reset color wheels actions require a clip to be explicitly selected (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3587)
+- [Cannot delete an active device (December 1, 2026)](https://github.com/CommandPost/CommandPost/issues/3586)
