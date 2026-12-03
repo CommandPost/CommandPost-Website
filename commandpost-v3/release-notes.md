@@ -1,5 +1,24 @@
 # Release Notes
 
+### CommandPost v3.1.3 (8182)
+
+**🎉 Released:**
+- Wednesday 2nd December 2026
+
+**🎉 New Features**
+- Added **DaVinci Resolve › Audio › Toggle Mute on Selected Audio Track** (also searchable as `Mute Selected Track`), reading whichever timeline clip(s) are currently selected via DaVinci Resolve Studio's Scripting API and toggling DaVinci Resolve's native **M (Mute)** button on those audio track(s) directly from the Edit page with no hardcoded track numbers ([#3598](https://github.com/CommandPost/CommandPost/issues/3598)).
+- Added a **Clear** toolbar button to the Activity window that clears displayed log entries while preserving replay guards, running automations, retained workflow runs and pending Language Model approvals ([#3597](https://github.com/CommandPost/CommandPost/issues/3597)).
+
+**🔨 Improvements**
+- Added `mute` and `unmute` search keywords to DaVinci Resolve **Turn Track On or Off** and **Toggle Track On or Off** ([#3598](https://github.com/CommandPost/CommandPost/issues/3598)).
+- Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8182), removing back-deployed 27.2 `Date` comparison symbols during remote pairing expiry checks.
+
+**🐞 Bug Fixes**
+- Fixed an immediate launch crash on earlier macOS 27.2 builds (such as Apple's review seed `26B5086k`) caused by Xcode 27.2 weak-linking Foundation's back-deployed `Date.<=` and `Date.>=` symbols across CommandPost, CommandPost Helper and companion apps, and added an archive validation guard to prevent regressions.
+- Fixed Final Cut Pro Effects browser application on large third-party effect libraries by retrying transient `kAXErrorCannotComplete` macOS Accessibility busy responses, skipping full linear grid scans on grids over 128 items, reading category sidebar rows via batched attributes without walking offscreen rows, and filtering post-search grid tiles directly by title ([#3597](https://github.com/CommandPost/CommandPost/issues/3597)).
+
+---
+
 ### CommandPost v3.1.3 (8181)
 
 **🎉 Released:**
