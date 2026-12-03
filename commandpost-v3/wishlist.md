@@ -14,8 +14,6 @@ We also keep track of the most popular feature requests, based on the amount of 
 
 Here's a list of the **30 most popular** CommandPost feature requests:
 
-- [[Feature Request] DaVinci Resolve: Add action to open "Clip Attributes" (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3585)
-- [[Feature Request] DaVinci Resolve: Add action to trigger the "Stabilize" button in Video Inspector (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3584)
 - [Better Final Cut Pro Collaboration (November 24, 2026)](https://github.com/CommandPost/CommandPost/issues/3553)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
@@ -26,8 +24,6 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 
 Here's a list of the **30 most recently added** CommandPost feature requests:
 
-- [[Feature Request] DaVinci Resolve: Add action to open "Clip Attributes" (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3585)
-- [[Feature Request] DaVinci Resolve: Add action to trigger the "Stabilize" button in Video Inspector (November 30, 2026)](https://github.com/CommandPost/CommandPost/issues/3584)
 - [Better Final Cut Pro Collaboration (November 24, 2026)](https://github.com/CommandPost/CommandPost/issues/3553)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).

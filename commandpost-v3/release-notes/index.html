@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849643436292">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.849647153504">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.849643436292" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.849647153504" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849643436292" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.849647153504" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849643436292" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.849647153504" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
@@ -289,6 +289,73 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="commandpost-v313-8185">CommandPost v3.1.3 (8185)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Thursday 3rd December 2026</li>
+<li>External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8185" class="outbound" target="_blank"><span>Matching Mac Helper for 8185</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features</strong></p>
+<ul>
+<li>Added 525 actions for <strong>Toon Boom Harmony</strong> and 469 for <strong>Toon Boom Storyboard Pro</strong>. Install the bridge from the app’s section in CommandPost Settings, restart the Toon Boom app and try assigning a Harmony drawing command or a Storyboard Pro panel command to a button.</li>
+<li>Six of the Storyboard Pro actions are under <strong>Conformation</strong>. Round-trip a copy of a storyboard edit through Final Cut Pro using FCPXML 1.13 to 1.15, or through Premiere Pro, DaVinci Resolve or Media Composer using OpenTimelineIO. These file actions run without the Helper and can carry panel IDs, shot IDs and captions back into Storyboard Pro.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements</strong></p>
+<ul>
+<li>Updated the iPhone, iPad and Apple Vision Pro app icons. On a companion, try switching banks, triggering a Toon Boom action and checking the result in Activity on the Mac.</li>
+<li><strong>Final Cut Pro Smart Trim</strong> now checks the source in and out points after each trim. <strong>Window Layout Snapshots</strong> now capture the selected library or event when saving a Libraries sidebar layout.</li>
+<li>Improved import of large CommandPost 2 Stream Deck layouts, including layouts with empty buttons and custom artwork (<a href="https://github.com/CommandPost/CommandPost/issues/3603" class="outbound" target="_blank"><span>#3603</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+<li>To retest assignment editing on an existing layout, try <strong>Copy Assignment</strong>, <strong>Paste Assignment</strong> and <strong>Remove from All Applications</strong>, then drag a tile to reorder the Control List (<a href="https://github.com/CommandPost/CommandPost/issues/3565" class="outbound" target="_blank"><span>#3565</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes</strong></p>
+<ul>
+<li>Fixed MIDI devices failing to connect when CoreMIDI takes longer to start. The <strong>Avid (Digidesign) Command|8</strong> now enables its faders as soon as the unit answers, without needing a button press or fader touch first.</li>
+<li>Fixed <strong>Find Paired Dial</strong> on the <strong>Ulanzi D100H</strong> returning before Bluetooth had finished looking up connected devices. Pair the dial in <strong>System Settings › Bluetooth</strong>, allow CommandPost Bluetooth access and try <strong>Find Paired Dial</strong> again.</li>
+</ul>
+<hr>
+<h3 id="commandpost-v313-8184">CommandPost v3.1.3 (8184)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Thursday 3rd December 2026</li>
+<li>External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8184" class="outbound" target="_blank"><span>Matching Mac Helper for 8184</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features</strong></p>
+<ul>
+<li>Added <strong>Final Cut Pro › Browser › Close Library by Name</strong>. If two open libraries have the same name, choose the one you want using its reference from <strong>List Open Libraries</strong>. CommandPost checks the name in the File menu before closing the library and confirms it has left the sidebar.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements</strong></p>
+<ul>
+<li><strong>Restore Window Layout Snapshot</strong> now restores Final Cut Pro’s Browser sidebar mode. In Libraries mode it also restores the List or Filmstrip view, clip filter and search text.</li>
+<li>Selecting a <strong>Lightroom Classic Develop</strong> tool now checks which tool Lightroom actually selected. Try switching between Crop, Masking and Point Color from an assigned bank.</li>
+<li>Updated <strong>Keyboard Shortcuts</strong> setup on macOS 27.3 to point to <strong>System Settings › Privacy &amp; Security › System &amp; App Protection Override</strong>. If the permission still appears to be missing after you grant it, choose <strong>Retry Helper Setup</strong> or relaunch CommandPost Helper (<a href="https://github.com/CommandPost/CommandPost/issues/3591" class="outbound" target="_blank"><span>#3591</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+</ul>
+<hr>
+<h3 id="commandpost-v313-8183">CommandPost v3.1.3 (8183)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Thursday 3rd December 2026</li>
+<li>External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. <a href="https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8183" class="outbound" target="_blank"><span>Matching Mac Helper for 8183</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a></li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features</strong></p>
+<ul>
+<li>Added <strong>Marker Toolbox</strong> to import, annotate and export Final Cut Pro markers, and <strong>Metaburner</strong> to turn timeline metadata into burn-ins inside a compound clip. <strong>Footage Sync</strong> aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.</li>
+<li>Added actions to inspect Motion project files, convert legacy Final Cut Pro 7 <code translate="no" v-pre>.fcp</code> projects to XML or OpenTimelineIO, inspect and transform Final Cut Pro libraries, and send a Mac library to Final Cut Pro for iPad.</li>
+<li>Added <strong>Ask Google Antigravity</strong> through CommandPost Helper and <strong>Ask Gemini with an API Key</strong>. The Gemini key in <strong>Settings › Language Model API Keys</strong> also works in Marker Toolbox.</li>
+<li>Import a CommandPost 2 <code translate="no" v-pre>.cpStreamDeck</code> layout from <strong>Device Options</strong>, or select individual starter banks when adding default or application layouts (<a href="https://github.com/CommandPost/CommandPost/issues/3603" class="outbound" target="_blank"><span>#3603</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, <a href="https://github.com/CommandPost/CommandPost/issues/3600" class="outbound" target="_blank"><span>#3600</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements</strong></p>
+<ul>
+<li>Moving the playhead in a 500-clip Final Cut Pro 13 timeline took about one second in testing, down from five. Added <strong>Commit Multicam</strong> and improved marker navigation on large timelines.</li>
+<li>Enabled 12 more <strong>DaVinci Resolve Fusion</strong> actions, including jumping to the render range’s start or end and toggling motion blur. Supported Resolve toggles show a tick on your control surface when active, so you can see whether <strong>Linked Selection</strong> is on while playback is stopped (<a href="https://github.com/CommandPost/CommandPost/issues/3599" class="outbound" target="_blank"><span>#3599</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+<li>Added bank cycling from a knob and per-bank LED colours on <strong>Loupedeck CT</strong>, and made shortcuts work with non-Latin keyboard layouts (<a href="https://github.com/CommandPost/CommandPost/issues/3602" class="outbound" target="_blank"><span>#3602</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+<li>The <strong>Avid Media Composer</strong> panel now keeps the same <code translate="no" v-pre>1.0.0</code> portal installed as CommandPost updates its panel interface.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes</strong></p>
+<ul>
+<li>Fixed <strong>Shuttle Playback</strong> continuing on an endless ring after you move another control, and the <strong>Logitech MX Creative Keypad</strong> display going blank while another app is in front (<a href="https://github.com/CommandPost/CommandPost/issues/3601" class="outbound" target="_blank"><span>#3601</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, <a href="https://github.com/CommandPost/CommandPost/issues/3604" class="outbound" target="_blank"><span>#3604</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>).</li>
+<li>Fixed <strong>Send Current Project</strong> timeline import in DaVinci Resolve and sequence naming in Premiere Pro. Lightroom Classic <strong>Quick Develop</strong> resets now wait for the setting to reset before returning to Library.</li>
+</ul>
+<hr>
 <h3 id="commandpost-v313-8182">CommandPost v3.1.3 (8182)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
