@@ -1,5 +1,67 @@
 # Release Notes
 
+### CommandPost v3.1.3 (8185)
+
+**🎉 Released:**
+- Thursday 3rd December 2026
+- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8185](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8185)
+
+**🎉 New Features**
+- Added 525 actions for **Toon Boom Harmony** and 469 for **Toon Boom Storyboard Pro**. Install the bridge from the app’s section in CommandPost Settings, restart the Toon Boom app and try assigning a Harmony drawing command or a Storyboard Pro panel command to a button.
+- Six of the Storyboard Pro actions are under **Conformation**. Round-trip a copy of a storyboard edit through Final Cut Pro using FCPXML 1.13 to 1.15, or through Premiere Pro, DaVinci Resolve or Media Composer using OpenTimelineIO. These file actions run without the Helper and can carry panel IDs, shot IDs and captions back into Storyboard Pro.
+
+**🔨 Improvements**
+- Updated the iPhone, iPad and Apple Vision Pro app icons. On a companion, try switching banks, triggering a Toon Boom action and checking the result in Activity on the Mac.
+- **Final Cut Pro Smart Trim** now checks the source in and out points after each trim. **Window Layout Snapshots** now capture the selected library or event when saving a Libraries sidebar layout.
+- Improved import of large CommandPost 2 Stream Deck layouts, including layouts with empty buttons and custom artwork ([#3603](https://github.com/CommandPost/CommandPost/issues/3603)).
+- To retest assignment editing on an existing layout, try **Copy Assignment**, **Paste Assignment** and **Remove from All Applications**, then drag a tile to reorder the Control List ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)).
+
+**🐞 Bug Fixes**
+- Fixed MIDI devices failing to connect when CoreMIDI takes longer to start. The **Avid (Digidesign) Command\|8** now enables its faders as soon as the unit answers, without needing a button press or fader touch first.
+- Fixed **Find Paired Dial** on the **Ulanzi D100H** returning before Bluetooth had finished looking up connected devices. Pair the dial in **System Settings › Bluetooth**, allow CommandPost Bluetooth access and try **Find Paired Dial** again.
+
+---
+
+### CommandPost v3.1.3 (8184)
+
+**🎉 Released:**
+- Thursday 3rd December 2026
+- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8184](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8184)
+
+**🎉 New Features**
+- Added **Final Cut Pro › Browser › Close Library by Name**. If two open libraries have the same name, choose the one you want using its reference from **List Open Libraries**. CommandPost checks the name in the File menu before closing the library and confirms it has left the sidebar.
+
+**🔨 Improvements**
+- **Restore Window Layout Snapshot** now restores Final Cut Pro’s Browser sidebar mode. In Libraries mode it also restores the List or Filmstrip view, clip filter and search text.
+- Selecting a **Lightroom Classic Develop** tool now checks which tool Lightroom actually selected. Try switching between Crop, Masking and Point Color from an assigned bank.
+- Updated **Keyboard Shortcuts** setup on macOS 27.3 to point to **System Settings › Privacy & Security › System & App Protection Override**. If the permission still appears to be missing after you grant it, choose **Retry Helper Setup** or relaunch CommandPost Helper ([#3591](https://github.com/CommandPost/CommandPost/issues/3591)).
+
+---
+
+### CommandPost v3.1.3 (8183)
+
+**🎉 Released:**
+- Thursday 3rd December 2026
+- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8183](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8183)
+
+**🎉 New Features**
+- Added **Marker Toolbox** to import, annotate and export Final Cut Pro markers, and **Metaburner** to turn timeline metadata into burn-ins inside a compound clip. **Footage Sync** aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.
+- Added actions to inspect Motion project files, convert legacy Final Cut Pro 7 `.fcp` projects to XML or OpenTimelineIO, inspect and transform Final Cut Pro libraries, and send a Mac library to Final Cut Pro for iPad.
+- Added **Ask Google Antigravity** through CommandPost Helper and **Ask Gemini with an API Key**. The Gemini key in **Settings › Language Model API Keys** also works in Marker Toolbox.
+- Import a CommandPost 2 `.cpStreamDeck` layout from **Device Options**, or select individual starter banks when adding default or application layouts ([#3603](https://github.com/CommandPost/CommandPost/issues/3603), [#3600](https://github.com/CommandPost/CommandPost/issues/3600)).
+
+**🔨 Improvements**
+- Moving the playhead in a 500-clip Final Cut Pro 13 timeline took about one second in testing, down from five. Added **Commit Multicam** and improved marker navigation on large timelines.
+- Enabled 12 more **DaVinci Resolve Fusion** actions, including jumping to the render range’s start or end and toggling motion blur. Supported Resolve toggles show a tick on your control surface when active, so you can see whether **Linked Selection** is on while playback is stopped ([#3599](https://github.com/CommandPost/CommandPost/issues/3599)).
+- Added bank cycling from a knob and per-bank LED colours on **Loupedeck CT**, and made shortcuts work with non-Latin keyboard layouts ([#3602](https://github.com/CommandPost/CommandPost/issues/3602)).
+- The **Avid Media Composer** panel now keeps the same `1.0.0` portal installed as CommandPost updates its panel interface.
+
+**🐞 Bug Fixes**
+- Fixed **Shuttle Playback** continuing on an endless ring after you move another control, and the **Logitech MX Creative Keypad** display going blank while another app is in front ([#3601](https://github.com/CommandPost/CommandPost/issues/3601), [#3604](https://github.com/CommandPost/CommandPost/issues/3604)).
+- Fixed **Send Current Project** timeline import in DaVinci Resolve and sequence naming in Premiere Pro. Lightroom Classic **Quick Develop** resets now wait for the setting to reset before returning to Library.
+
+---
+
 ### CommandPost v3.1.3 (8182)
 
 **🎉 Released:**
