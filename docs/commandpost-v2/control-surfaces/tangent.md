@@ -1,5 +1,15 @@
 # Tangent
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost offers native support of the entire range of Tangent's panels, including the Arc, Element, Wave & Wave2, Ripple, the Element-Vs iPad & Android app, and any future panels.
 
 element-Vs free (Android) and element-Vs sample (iPad) are the free version which allows you to try every feature of the app. The free version is fully featured so you get to use every aspect of the app, the only limitation being that you can only use it for a total of an hour in any day.

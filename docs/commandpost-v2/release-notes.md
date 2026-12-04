@@ -1,5 +1,15 @@
 # Release Notes
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 ### CommandPost 2.1.0
 
 **🎉 Released:**

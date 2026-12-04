@@ -1,5 +1,15 @@
 # Keyboard
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 The most common way of triggering actions in CommandPost is via shortcut keys on your keyboard.
 
 There are two types of shortcuts keys - "All Applications" shortcuts, and application specific shortcuts (currently limited to Final Cut Pro).

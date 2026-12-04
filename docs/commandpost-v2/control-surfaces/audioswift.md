@@ -1,5 +1,15 @@
 # AudioSwift
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 AudioSwift allows you to use your MacBook Pro Trackpad and Magic Trackpad as a control surface.
 
 It has several modes, so you can use it for sliders, buttons and two axis controls (such as for colour wheels).

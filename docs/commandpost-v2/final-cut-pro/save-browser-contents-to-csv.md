@@ -1,5 +1,15 @@
 # Save Browser Contents to CSV
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 This feature allows you to save the entire text contents of your Final Cut Pro **Browser** to a CSV file.
 
 You can access the **Save Browser Contents to CSV** function from the CommandPost Menubar:

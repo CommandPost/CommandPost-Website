@@ -1,6 +1,6 @@
 # Buy on Mac App Store
 
-!!!warning Currently on TestFlight!
+!!!tip Currently on TestFlight! 🚀
 Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
 However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭

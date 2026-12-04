@@ -1,5 +1,15 @@
 # Shot Data
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 !!!danger Danger
 This feature was removed in CommandPost v1.6.0.
 !!!
@@ -7,6 +17,8 @@ This feature was removed in CommandPost v1.6.0.
 ![](/static/shot-data-cover.png)
 
 ![](/static/Shot_Data_Toolbox.png){loading="lazy"}
+
+---
 
 ## Background
 

@@ -1,5 +1,15 @@
 # URL Handler
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost has a URL Handler which allows you to trigger CommandPost Commands & Actions via a simple URL address.
 
 For example, you can type any of the below into a browser to trigger a specific action:

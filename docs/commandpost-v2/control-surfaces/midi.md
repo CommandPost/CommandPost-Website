@@ -1,7 +1,16 @@
 # MIDI
 
-CommandPost can be triggered by any MIDI device.
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
 
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
+CommandPost can be triggered by any MIDI device.
 
 ![](../static/controlsurface-midi.png)
 

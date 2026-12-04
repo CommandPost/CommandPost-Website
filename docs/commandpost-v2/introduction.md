@@ -2,6 +2,14 @@
 
 # CommandPost
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
 **The Swiss Army Knife for Post Production Professionals**
 
 CommandPost is a [open source](https://github.com/CommandPost/CommandPost/blob/develop/LICENSE.md) macOS application that makes your post production and editing life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️

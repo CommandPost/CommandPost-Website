@@ -1,5 +1,15 @@
 # Resolve
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost allows full control over the [DaVinci Resolve Speed Editor](https://www.blackmagicdesign.com/media/release/20201109-02) and [DaVinci Resolve Editor Keyboard](https://www.blackmagicdesign.com/au/products/davinciresolve/keyboard).
 
 DaVinci Resolve will totally override CommandPost when running, even if DaVinci Resolve is just running in the background.

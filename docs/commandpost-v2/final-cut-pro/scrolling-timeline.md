@@ -1,5 +1,15 @@
 # Scrolling Timeline
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 **Default Shortcut: CONTROL+OPTION+COMMAND+W**
 
 As its been the number one request on [Richard Taylor’s Final Cut Pro X Top Requests Master List](http://fcpx.tv/top.html) since day one, we’ve finally added a Scrolling Timeline option to Final Cut Pro.

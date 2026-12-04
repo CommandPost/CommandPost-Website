@@ -1,5 +1,15 @@
 # Touch Bar
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 There's both a **Virtual Touch Bar**, which displays a Touch Bar on your computer screen, and the ability to add custom items to both the virtual and physical Touch Bar.
 
 You can enable both options by going to the **Touch Bar** preferences panel, via clicking the **Control Surfaces**, then **Touch Bar** option towards the bottom of the CommandPost menubar.

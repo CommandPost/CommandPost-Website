@@ -1,5 +1,17 @@
 # Frequently Asked Questions
 
+Below is some frequently asked questions about CommandPost v2.
+
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 ### Why is CommandPost no longer free?
 
 !!!tip

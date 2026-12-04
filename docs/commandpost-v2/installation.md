@@ -1,5 +1,13 @@
 # Installation
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
 You can download the latest release of CommandPost as an DMG package [here](/commandpost-v2/download/).
 
 Once downloaded, simply open the package by double-clicking it.

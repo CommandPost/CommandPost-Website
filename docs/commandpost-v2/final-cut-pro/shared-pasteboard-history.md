@@ -1,5 +1,15 @@
 # Shared Pasteboard
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 Shared Pasteboard is another tools that is only available when used with Final Cut Pro.
 
 It allows you to share reference to anything that you can natively copy and paste in Final Cut.
