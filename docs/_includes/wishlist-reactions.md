@@ -1,1 +1,2 @@
+- [Logitech G13 Feature requests (December 4, 2026)](https://github.com/CommandPost/CommandPost/issues/3605)
 - [Better Final Cut Pro Collaboration (November 24, 2026)](https://github.com/CommandPost/CommandPost/issues/3553)
