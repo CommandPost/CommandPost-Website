@@ -1,5 +1,15 @@
 # Command Line Tool
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost offers an optional Command Line Tool, that allows you to trigger any arbitrary Lua code via Apple's Terminal.
 
 The Command Line Tool uses [hs.ipc](https://dev.commandpost.io/api/hs/hs.ipc.html).

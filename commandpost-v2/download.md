@@ -1,8 +1,12 @@
 # Download
 
-CommandPost v2 is no longer actively maintained or supported.
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
 
 Thanks for a decade of support and adventures! 🥳
+!!!
 
 !!!tip
 **CommandPost v2 requires at least ONE paid LateNite application installed from the Mac App Store.**\

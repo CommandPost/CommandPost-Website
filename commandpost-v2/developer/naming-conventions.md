@@ -1,5 +1,15 @@
 # Naming Conventions
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 Both Lua and Objective-C portions of an extension/plugin should contain in-line documention of all of the functions they expose to users of the extension/plugin.
 
 The format for docstrings should follow the standard described below.

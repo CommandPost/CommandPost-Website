@@ -1,5 +1,15 @@
 # Support
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 You can get real-time support at the [official Discord CommandPost Community](https://ltnt.tv/discord).
 
 If you run into any bugs, crashes, or you have a feature request, you can post an issue [here](https://github.com/CommandPost/CommandPost/issues).

@@ -1,5 +1,15 @@
 # Razer
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost has support for a huge variety of Razer devices:
 
 - [Razer Stream Controller](https://www.razer.com/au-en/streaming-accessories/razer-stream-controller)

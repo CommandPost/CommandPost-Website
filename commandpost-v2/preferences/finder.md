@@ -1,5 +1,15 @@
 # Finder
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 The Finder section in CommandPost settings contains options to change the default behavior of the Finder regarding external drives, chimes, and pasteboard. With these settings, users can customize the way external drives behave within the Finder, set a chime sound when external power is connected, and manage the pasteboard history.
 
 ![](../static/prefs-finder.png)

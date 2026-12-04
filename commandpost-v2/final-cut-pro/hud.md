@@ -1,5 +1,15 @@
 # HUD
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 The HUD stands for **Heads Up Display** and provides a whole range of handy tools within Final Cut Pro.
 
 The default shortcut to activate it is **CONTROL+OPTION+COMMAND+A**.

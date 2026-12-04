@@ -1,5 +1,15 @@
 # Loupedeck
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 There are two ways to interact with Loupedeck devices in CommandPost - native/direct support, and via a Loupedeck Plugin.
 
 You can select between the various Loupedeck devices when you click the Control Surfaces menubar item:

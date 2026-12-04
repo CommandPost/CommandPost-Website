@@ -1,5 +1,15 @@
 # Snippets for Actions
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost allows you to create Lua code snippets, which appear as actions in CommandPost's Search Console.
 
 This means you can trigger a Snippet via a shortcut key or control surface button.

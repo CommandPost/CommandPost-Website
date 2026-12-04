@@ -1,5 +1,15 @@
 # General
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 The General settings pane of CommandPost is a section of the app's settings where you can configure various settings related to the app itself. These settings include options for controlling the app's behavior, appearance, and functionality.
 
 ![](../static/prefs-general.png)

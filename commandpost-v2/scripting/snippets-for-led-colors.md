@@ -1,5 +1,15 @@
 # Snippets for LED Colors
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 The Loupedeck and Razer Preferences panels have the ability to use Lua Snippets to set what color you want an LED button to use.
 
 The Snippet should return a [`hs.drawing.color`](../api-references/hammerspoon/hs.drawing.color/) object.

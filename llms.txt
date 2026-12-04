@@ -17,23 +17,24 @@
 - [Release Notes](https://commandpost.fcp.cafe/commandpost-v3/release-notes.md): 🎉 Released:
 - [Credits](https://commandpost.fcp.cafe/commandpost-v3/credits.md): CommandPost was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
 - [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v3/privacy.md): This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.
+- [Contribute](https://commandpost.fcp.cafe/commandpost-v3/contribute.md): The CommandPost website is entirely open source and hosted on GitHub.
 
 ## CommandPost v2
 
 - [CommandPost](https://commandpost.fcp.cafe/commandpost-v2/introduction.md): Workflow Enhancements for Creatives
-- [Sponsor CommandPost](https://commandpost.fcp.cafe/commandpost-v2/sponsor.md): CommandPost now requires at least ONE paid LateNite application installed from the Mac App Store. The cheapest options are ScriptStar, Fast Collections, Gyroflow Toolbox, LUT Robot, News Import, Recall Toolbox and Transfer Toolbox - all USD$9.99.
+- [Sponsor CommandPost](https://commandpost.fcp.cafe/commandpost-v2/sponsor.md): CommandPost v2 is no longer actively maintained or supported.
 - [Download](https://commandpost.fcp.cafe/commandpost-v2/download.md): CommandPost v2 is no longer actively maintained or supported.
-- [System Requirements](https://commandpost.fcp.cafe/commandpost-v2/system-requirements.md): CommandPost now requires at least ONE paid LateNite application installed from the Mac App Store. The cheapest options are ScriptStar, Fast Collections, Gyroflow Toolbox, LUT Robot, News Import, Recall Toolbox and Transfer Toolbox - all USD$9.99.
-- [Installation](https://commandpost.fcp.cafe/commandpost-v2/installation.md): You can download the latest release of CommandPost as an DMG package here.
-- [Uninstall](https://commandpost.fcp.cafe/commandpost-v2/uninstall.md): Inside the CommandPost DMG package is an uninstall application:
-- [Support](https://commandpost.fcp.cafe/commandpost-v2/support.md): You can get real-time support at the official Discord CommandPost Community.
-- [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v2/faq.md): CommandPost now requires at least ONE paid LateNite application installed from the Mac App Store. The cheapest options are ScriptStar, Fast Collections, Gyroflow Toolbox, LUT Robot, News Import, Recall Toolbox and Transfer Toolbox - all USD$9.99.
-- [Release Notes](https://commandpost.fcp.cafe/commandpost-v2/release-notes.md): 🎉 Released:
-- [Videos](https://commandpost.fcp.cafe/commandpost-v2/videos.md): Here's our favourite video from the community:
+- [System Requirements](https://commandpost.fcp.cafe/commandpost-v2/system-requirements.md): CommandPost v2 is no longer actively maintained or supported.
+- [Installation](https://commandpost.fcp.cafe/commandpost-v2/installation.md): CommandPost v2 is no longer actively maintained or supported.
+- [Uninstall](https://commandpost.fcp.cafe/commandpost-v2/uninstall.md): CommandPost v2 is no longer actively maintained or supported.
+- [Support](https://commandpost.fcp.cafe/commandpost-v2/support.md): CommandPost v2 is no longer actively maintained or supported.
+- [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v2/faq.md): Below is some frequently asked questions about CommandPost v2.
+- [Release Notes](https://commandpost.fcp.cafe/commandpost-v2/release-notes.md): CommandPost v2 is no longer actively maintained or supported.
+- [Videos](https://commandpost.fcp.cafe/commandpost-v2/videos.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Interface
 
-- [Debug Console](https://commandpost.fcp.cafe/commandpost-v2/interface/debug-console.md): Because CommandPost is powered by a huge collection of Lua scripts, the Debug Console is one of the most important places in CommandPost to track down bugs and issues.
+- [Debug Console](https://commandpost.fcp.cafe/commandpost-v2/interface/debug-console.md): CommandPost v2 is no longer actively maintained or supported.
 - [Menubar](https://commandpost.fcp.cafe/commandpost-v2/interface/menubar.md): The main interface for CommandPost is the menubar, which sits in your system’s menubar at the top right of the screen alongside other items such as the WiFi icon, Volume Control, Battery Information, Date & Time, and Spotlight.
 - [Prevent Mac from Sleeping](https://commandpost.fcp.cafe/commandpost-v2/interface/prevent-mac-from-sleeping.md): Much like the beloved MacOS app Caffeine, CommandPost provides an option to prevent your Mac from automatically going to sleep. This setting overrides your Battery setting in your System Preferences and keeps the display on indefinitely.
 - [Search Console](https://commandpost.fcp.cafe/commandpost-v2/interface/search-console.md): The Search Console is a name for the interface we use for selection actions in CommandPost. It's very similar to macOS Spotlight.
@@ -41,81 +42,81 @@
 
 ### Preferences
 
-- [General](https://commandpost.fcp.cafe/commandpost-v2/preferences/general.md): The General settings pane of CommandPost is a section of the app's settings where you can configure various settings related to the app itself. These settings include options for controlling the app's behavior, appearance, and functionality.
-- [Finder](https://commandpost.fcp.cafe/commandpost-v2/preferences/finder.md): The Finder section in CommandPost settings contains options to change the default behavior of the Finder regarding external drives, chimes, and pasteboard.
-- [Menubar](https://commandpost.fcp.cafe/commandpost-v2/preferences/menubar.md): This preferences panel allows you to customise the CommandPost menubar item.
-- [Notifications](https://commandpost.fcp.cafe/commandpost-v2/preferences/notifications.md): This preferences panel allows you to set up notifications for when a Final Cut Pro export is complete.
-- [Final Cut Pro](https://commandpost.fcp.cafe/commandpost-v2/preferences/final-cut-pro.md): This preferences panel allows you to change various Final Cut Pro preferences.
-- [After Effects](https://commandpost.fcp.cafe/commandpost-v2/preferences/after-effects.md): The After Effects Preferences panel allows you to scan for Effects.
-- [Scripting](https://commandpost.fcp.cafe/commandpost-v2/preferences/scripting.md): The Scripting preferences panel allows you to enable/disable Command Line Support & AppleScript support.
-- [Shortcuts](https://commandpost.fcp.cafe/commandpost-v2/preferences/shortcuts.md): CommandPost can allow you to trigger any shortcuts that you have in the macOS Shortcuts application.
-- [Plugins](https://commandpost.fcp.cafe/commandpost-v2/preferences/plugins.md): CommandPost is made up of many Lua-based plugins, all contained within the CommandPost application bundle. Plugins could contain, for example, an
-- [Settings](https://commandpost.fcp.cafe/commandpost-v2/preferences/settings.md): In a future release of CommandPost we will have a proper import/export feature for settings.
+- [General](https://commandpost.fcp.cafe/commandpost-v2/preferences/general.md): CommandPost v2 is no longer actively maintained or supported.
+- [Finder](https://commandpost.fcp.cafe/commandpost-v2/preferences/finder.md): CommandPost v2 is no longer actively maintained or supported.
+- [Menubar](https://commandpost.fcp.cafe/commandpost-v2/preferences/menubar.md): CommandPost v2 is no longer actively maintained or supported.
+- [Notifications](https://commandpost.fcp.cafe/commandpost-v2/preferences/notifications.md): CommandPost v2 is no longer actively maintained or supported.
+- [Final Cut Pro](https://commandpost.fcp.cafe/commandpost-v2/preferences/final-cut-pro.md): CommandPost v2 is no longer actively maintained or supported.
+- [After Effects](https://commandpost.fcp.cafe/commandpost-v2/preferences/after-effects.md): CommandPost v2 is no longer actively maintained or supported.
+- [Scripting](https://commandpost.fcp.cafe/commandpost-v2/preferences/scripting.md): CommandPost v2 is no longer actively maintained or supported.
+- [Shortcuts](https://commandpost.fcp.cafe/commandpost-v2/preferences/shortcuts.md): CommandPost v2 is no longer actively maintained or supported.
+- [Plugins](https://commandpost.fcp.cafe/commandpost-v2/preferences/plugins.md): CommandPost v2 is no longer actively maintained or supported.
+- [Settings](https://commandpost.fcp.cafe/commandpost-v2/preferences/settings.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Control Surfaces
 
-- [Keyboard](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/keyboard.md): The most common way of triggering actions in CommandPost is via shortcut keys on your keyboard.
-- [Touch Bar](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/touchbar.md): There's both a Virtual Touch Bar, which displays a Touch Bar on your computer screen, and the ability to add custom items to both the virtual and physical Touch Bar.
-- [Stream Deck](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/streamdeck.md): CommandPost currently supports the following Stream Deck devices:
-- [Resolve](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/resolve.md): CommandPost allows full control over the DaVinci Resolve Speed Editor and DaVinci Resolve Editor Keyboard.
-- [Monogram](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/monogram.md): CommandPost uses the official Monogram Creator API to allow users to control both legacy Palette modules and the latest Monogram modules, such as Orbiter.
-- [Tangent](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/tangent.md): CommandPost offers native support of the entire range of Tangent's panels, including the Arc, Element, Wave & Wave2, Ripple, the Element-Vs iPad & Android app, and any future panels.
-- [TourBox](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/tourbox.md): CommandPost has support for the original TourBox, TourBox Elite and TourBox Elite Plus.
-- [Razer](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/razer.md): CommandPost has support for a huge variety of Razer devices:
-- [MIDI](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/midi.md): CommandPost can be triggered by any MIDI device.
-- [Loupedeck](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/loupedeck.md): There are two ways to interact with Loupedeck devices in CommandPost - native/direct support, and via a Loupedeck Plugin.
-- [AudioSwift](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/audioswift.md): AudioSwift allows you to use your MacBook Pro Trackpad and Magic Trackpad as a control surface.
-- [Gamepad](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/gamepad.md): We are planning to add built-in Gamepad support in a future release.
+- [Keyboard](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/keyboard.md): CommandPost v2 is no longer actively maintained or supported.
+- [Touch Bar](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/touchbar.md): CommandPost v2 is no longer actively maintained or supported.
+- [Stream Deck](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/streamdeck.md): CommandPost v2 is no longer actively maintained or supported.
+- [Resolve](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/resolve.md): CommandPost v2 is no longer actively maintained or supported.
+- [Monogram](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/monogram.md): CommandPost v2 is no longer actively maintained or supported.
+- [Tangent](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/tangent.md): CommandPost v2 is no longer actively maintained or supported.
+- [TourBox](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/tourbox.md): CommandPost v2 is no longer actively maintained or supported.
+- [Razer](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/razer.md): CommandPost v2 is no longer actively maintained or supported.
+- [MIDI](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/midi.md): CommandPost v2 is no longer actively maintained or supported.
+- [Loupedeck](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/loupedeck.md): CommandPost v2 is no longer actively maintained or supported.
+- [AudioSwift](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/audioswift.md): CommandPost v2 is no longer actively maintained or supported.
+- [Gamepad](https://commandpost.fcp.cafe/commandpost-v2/control-surfaces/gamepad.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Toolbox
 
-- [Intro](https://commandpost.fcp.cafe/commandpost-v2/toolbox/intro.md): The toolbox is an evolving collection of handy utilities commissioned by members of the CommandPost community to do very specific tasks, generally related to XML processing.
-- [Notion](https://commandpost.fcp.cafe/commandpost-v2/toolbox/notion.md): This feature was removed in CommandPost v1.6.0.
-- [Titles](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles.md): This utility allows you update the titles within a FCPXML, based on new data from a CSV file. You can also Batch Process an entire folder. To do this, the FCPXML and CSV filenames need to be identical.
-- [Shot Data](https://commandpost.fcp.cafe/commandpost-v2/toolbox/shot-data.md): This feature was removed in CommandPost v1.6.0.
-- [Auto Sequence](https://commandpost.fcp.cafe/commandpost-v2/toolbox/auto-sequence.md): When you drag a Final Cut Pro Project to this Toolbox, we'll send a new Project back to Final Cut Pro with the clips sorted by timecode.
-- [Titles to Keywords](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles-to-keywords.md): CommandPost has as insanely powerful Toolbox called Titles to Keywords.
-- [Sony Timecode Repair](https://commandpost.fcp.cafe/commandpost-v2/toolbox/sony-timecode.md): Final Cut Pro currently doesn't correctly interpret timecode from certain Sony Cameras that are recording into an MP4 wrapper.
+- [Intro](https://commandpost.fcp.cafe/commandpost-v2/toolbox/intro.md): CommandPost v2 is no longer actively maintained or supported.
+- [Notion](https://commandpost.fcp.cafe/commandpost-v2/toolbox/notion.md): CommandPost v2 is no longer actively maintained or supported.
+- [Titles](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles.md): CommandPost v2 is no longer actively maintained or supported.
+- [Shot Data](https://commandpost.fcp.cafe/commandpost-v2/toolbox/shot-data.md): CommandPost v2 is no longer actively maintained or supported.
+- [Auto Sequence](https://commandpost.fcp.cafe/commandpost-v2/toolbox/auto-sequence.md): CommandPost v2 is no longer actively maintained or supported.
+- [Titles to Keywords](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles-to-keywords.md): CommandPost v2 is no longer actively maintained or supported.
+- [Sony Timecode Repair](https://commandpost.fcp.cafe/commandpost-v2/toolbox/sony-timecode.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Watch Folders
 
-- [FCPXML Watch Folder](https://commandpost.fcp.cafe/commandpost-v2/watch-folders/fcpxml.md): This feature allows you to recieve macOS notfications whenever a FCPXML file is added into any of the below watch folders.
-- [Media Watch Folder](https://commandpost.fcp.cafe/commandpost-v2/watch-folders/media.md): This feature allows you to recieve macOS notfications whenever supported files are added into any of the below watch folders.
+- [FCPXML Watch Folder](https://commandpost.fcp.cafe/commandpost-v2/watch-folders/fcpxml.md): CommandPost v2 is no longer actively maintained or supported.
+- [Media Watch Folder](https://commandpost.fcp.cafe/commandpost-v2/watch-folders/media.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Final Cut Pro
 
-- [Batch Export Active Timeline](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/batch-export-active-timeline.md): Batch Export Active Timeline is designed to work similar to exporting individual clips in Resolve for handing over graded clips for online editing. In
-- [HUD](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/hud.md): The HUD stands for Heads Up Display and provides a whole range of handy tools within Final Cut Pro.
-- [Local Pasteboard History](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/local-pasteboard-history.md): This feature is accessible from the CommandPost Menubar when Final Cut Pro is active:
-- [Save Browser Contents to CSV](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/save-browser-contents-to-csv.md): This feature allows you to save the entire text contents of your Final Cut Pro Browser to a CSV file.
-- [Save Timeline Index to CSV](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/save-timeline-index-to-csv.md): This feature allows you to save the entire text contents of your Timeline Index to a CSV file.
-- [Scrolling Timeline](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/scrolling-timeline.md): Default Shortcut: CONTROL+OPTION+COMMAND+W
-- [Shared Pasteboard](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/shared-pasteboard-history.md): Shared Pasteboard is another tools that is only available when used with Final Cut Pro.
-- [Viewer Overlay](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/viewer-overlay.md): The Viewer Overlay feature allows you to add overlays on top of Final Cut Pro's Viewer.
-- [Workflow Extension](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/workflow-extension.md): The CommandPost Workflow Extension allows CommandPost to control the Final Cut Pro playhead via the Workflow Extensions API.
+- [Batch Export Active Timeline](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/batch-export-active-timeline.md): CommandPost v2 is no longer actively maintained or supported.
+- [HUD](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/hud.md): CommandPost v2 is no longer actively maintained or supported.
+- [Local Pasteboard History](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/local-pasteboard-history.md): CommandPost v2 is no longer actively maintained or supported.
+- [Save Browser Contents to CSV](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/save-browser-contents-to-csv.md): CommandPost v2 is no longer actively maintained or supported.
+- [Save Timeline Index to CSV](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/save-timeline-index-to-csv.md): CommandPost v2 is no longer actively maintained or supported.
+- [Scrolling Timeline](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/scrolling-timeline.md): CommandPost v2 is no longer actively maintained or supported.
+- [Shared Pasteboard](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/shared-pasteboard-history.md): CommandPost v2 is no longer actively maintained or supported.
+- [Viewer Overlay](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/viewer-overlay.md): CommandPost v2 is no longer actively maintained or supported.
+- [Workflow Extension](https://commandpost.fcp.cafe/commandpost-v2/final-cut-pro/workflow-extension.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Scripting
 
-- [Snippets Library](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-library.md): This page contains a collection of useful Lua Snippets organised in alphabetical order.
-- [AppleScript](https://commandpost.fcp.cafe/commandpost-v2/scripting/applescript.md): CommandPost allows you to trigger any arbitrary Lua code via CommandPost's AppleScript interface.
-- [Command Line Tool](https://commandpost.fcp.cafe/commandpost-v2/scripting/command-line-interface.md): CommandPost offers an optional Command Line Tool, that allows you to trigger any arbitrary Lua code via Apple's Terminal.
-- [Snippets for Actions](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-actions.md): CommandPost allows you to create Lua code snippets, which appear as actions in CommandPost's Search Console.
-- [Snippets for Icons](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-icons.md): The Loupedeck & Stream Deck Preferences panels have the ability to use Lua Snippets to programatically generate icons for the panels with screens.
-- [Snippets for LED Colors](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-led-colors.md): The Loupedeck and Razer Preferences panels have the ability to use Lua Snippets to set what color you want an LED button to use.
-- [Snippets for LED Status](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-led-status.md): The DaVinci Resolve Control Surface panel has the ability to use Lua Snippets to set whether or not an LED is active.
-- [URL Handler](https://commandpost.fcp.cafe/commandpost-v2/scripting/url-handler.md): CommandPost has a URL Handler which allows you to trigger CommandPost Commands & Actions via a simple URL address.
+- [Snippets Library](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-library.md): CommandPost v2 is no longer actively maintained or supported.
+- [AppleScript](https://commandpost.fcp.cafe/commandpost-v2/scripting/applescript.md): CommandPost v2 is no longer actively maintained or supported.
+- [Command Line Tool](https://commandpost.fcp.cafe/commandpost-v2/scripting/command-line-interface.md): CommandPost v2 is no longer actively maintained or supported.
+- [Snippets for Actions](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-actions.md): CommandPost v2 is no longer actively maintained or supported.
+- [Snippets for Icons](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-icons.md): CommandPost v2 is no longer actively maintained or supported.
+- [Snippets for LED Colors](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-led-colors.md): CommandPost v2 is no longer actively maintained or supported.
+- [Snippets for LED Status](https://commandpost.fcp.cafe/commandpost-v2/scripting/snippets-for-led-status.md): CommandPost v2 is no longer actively maintained or supported.
+- [URL Handler](https://commandpost.fcp.cafe/commandpost-v2/scripting/url-handler.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### Developer
 
-- [Introduction](https://commandpost.fcp.cafe/commandpost-v2/developer/introduction.md): CommandPost is a free and open source Mac application that adds a mountain-load of new features to Apple’s Final Cut Pro. It originally started off as a little proof of concept project to make finding the browser playhead easier for Scott Simmons.
-- [Installation & Setup](https://commandpost.fcp.cafe/commandpost-v2/developer/installation-and-setup.md): If you're interested in modifying CommandPost-App (the Objective-C based "engine" that drives CommandPost), you can follow the instructions below to get setup.
-- [Naming Conventions](https://commandpost.fcp.cafe/commandpost-v2/developer/naming-conventions.md): Both Lua and Objective-C portions of an extension/plugin should contain in-line documention of all of the functions they expose to users of the extension/plugin.
-- [Memory Management](https://commandpost.fcp.cafe/commandpost-v2/developer/memory-management.md): Here's some useful links about Lua Memory Management:
-- [Lua Overview](https://commandpost.fcp.cafe/commandpost-v2/developer/lua-overview.md): What do DaVinci Resolve, Adobe Photoshop Lightroom, Angry Birds, Apache HTTP Server, Apache Traffic Server, the Firefox web browser, MediaWiki, and World of Warcraft all have in common?
-- [CommandPost-App](https://commandpost.fcp.cafe/commandpost-v2/developer/commandpost-app.md): CommandPost is made up of two seperate components:
-- [CommandPost](https://commandpost.fcp.cafe/commandpost-v2/developer/commandpost.md): CommandPost is made up of two seperate components:
-- [Plugin Overview](https://commandpost.fcp.cafe/commandpost-v2/developer/plugins.md): CommandPost has a very easy to use and powerful plugins functionality, and because Lua is quite a simple language to use, it's really easy to throw together your own CommandPost Plugins!
-- [Translation](https://commandpost.fcp.cafe/commandpost-v2/developer/translation.md): CommandPost has been designed with internationalisation in mind.
+- [Introduction](https://commandpost.fcp.cafe/commandpost-v2/developer/introduction.md): CommandPost v2 is no longer actively maintained or supported.
+- [Installation & Setup](https://commandpost.fcp.cafe/commandpost-v2/developer/installation-and-setup.md): CommandPost v2 is no longer actively maintained or supported.
+- [Naming Conventions](https://commandpost.fcp.cafe/commandpost-v2/developer/naming-conventions.md): CommandPost v2 is no longer actively maintained or supported.
+- [Memory Management](https://commandpost.fcp.cafe/commandpost-v2/developer/memory-management.md): CommandPost v2 is no longer actively maintained or supported.
+- [Lua Overview](https://commandpost.fcp.cafe/commandpost-v2/developer/lua-overview.md): CommandPost v2 is no longer actively maintained or supported.
+- [CommandPost-App](https://commandpost.fcp.cafe/commandpost-v2/developer/commandpost-app.md): CommandPost v2 is no longer actively maintained or supported.
+- [CommandPost](https://commandpost.fcp.cafe/commandpost-v2/developer/commandpost.md): CommandPost v2 is no longer actively maintained or supported.
+- [Plugin Overview](https://commandpost.fcp.cafe/commandpost-v2/developer/plugins.md): CommandPost v2 is no longer actively maintained or supported.
+- [Translation](https://commandpost.fcp.cafe/commandpost-v2/developer/translation.md): CommandPost v2 is no longer actively maintained or supported.
 
 ### API References
 
@@ -904,4 +905,3 @@
 - [plugins.zoom.application.manager](https://commandpost.fcp.cafe/commandpost-v2/api-references/plugins/plugins.zoom.application.manager.md): Registers Zoom with the Core Application Manager if installed.
 - [plugins.zoom.shortcuts](https://commandpost.fcp.cafe/commandpost-v2/api-references/plugins/plugins.zoom.shortcuts.md): Trigger Zoom Shortcuts
 - [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v2/privacy.md): By using our site and products, you consent to this privacy policy.
-- [Contribute](https://commandpost.fcp.cafe/commandpost-v2/contribute.md): The CommandPost website is entirely open source and hosted on GitHub.

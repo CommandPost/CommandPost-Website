@@ -1,5 +1,15 @@
 # Titles to Keywords
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost has as insanely powerful Toolbox called **Titles to Keywords**.
 
 You can read about how it's used in professional feature film workflows [here](https://fcp.co/final-cut-pro/2605-a-new-script-focused-feature-film-workflow-for-final-cut-pro).

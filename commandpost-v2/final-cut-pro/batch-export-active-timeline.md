@@ -1,5 +1,15 @@
 # Batch Export Active Timeline
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 Batch Export Active Timeline is designed to work similar to exporting individual clips in Resolve for handing over graded clips for online editing. In Final Cut Pro, you can always select multiple items on your Browser and batch export, however, batch exporting from timeline allows you to quickly apply the same treatment, either with Select All or with an adjustment layer, to any number of clips on your timeline while they can still be exported individually. This is especially useful for situations like applying a new watermark or an audio filter to hundreds of videos at once.
 
 Note that the way CommandPost achieves the batch export is by taking control of your computer's control, as you will be warned after triggering the batch export. Other than not being able to use your machine while batch exporting, you should note that CommandPost batch export clips by marking in and out points on your timeline for each clip you have selected. Which means that any adjustment layers, titles, secondary timeline clips will all have its own exported files, **BUT** as in a normal export, the layers will be mixed down and if the clip is below another opaque clip, the export will not show the clip underneath. Therefore it is suggested that you only select clips with edit points that reflects how you wanted your timeline to split, and any layers above it will still be mixed down even when they are not selected.

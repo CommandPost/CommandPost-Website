@@ -1,5 +1,15 @@
 # Translation
 
+!!!warning
+**CommandPost v2** is no longer actively maintained or supported.
+
+We suggest updating to [CommandPost v3](/commandpost-v3/introduction/).
+
+Thanks for a decade of support and adventures! 🥳
+!!!
+
+---
+
 CommandPost has been designed with internationalisation in mind.
 
 To translate CommandPost to another language visit [POeditor](https://poeditor.com/join/project/QWvOQlF1Sy).
