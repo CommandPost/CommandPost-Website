@@ -4,7 +4,6 @@
 
 **🎉 Released:**
 - Thursday 3rd December 2026
-- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8185](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8185)
 
 **🎉 New Features**
 - Added 525 actions for **Toon Boom Harmony** and 469 for **Toon Boom Storyboard Pro**. Install the bridge from the app’s section in CommandPost Settings, restart the Toon Boom app and try assigning a Harmony drawing command or a Storyboard Pro panel command to a button.
@@ -26,7 +25,6 @@
 
 **🎉 Released:**
 - Thursday 3rd December 2026
-- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8184](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8184)
 
 **🎉 New Features**
 - Added **Final Cut Pro › Browser › Close Library by Name**. If two open libraries have the same name, choose the one you want using its reference from **List Open Libraries**. CommandPost checks the name in the File menu before closing the library and confirms it has left the sidebar.
@@ -42,7 +40,6 @@
 
 **🎉 Released:**
 - Thursday 3rd December 2026
-- External testers could install this build on iPhone, iPad and Apple Vision Pro, with the Apple Watch app included on iPhone. At release, the Mac build was in internal testing and awaiting submission for external review. [Matching Mac Helper for 8183](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8183)
 
 **🎉 New Features**
 - Added **Marker Toolbox** to import, annotate and export Final Cut Pro markers, and **Metaburner** to turn timeline metadata into burn-ins inside a compound clip. **Footage Sync** aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.
