@@ -14,7 +14,7 @@
 - Updated the iPhone, iPad and Apple Vision Pro app icons. On a companion, try switching banks, triggering a Toon Boom action and checking the result in Activity on the Mac.
 - **Final Cut Pro Smart Trim** now checks the source in and out points after each trim. **Window Layout Snapshots** now capture the selected library or event when saving a Libraries sidebar layout.
 - Improved import of large CommandPost 2 Stream Deck layouts, including layouts with empty buttons and custom artwork ([#3603](https://github.com/CommandPost/CommandPost/issues/3603)). Thanks stopedog!
-- To retest assignment editing on an existing layout, try **Copy Assignment**, **Paste Assignment** and **Remove from All Applications**, then drag a tile to reorder the Control List ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)). Thanks funwithstuff!
+- To retest assignment editing on an existing layout, try **Copy Assignment**, **Paste Assignment** and **Remove from All Applications**, then drag a tile to reorder the Control List ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)). Thanks Iain Anderson!
 
 **🐞 Bug Fixes**
 - Fixed MIDI devices failing to connect when CoreMIDI takes longer to start. The **Avid (Digidesign) Command\|8** now enables its faders as soon as the unit answers, without needing a button press or fader touch first.
@@ -48,7 +48,7 @@
 - Added **Marker Toolbox** to import, annotate and export Final Cut Pro markers, and **Metaburner** to turn timeline metadata into burn-ins inside a compound clip. **Footage Sync** aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.
 - Added actions to inspect Motion project files, convert legacy Final Cut Pro 7 `.fcp` projects to XML or OpenTimelineIO, inspect and transform Final Cut Pro libraries, and send a Mac library to Final Cut Pro for iPad.
 - Added **Ask Google Antigravity** through CommandPost Helper and **Ask Gemini with an API Key**. The Gemini key in **Settings › Language Model API Keys** also works in Marker Toolbox.
-- Import a CommandPost 2 `.cpStreamDeck` layout from **Device Options**, or select individual starter banks when adding default or application layouts ([#3603](https://github.com/CommandPost/CommandPost/issues/3603), [#3600](https://github.com/CommandPost/CommandPost/issues/3600)). Thanks stopedog and funwithstuff!
+- Import a CommandPost 2 `.cpStreamDeck` layout from **Device Options**, or select individual starter banks when adding default or application layouts ([#3603](https://github.com/CommandPost/CommandPost/issues/3603), [#3600](https://github.com/CommandPost/CommandPost/issues/3600)). Thanks stopedog and Iain Anderson!
 
 **🔨 Improvements**
 - Moving the playhead in a 500-clip Final Cut Pro 13 timeline took about one second in testing, down from five. Added **Commit Multicam** and improved marker navigation on large timelines.
@@ -57,7 +57,7 @@
 - The **Avid Media Composer** panel now keeps the same `1.0.0` portal installed as CommandPost updates its panel interface.
 
 **🐞 Bug Fixes**
-- Fixed **Shuttle Playback** continuing on an endless ring after you move another control, and the **Logitech MX Creative Keypad** display going blank while another app is in front ([#3601](https://github.com/CommandPost/CommandPost/issues/3601), [#3604](https://github.com/CommandPost/CommandPost/issues/3604)). Thanks funwithstuff and jeetrc!
+- Fixed **Shuttle Playback** continuing on an endless ring after you move another control, and the **Logitech MX Creative Keypad** display going blank while another app is in front ([#3601](https://github.com/CommandPost/CommandPost/issues/3601), [#3604](https://github.com/CommandPost/CommandPost/issues/3604)). Thanks Iain Anderson and jeetrc!
 - Fixed **Send Current Project** timeline import in DaVinci Resolve and sequence naming in Premiere Pro. Lightroom Classic **Quick Develop** resets now wait for the setting to reset before returning to Library.
 
 ---
@@ -95,16 +95,16 @@
 
 **🔨 Improvements**
 - Completed **Razer** (`0x00`) and **Tangent Element** LED dimming across control surfaces.
-- Updated **Blackmagic Micro Color Panel** starter bindings with Jog, Play/Pause, Previous/Next Edit and Play Selection ([#3590](https://github.com/CommandPost/CommandPost/issues/3590)), finer tenth-step Color Adjustments ([#3592](https://github.com/CommandPost/CommandPost/issues/3592)), smooth coalescing **Temperature** and **Tint** scrubbers ([#3588](https://github.com/CommandPost/CommandPost/issues/3588)), ~340 ms **Toggle Color Correction** ([#3589](https://github.com/CommandPost/CommandPost/issues/3589)) and 0.2 s ring stillness ([#3593](https://github.com/CommandPost/CommandPost/issues/3593)). Thanks funwithstuff!
+- Updated **Blackmagic Micro Color Panel** starter bindings with Jog, Play/Pause, Previous/Next Edit and Play Selection ([#3590](https://github.com/CommandPost/CommandPost/issues/3590)), finer tenth-step Color Adjustments ([#3592](https://github.com/CommandPost/CommandPost/issues/3592)), smooth coalescing **Temperature** and **Tint** scrubbers ([#3588](https://github.com/CommandPost/CommandPost/issues/3588)), ~340 ms **Toggle Color Correction** ([#3589](https://github.com/CommandPost/CommandPost/issues/3589)) and 0.2 s ring stillness ([#3593](https://github.com/CommandPost/CommandPost/issues/3593)). Thanks Iain Anderson!
 - Added `fcptool` XML validation for OpenTimelineIO-to-FCPXML round-trips and completed live verification across DaVinci Resolve Studio 21.2.0.6, Adobe Lightroom Classic 16.0.1, all eight English Apple Creator Studio apps, Jumper, Yamaha CC1 and Korg nanoKONTROL2.
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8181).
 
 **🐞 Bug Fixes**
 - Fixed Helper updater recovery so stale or interrupted Helper update transactions no longer block permanently with `"A different Helper update is awaiting completion"`, bypassed cached Info.plist and trust lookups so manual Helper replacement in `/Applications` is picked up immediately on Check Now, and added clearer Gatekeeper approval guidance for quarantined downloads ([#3596](https://github.com/CommandPost/CommandPost/issues/3596)).
-- Allowed deleting an active device without stalling or failing ([#3586](https://github.com/CommandPost/CommandPost/issues/3586)). Thanks funwithstuff!
-- Fixed **Reset Color Wheels** actions to act on the clip under the playhead without requiring explicit selection first ([#3587](https://github.com/CommandPost/CommandPost/issues/3587)). Thanks funwithstuff!
-- Routed Final Cut Pro Audio Inspector volume adjustments through `AXValue` plus `AXConfirm` so live-playback volume rides do not pause playback ([#3575](https://github.com/CommandPost/CommandPost/issues/3575)), and fixed playhead-clip audio keyframe insertion when Browser rows are selected ([#3594](https://github.com/CommandPost/CommandPost/issues/3594)). Thanks funwithstuff!
-- Fixed **Adjust Output Volume** to carry sub-step turns cleanly on quantised CoreAudio devices ([#3595](https://github.com/CommandPost/CommandPost/issues/3595)). Thanks funwithstuff!
+- Allowed deleting an active device without stalling or failing ([#3586](https://github.com/CommandPost/CommandPost/issues/3586)). Thanks Iain Anderson!
+- Fixed **Reset Color Wheels** actions to act on the clip under the playhead without requiring explicit selection first ([#3587](https://github.com/CommandPost/CommandPost/issues/3587)). Thanks Iain Anderson!
+- Routed Final Cut Pro Audio Inspector volume adjustments through `AXValue` plus `AXConfirm` so live-playback volume rides do not pause playback ([#3575](https://github.com/CommandPost/CommandPost/issues/3575)), and fixed playhead-clip audio keyframe insertion when Browser rows are selected ([#3594](https://github.com/CommandPost/CommandPost/issues/3594)). Thanks Iain Anderson!
+- Fixed **Adjust Output Volume** to carry sub-step turns cleanly on quantised CoreAudio devices ([#3595](https://github.com/CommandPost/CommandPost/issues/3595)). Thanks Iain Anderson!
 - Fixed Final Cut Pro full-screen Space-transition settling and closed-menu pruning for nested custom Camera LUT folders in CommandPost Helper.
 
 ---
@@ -118,20 +118,20 @@
 - Added **Avid Artist Color (Euphonix MC Color)** native Ethernet support with 59 assignable controls, in-app **Set Up Controls** guided setup, per-unit learned maps, scrubbed setup recording export and Final Cut Pro starters (no EuControl or vendor driver required).
 - Added pure-Swift **OpenTimelineIO** (`.otio`) support, including FCPXML-to-OTIO conversion for four destination profiles, `.otio` cuts back to FCPXML, four `.otio` file actions, `.fcpxmld` watch folders, DaVinci Resolve OTIO import options and **Send as** (Automatic, Final Cut Pro 7 XML or OpenTimelineIO) in **Send Current Project to Adobe Premiere Pro**.
 - Added **Sony Timecode Repair** for zero-start Sony MP4 clips in FCPXML 1.13 to 1.15 using sidecar or MP4 metadata, available in **Send Current Project to DaVinci Resolve**, **Repair Sony Timecode in FCPXML File** and the FCP 7 XML and OpenTimelineIO converters.
-- Added **Shuttle Playback** on any knob, fader, shuttle ring, dial, jog wheel or trackball, with configurable centre stop zone, rate bands, step/hold/spring-back behaviour, fastest rate and reverse direction. Thanks funwithstuff!
+- Added **Shuttle Playback** on any knob, fader, shuttle ring, dial, jog wheel or trackball, with configurable centre stop zone, rate bands, step/hold/spring-back behaviour, fastest rate and reverse direction. Thanks Iain Anderson!
 - Added **Restore Default** in **Assignments For** and **Manage Banks** (and MCP `bank_restore_default`) to reset one application's starter bank with Undo without affecting other banks or apps.
-- Added **Make Layout**, **Copy All Applications Assignments** (with Undo) and **Remove Layout** in the **Layout** menu and MCP. Thanks funwithstuff!
+- Added **Make Layout**, **Copy All Applications Assignments** (with Undo) and **Remove Layout** in the **Layout** menu and MCP. Thanks Iain Anderson!
 - Added Final Cut Pro actions for Color Board aspect resets, Find and Replace Title Text buttons, Inspector section expand and collapse, Custom Speed direction/ripple/duration, **Reveal Timeline Playhead**, **List Timeline Clips at Time**, **Activate Secondary Display Window** and **Read Selected Workspace**.
 - Added **Reset Quick Develop** actions for Adobe Lightroom Classic Library.
 - Added an opt-in **Use over Bluetooth** diagnostic switch for Blackmagic Speed Editor, Bluetooth firmware and serial diagnostics for TourBox Elite, read-only HID++ lighting diagnostics for Logitech MX Creative Dialpad and duckyPad firmware range warnings.
 
 **🔨 Improvements**
-- Enforced strict **All Applications** scoping: once an application has a layout on a device, unassigned controls show blank rather than inheriting from All Applications, across Mac, iPhone, iPad, Apple Watch and Apple Vision Pro. Thanks funwithstuff!
-- Updated **Blackmagic Micro Color Panel** trackball axis mapping ([#3578](https://github.com/CommandPost/CommandPost/issues/3578)) and refreshed starter layouts (`Colour Wheels`, momentary `BYPASS`, `Comparison Viewer` on `H/LITE` and `Enhance Light and Colour` on `AUTO COLOR`, [#3567](https://github.com/CommandPost/CommandPost/issues/3567)). Thanks funwithstuff!
-- Improved **Two Actions, One Each Way** to run every earned step with bounded catch-up, optional **Accelerate fast turns** and diagonal trackball rolls ([#3579](https://github.com/CommandPost/CommandPost/issues/3579)). Thanks funwithstuff!
-- Paired dual-axis **Speed** pointer moves for diagonal motion on game controller sticks, Logitech G13, 3Dconnexion SpaceMouse and Monogram Orbiter ([#3569](https://github.com/CommandPost/CommandPost/issues/3569)). Thanks funwithstuff!
+- Enforced strict **All Applications** scoping: once an application has a layout on a device, unassigned controls show blank rather than inheriting from All Applications, across Mac, iPhone, iPad, Apple Watch and Apple Vision Pro. Thanks Iain Anderson!
+- Updated **Blackmagic Micro Color Panel** trackball axis mapping ([#3578](https://github.com/CommandPost/CommandPost/issues/3578)) and refreshed starter layouts (`Colour Wheels`, momentary `BYPASS`, `Comparison Viewer` on `H/LITE` and `Enhance Light and Colour` on `AUTO COLOR`, [#3567](https://github.com/CommandPost/CommandPost/issues/3567)). Thanks Iain Anderson!
+- Improved **Two Actions, One Each Way** to run every earned step with bounded catch-up, optional **Accelerate fast turns** and diagonal trackball rolls ([#3579](https://github.com/CommandPost/CommandPost/issues/3579)). Thanks Iain Anderson!
+- Paired dual-axis **Speed** pointer moves for diagonal motion on game controller sticks, Logitech G13, 3Dconnexion SpaceMouse and Monogram Orbiter ([#3569](https://github.com/CommandPost/CommandPost/issues/3569)). Thanks Iain Anderson!
 - Coalesced fast turns on **Adjust Workflow Extension Playhead**, added automatic Workflow Extension opening for **Send Current Project**, and added single-attempt recovery for stalled extension windows.
-- Improved **Scrubby Zoom** ([#3576](https://github.com/CommandPost/CommandPost/issues/3576)) across short pauses with clearer refusal messages. Thanks funwithstuff!
+- Improved **Scrubby Zoom** ([#3576](https://github.com/CommandPost/CommandPost/issues/3576)) across short pauses with clearer refusal messages. Thanks Iain Anderson!
 - Enabled Adobe Photoshop 28.x typed panel confirmation across TestFlight builds and switched new Premiere Pro 27.x starters to English menu actions for markers and Add Edit.
 - Added Browser filter rating confirmation, Browser List wheel-scroll fallback, Camera LUT route logging and RAW popup settle retries in Final Cut Pro.
 
@@ -145,11 +145,11 @@
 **🎉 New Features**
 - Added **Behringer BCF2000** support with read-only active preset inspection, motorised faders and encoder rings supporting **Follow**, **Stay** and **Off** modes plus **Pause Output**.
 - Added **Avid (Digidesign) Command|8** USB support with touch-sensitive motorised faders and guided Hardware Test support.
-- Added **Adobe Photoshop** dial actions (**Scrubby Zoom**, **Brush Size** and **Brush Hardness by Dial**) under **Mac → Mouse → Adobe Photoshop** ([#3576](https://github.com/CommandPost/CommandPost/issues/3576)). Thanks funwithstuff!
+- Added **Adobe Photoshop** dial actions (**Scrubby Zoom**, **Brush Size** and **Brush Hardness by Dial**) under **Mac → Mouse → Adobe Photoshop** ([#3576](https://github.com/CommandPost/CommandPost/issues/3576)). Thanks Iain Anderson!
 - Added right-click and `Shift-F10` button editing (assign, rename, change icon, copy, paste, remove and move, with Undo in CommandPost) inside the CommandPost panel for **Avid Media Composer**, **Adobe Premiere Pro** and **DaVinci Resolve**.
 
 **🔨 Improvements**
-- Improved Final Cut Pro clip volume on dials ([#3575](https://github.com/CommandPost/CommandPost/issues/3575)) with bounded `-96` to `+12 dB` `0.1 dB` steps, no queued pile-up, optional **Add a keyframe at the playhead** and updated Micro Color Panel fine volume steps. Thanks funwithstuff!
+- Improved Final Cut Pro clip volume on dials ([#3575](https://github.com/CommandPost/CommandPost/issues/3575)) with bounded `-96` to `+12 dB` `0.1 dB` steps, no queued pile-up, optional **Add a keyframe at the playhead** and updated Micro Color Panel fine volume steps. Thanks Iain Anderson!
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8179).
 
 **🐞 Bug Fixes**
@@ -167,18 +167,18 @@
 - Added **Ulanzi D100H** direct Bluetooth dial support in **Add Devices**.
 - Expanded **LEGO CyberMaster** support with 23 new actions covering sounds, tones, three sensor inputs, both wheel motors, external motor/light, battery and Stop All braking.
 - Added **Activity Export** (PDF and plain text) for sharing structured bug reports.
-- Added **Follow Final Cut Pro Color Inspector** in **Manage Banks**, **Reset Color Wheels** actions and right-click Copy, Paste and Remove Assignment plus drag-and-drop Control List tiles with Undo. Thanks funwithstuff!
+- Added **Follow Final Cut Pro Color Inspector** in **Manage Banks**, **Reset Color Wheels** actions and right-click Copy, Paste and Remove Assignment plus drag-and-drop Control List tiles with Undo. Thanks Iain Anderson!
 
 **🔨 Improvements**
-- Aligned **Blackmagic Micro Color Panel** trackballs to match Tangent Element colour puck movement, with refreshed Final Cut Pro starter banks (finer knobs, 360° Hue wrap, `PREV`/`NEXT CLIP` and full wheel resets). Thanks funwithstuff!
+- Aligned **Blackmagic Micro Color Panel** trackballs to match Tangent Element colour puck movement, with refreshed Final Cut Pro starter banks (finer knobs, 360° Hue wrap, `PREV`/`NEXT CLIP` and full wheel resets). Thanks Iain Anderson!
 - Updated all host panels (Premiere Pro, Photoshop, Media Composer and DaVinci Resolve) to version 3.1.3.
 - Made **Add Devices** batch additions roughly five times faster and sped up reading long Final Cut Pro timelines.
-- Enabled **Move the Playhead by Frames** on rings and trackballs, improved **Two Actions, One Each Way**, extended **Add Correction If Missing** to Color Adjustments and Curves, and added diagonal trackball pointer movement. Thanks funwithstuff!
-- Allowed removing an **All Applications** assignment from a single application. Thanks funwithstuff!
+- Enabled **Move the Playhead by Frames** on rings and trackballs, improved **Two Actions, One Each Way**, extended **Add Correction If Missing** to Color Adjustments and Curves, and added diagonal trackball pointer movement. Thanks Iain Anderson!
+- Allowed removing an **All Applications** assignment from a single application. Thanks Iain Anderson!
 
 **🐞 Bug Fixes**
-- Fixed 7-bit MIDI knobs spanning Final Cut Pro colour ranges without command flooding. Thanks funwithstuff!
-- Fixed **Play Around** on US keyboards and preserved the **Group** column in List View. Thanks funwithstuff!
+- Fixed 7-bit MIDI knobs spanning Final Cut Pro colour ranges without command flooding. Thanks Iain Anderson!
+- Fixed **Play Around** on US keyboards and preserved the **Group** column in List View. Thanks Iain Anderson!
 - Fixed DaVinci Resolve **Set Clip Volume** and audio clip value writes, and added **Reset Clip** actions. Thanks usky89!
 - Prevented Workflow Extension **Notes** from overwriting a folder after an interrupted folder change.
 
@@ -202,7 +202,7 @@
 - Sped up large-profile bank switching and validation in profiles with tens of thousands of bindings (from 266 ms to 107 ms in memory).
 
 **🐞 Bug Fixes**
-- Fixed dial overlay highlight sizing so positive and negative steps render the same circle size ([#3560](https://github.com/CommandPost/CommandPost/issues/3560)). Thanks funwithstuff!
+- Fixed dial overlay highlight sizing so positive and negative steps render the same circle size ([#3560](https://github.com/CommandPost/CommandPost/issues/3560)). Thanks Iain Anderson!
 
 ---
 
@@ -284,7 +284,7 @@
 - Added **DaVinci Resolve Studio** scripting, key, menu and Fusion **Step Forward One Frame** actions.
 
 **🔨 Improvements**
-- Improved diagonal trackball and joystick Color Board movement (including **Tangent Ripple** fine diagonal moves and **Monogram** dial Turn, Press and Release). Thanks funwithstuff!
+- Improved diagonal trackball and joystick Color Board movement (including **Tangent Ripple** fine diagonal moves and **Monogram** dial Turn, Press and Release). Thanks Iain Anderson!
 - Improved Final Cut Pro Inspector banks for video, audio and title clips, plus Creator Studio multicam effect application.
 
 **🐞 Bug Fixes**
