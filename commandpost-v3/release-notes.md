@@ -4,7 +4,6 @@
 
 **🎉 Released:**
 - Saturday 5th December 2026
-- [Download CommandPost Helper 3.1.3 (8186)](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Helper-3.1.3-8186.dmg)
 
 **🎉 New Features**
 - Added **Final Cut Pro A/V Output Monitor** (sandboxed CoreMediaIO Camera Extension with GPU scopes, anamorphic desqueeze, framing mattes, metadata burn-ins and fullscreen reference displays), plus optional **Blackmagic DeckLink** bridge support in CommandPost Helper.
