@@ -1,5 +1,35 @@
 # Release Notes
 
+### CommandPost v3.1.3 (8186)
+
+**🎉 Released:**
+- Saturday 5th December 2026
+- [Download CommandPost Helper 3.1.3 (8186)](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Helper-3.1.3-8186.dmg)
+
+**🎉 New Features**
+- Added **Final Cut Pro A/V Output Monitor** (sandboxed CoreMediaIO Camera Extension with GPU scopes, anamorphic desqueeze, framing mattes, metadata burn-ins and fullscreen reference displays), plus optional **Blackmagic DeckLink** bridge support in CommandPost Helper.
+- Added built-in **Multi-Format Media Extensions** supporting Canon `.rmf` Cinema RAW clips (with Metal/CPU debayering and `.wav` sidecars) and 24 `.*cp` RAW still and image sequence formats (`dngcp`, `nefcp`, `cr2cp`, `cr3cp`, `arwcp` and more).
+- Added optional notarised **Apple Motion plug-in** installers (Build 5, Apple Silicon) on the [3.1.3-build-8186 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8186) for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Resolve-5.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Premiere-5.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Avid-5.pkg).
+- Added Final Cut Pro workflow actions including **Jumper Selects**, **Timeline QC**, **Compare Two Cuts**, **Preview Timeline Handoff**, eased **Motion & Speed Presets**, **Export Open Project to AAF**, **Import AAF Audio to FCPXML** (with reusable mixer layouts), **Viewer Guides**, **Keyword Editor Sets**, **Timeline Lanes**, **Multicam** angle/component bindings, **Distinct-Source Transcoding** and **Clipboard Captions**.
+- Added **Everyday Mac** actions including **Countdown Timers**, **Hold to Mute Mac Microphone**, saved **Window Workspaces**, **Undo Last Window Move**, **Copy Text from Screen**, **Clipboard Slots**, **Clean Clipboard Text**, **Join Next Meeting**, **Compare Times Across Cities**, **Make Shareable Images from Finder**, **Batch Rename Finder Selection** and **Run Automation on Finder Selection**.
+- Added **Adobe Premiere Pro 27** timeline editing and turnover actions and **Premiere Pro Project Downgrader**.
+- Added direct USB **Insta360 Link** camera controls and assignable hand gestures, **Sound Devices MixPre-3 II** USB audio settings, **Search Console** pinned/hidden actions and named macro/Shortcut/menu discovery, five-step first-install onboarding overview, and a post-update **What’s New** screen.
+
+**🔨 Improvements**
+- Added **Logitech G13** Logitech Gaming Software XML profile import, custom button labels showing assigned shortcuts, 4-way assignable thumb-stick directions and live application/bank LCD status ([#3605](https://github.com/CommandPost/CommandPost/issues/3605)). Thanks Adkimery!
+- Added **Blackmagic Speed Editor** Timeline Snapping lamp feedback, **Binepad BNK16 Wireless** HID boot-keyboard pairing, and per-file **Watch Folder** review before dispatch.
+- Enabled automatic **CommandPost Helper** updates by default once installed so staged matching Helper updates finish in place when idle. Thanks Larrie X!
+- Improved **Workflow Extension** playhead scrubbing speed and responsiveness, renamed the extension entry cleanly to **CommandPost v3** in Final Cut Pro, remembered the last selected source in **Assign Press**, fitted device diagrams cleanly beside the inspector and wrapped the **Assignments For** layout status note. Thanks Larrie X!
+
+**🐞 Bug Fixes**
+- Fixed **Tangent Ripple** starter dial direction so clockwise turns increase brightness and saturation ([#3606](https://github.com/CommandPost/CommandPost/issues/3606)), and corrected Button **A** and Button **B** positions between the trackballs in the Ripple diagram ([#3607](https://github.com/CommandPost/CommandPost/issues/3607)). Thanks Iain Anderson!
+- Fixed AppKit control assignment drag-and-drop initiation and compatible drop-target highlighting ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)). Thanks Iain Anderson!
+- Fixed **Adobe Premiere Pro 27** native **Apply Preset** delivery across both normal and wide Effects panels using unmodified pointer events and Effect Controls confirmation.
+- Fixed Final Cut Pro **Choose Workspace**, **Colour Wheels** Temperature and Tint live refresh and reset, and optional Final Cut Pro workspace recall in **Select Bank**. Thanks Larrie X!
+- Fixed paired iPhone, iPad, Apple Watch and Apple Vision Pro button availability refreshing on Mac foreground application switches and clearer unavailable-control explanations. Thanks Alister Robbie!
+
+---
+
 ### CommandPost v3.1.3 (8185)
 
 **🎉 Released:**
