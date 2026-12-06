@@ -1,5 +1,28 @@
 # Release Notes
 
+### CommandPost v3.1.3 (8187)
+
+**🎉 Released:**
+- Sunday 6th December 2026
+
+**🎉 New Features**
+- Added **Live A/V Output Remote Streaming** to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.
+- Added **Final Cut Pro Team Collaboration** ([#3553](https://github.com/CommandPost/CommandPost/issues/3553)) to package, merge and synchronise Final Cut Pro library and event changes with versioned snapshots, SHA-256 open-library safety guards and built-in conflict review. Thanks fleelife!
+- Added **External Action Bridge & Optional Plugins** with an opt-in loopback bridge in Settings, interactive Allow pairing and sensitive-action gating, plus optional notarised User-Domain `.pkg` installers on the [3.1.3-build-8187 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8187) for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-StreamDeck-Plugin-3.1.3-8187.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Logitech-Plugin-3.1.3-8187.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Raycast-Plugin-3.1.3-8187.pkg). Thanks Scott Simmons!
+- Added **Apple Motion Quick Look Extensions** for Finder thumbnails and animated Quick Look views of `.motn`, `.moti`, `.moef` and `.motr` files rendered through CommandPost Helper.
+- Added a floating **Tangent Ripple HUD** ([#3608](https://github.com/CommandPost/CommandPost/issues/3608)) displaying assigned Ripple controls and live control values. Thanks Iain Anderson!
+- Added **Analogue Stick Dead Zones & Threshold Triggers** ([#3610](https://github.com/CommandPost/CommandPost/issues/3610), [#3612](https://github.com/CommandPost/CommandPost/issues/3612)), including per-controller analogue dead zones, clearer Speed vs Move assignment guidance and configurable one-shot threshold triggers on analogue sticks, triggers, sliders and faders. Thanks Iain Anderson!
+- Added **Lightroom Classic Develop Temperature** Set, Adjust and Reset actions for global Develop Temperature. Thanks Iain Anderson!
+
+**🔨 Improvements**
+- Improved dial and trackball responsiveness on **Tangent Ripple** and **Blackmagic Micro Color Panel** ([#3608](https://github.com/CommandPost/CommandPost/issues/3608), [#3547](https://github.com/CommandPost/CommandPost/issues/3547)). Thanks Iain Anderson!
+- Cached active **Final Cut Pro Command Set** lookup to eliminate rapid-trigger timeouts and preserve ordered trigger bursts ([#3611](https://github.com/CommandPost/CommandPost/issues/3611)). Thanks Iain Anderson!
+
+**🐞 Bug Fixes**
+- Fixed **Korg nanoKONTROL2** `CTRL` port matching and generic MIDI CC button learning ([#3609](https://github.com/CommandPost/CommandPost/issues/3609), [#3613](https://github.com/CommandPost/CommandPost/issues/3613)). Thanks Iain Anderson!
+
+---
+
 ### CommandPost v3.1.3 (8186)
 
 **🎉 Released:**
