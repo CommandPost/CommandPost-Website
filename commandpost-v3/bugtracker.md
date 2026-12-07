@@ -14,12 +14,6 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
-- [Analog controls should be able to trigger single values (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3612)
-- [Some messages are being discarded (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3611)
-- [Set output volume doesn't work with joypad analog stick (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3610)
-- [Korg Nanokontrol support not working (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3609)
-- [Dials and trackballs are still much less responsive than in CP v2 (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3608)
-
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -27,12 +21,6 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
-
-- [Analog controls should be able to trigger single values (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3612)
-- [Some messages are being discarded (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3611)
-- [Set output volume doesn't work with joypad analog stick (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3610)
-- [Korg Nanokontrol support not working (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3609)
-- [Dials and trackballs are still much less responsive than in CP v2 (December 5, 2026)](https://github.com/CommandPost/CommandPost/issues/3608)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
