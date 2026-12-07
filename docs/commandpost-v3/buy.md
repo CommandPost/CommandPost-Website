@@ -3,11 +3,12 @@
 !!!tip Currently on TestFlight! 🚀
 Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
+Which means, you can [buy it today](https://apps.apple.com/us/app/commandpost/id6749635291)! 🎉
+
 However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭
 
-Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joining TestFlight.
+Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you want early TestFlight access to the Mac app!
 !!!
-
 **CommandPost v3** is a one-time payment of **AUD$79.99** in Australia and **USD$79.99** elsewhere in the world.
 
 This single payment gives you access to the **Mac**, **iPhone**, **iPad**, **Apple Watch** and **Vision** Pro versions of CommandPost v3.

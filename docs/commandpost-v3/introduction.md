@@ -9,9 +9,11 @@ It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. �
 !!!tip Currently on TestFlight! 🚀
 Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
 
+Which means, you can [buy it today](https://apps.apple.com/us/app/commandpost/id6749635291)! 🎉
+
 However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭
 
-Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you're interested in joining TestFlight.
+Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you want early TestFlight access to the Mac app!
 !!!
 
 This isn't some new vibe-coded... _thing_. It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
@@ -28,11 +30,37 @@ It adds **tens of thousands** of actions for Apple’s [Final Cut Pro](https://w
 
 It also has deep support for **Avid Media Composer**, **Adobe Creative Cloud** and **Blackmagic DaVinci Resolve** - it's the go-to tool for professional video editors.
 
-It has **extensive** control surface support that doesn't require any additional software - allowing you to control your Mac _anyway_ you want.
+However it's not _just_ for video editors, it also has deep support for:
 
-It has MCP support - so LLM's can drive _every_ aspect of CommandPost.
+- Toom Boom Storyboard Pro
+- Toom Boom Harmony
+- Slack
+- Raycast
+- Pixelmater Pro
+- Pages
+- Numbers
+- Motion
+- MainStage
+- Logic Pro
+- Keynote
+- Discord
+- Capture One
+- Adobe Photoshop
+- Adobe Lightroom Classic
+- Adobe Lightroom
+- Adobe Audition
+- Adobe Animate
+- Adobe After Effects
+
+It also has **extensive** control surface support that doesn't require any additional software - allowing you to control your Mac _anyway_ you want.
+
+It has deep MCP support - so LLM's can drive _every_ aspect of CommandPost.
+
+Combine CommandPost v3 with [Jumper](https://getjumper.io/?ref=fcpcafe), your favourite LLM (such as Claude, Codex, or Gemini), and your favourite NLE - and you can do INSANE things.
 
 It's the most powerful assistant editor you'll ever have, regardless of what software or hardware you use. 🔥
+
+Onwards & Upwards!
 
 ![](/static/commandpost-v3-01.png){loading="lazy"}
 
@@ -42,7 +70,7 @@ It's the most powerful assistant editor you'll ever have, regardless of what sof
 
 Rather than produce our own video tutorials - CommandPost is so popular that the community does it for us!
 
-Watch this awesome introduction video by Arthur Moore on [YouTube](https://www.youtube.com/watch?v=2IkCYS9Svrw) on 14th September 2019:
+Watch this awesome **CommandPost v1** introduction video by Arthur Moore on [YouTube](https://www.youtube.com/watch?v=2IkCYS9Svrw) from **14th September 2019**:
 
 [![](/static/arthur-moore-youtube.jpg){loading="lazy"}](https://www.youtube.com/watch?v=_tHdyD9TGCA)
 
@@ -52,7 +80,7 @@ You can find lots more videos on the [CommandPost v2 section](/commandpost-v2/vi
 
 ### Built for Professionals
 
-We developed new CommandPost v2 features especially for **[Apollo: Missions to the Moon](https://www.imdb.com/title/tt9782756/)**, edited by [David Tillman](https://twitter.com/davidtillman).
+We developed new **CommandPost v2** features especially for **[Apollo: Missions to the Moon](https://www.imdb.com/title/tt9782756/)**, edited by [David Tillman](https://twitter.com/davidtillman).
 
 We've also built custom tools for Denmark’s second largest production company, **[Metronome Productions](http://www.fcp.co/final-cut-pro/news/867-metronome-celebrate-a-documentary-series-cut-on-fcpx-with-a-birthday-cake)**.
 
@@ -98,6 +126,8 @@ CommandPost has been **built by filmmakers, for filmmakers**.
 
 However, it's also used by photographers, developers, scientists and macOS power users all over the world to seriously speed up mundane tasks through powerful and customisable automation tools.
 
+Yes, we really do have someone in Antarctica using CommandPost on their MacBook Pro. 🤯
+
 ![](/static/commandpost-v3-02.png){loading="lazy"}
 
 ---
@@ -107,9 +137,9 @@ However, it's also used by photographers, developers, scientists and macOS power
 > _“ Command Post started as a FCPX utility but it goes further than that. You can use it to map almost any function to supported hardware devices to work with any app like a BMD Speed Editor and Avid Media Composer! ”_<br />
 > **[Marc Bach](https://www.interfacelab.tv)** <font size="2">- _Editor & Colourist_</font>
 
-CommandPost has deep support for a wide range of **control surfaces**.
+CommandPost has deep native/direct support for a HUGE range of **control surfaces** - no 3rd party software or drivers required. 🥳
 
-It even brings back support for discontinued devices, such as Razer keypads and the Monogram Creative Console.
+It even brings back support for discontinued devices, such as **Razer** keypads and the **Monogram Creative Console** (and Palette).
 
 > _“ Chris's support is the best you will find anywhere on the planet. He was proactive and able to implement features for me on the spot. 5 STAR product 5 STAR support. ControllerMate is what I used to use. CommandPost is faster and easier. ”_<br />
 > **[Ross Batten](https://www.roscoaudio.com.au)** <font size="2">- _Senior Sound Designer (ProTools)_</font>
@@ -127,9 +157,9 @@ You can basically control **ANYTHING** on your Mac with a huge range of control 
 > _“ Search Console is like Spotlight on steroids. It can quickly find and execute any obscure command, NLE and OS-wide, fire up keyboard makros (scripts), and especially, find and place Effects and Effect Templates, directly onto selected clips in my FCP timeline. It constantly saves me clicks. ”_<br />
 > **[Florian Duffe](https://florian-duffe.de/en/flow-en/)** <font size="2">- _Editor_</font>
 
-CommandPost has an insanely powerful **Search Console** that allows you to trigger all of CommandPost's actions.
+**CommandPost v3** has an insanely powerful **Search** that allows you to trigger ALL of CommandPost's actions.
 
-Like Spotlight, this is accessible system-wide, and is also used to quickly assign actions to control surfaces buttons and knobs.
+Like Spotlight, this is accessible system-wide, so you can trigger ANY action right from your keyboard.
 
 ![](/static/commandpost-v3-05.png){loading="lazy"}
 
@@ -140,9 +170,9 @@ Like Spotlight, this is accessible system-wide, and is also used to quickly assi
 > _“ CommandPost is so many things for so many people. For me it is a Final Cut Pro automation system that unlocks hidden features and uniquely supports advanced workflows. CommandPost’s secret weapon? Deep connections with the postproduction community which mean that it constantly improves as the needs of editors and post professionals evolve. ”_<br />
 > **[Alex ‘4D’ Gollner](https://alex4d.com)** <font size="2">- _Motion Template Creator_</font>
 
-CommandPost allows you to do things on your Mac that are otherwise not possible.
+**CommandPost v3** allows you to do things on your Mac that are otherwise not possible.
 
-There's literally hundreds of actions in CommandPost for controlling your favourite apps in almost unlimited ways.
+There's literally THOUSANDS of actions in CommandPost for controlling your favourite apps in almost UNLIMITED ways.
 
 ![](/static/commandpost-v3-03.png){loading="lazy"}
 
@@ -168,6 +198,6 @@ It has some INSANELY powerful actions.
 
 Whilst CommandPost was originally designed with Final Cut Pro in mind, it can actually control **ANY** Mac application.
 
-The Search Console will also list all your [Keyboard Maestro](https://www.keyboardmaestro.com/) macros, macOS Shortcuts and even AppleScript's!
+The Search will also list all your [Keyboard Maestro](https://www.keyboardmaestro.com/) macros, macOS Shortcuts and even AppleScript's!
 
 ![](/static/commandpost-v3-09.png){loading="lazy"}
