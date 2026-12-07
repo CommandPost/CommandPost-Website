@@ -1,0 +1,3 @@
+- [Automation changing a step doesn't commit (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3619)
+- [FCP - new effects (after save effects preset) not triggering (via any trigger) - old effects work fine + new effects templates not showing up in CommandPost (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3618)
+- [BM Micro and Tangent Ripple Color Wheels controls are slow if clip is not selected (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3617)
