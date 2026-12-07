@@ -14,6 +14,10 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
+- [Automation changing a step doesn't commit (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3619)
+- [FCP - new effects (after save effects preset) not triggering (via any trigger) - old effects work fine + new effects templates not showing up in CommandPost (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3618)
+- [BM Micro and Tangent Ripple Color Wheels controls are slow if clip is not selected (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3617)
+
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -21,6 +25,10 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
+
+- [Automation changing a step doesn't commit (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3619)
+- [FCP - new effects (after save effects preset) not triggering (via any trigger) - old effects work fine + new effects templates not showing up in CommandPost (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3618)
+- [BM Micro and Tangent Ripple Color Wheels controls are slow if clip is not selected (December 6, 2026)](https://github.com/CommandPost/CommandPost/issues/3617)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
