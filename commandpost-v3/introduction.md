@@ -4,17 +4,11 @@
 
 **CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
 
-It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
-
-!!!tip Currently on TestFlight! 🚀
-Apple has approved the **CommandPost v3** iPhone, iPad, Apple Watch and Vision Pro app! 🥳
-
-Which means, you can [buy it today](https://apps.apple.com/us/app/commandpost/id6749635291)! 🎉
-
-However, we're still waiting for Apple to approve **CommandPost v3** for Mac. 😭
-
-Join the [FCP Cafe Discord](https://ltnt.tv/discord) if you want early TestFlight access to the Mac app!
+!!!success
+[**Buy now** on the **App Store**](/buy/)
 !!!
+
+It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
 This isn't some new vibe-coded... _thing_. It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
 

@@ -3,7 +3,7 @@
 ### CommandPost v3.1.4 (8189)
 
 **🎉 Released:**
-- Monday 7th December 2026
+- Monday 7th December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Multi-Display ProRes Screen Recording & 5-Angle Final Cut Pro Multicam** to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.
@@ -25,7 +25,7 @@
 ### CommandPost v3.1.4 (8188)
 
 **🎉 Released:**
-- Monday 7th December 2026
+- Monday 7th December 2026 on TestFlight
 
 **🎉 New Features**
 - Added deep **Adobe Audition 2027**, **Adobe Lightroom (Desktop)** and **Adobe Animate 2027** support with native typed actions, shortcuts, menus, state feedback and starter control surface layouts for all three applications, keeping Lightroom desktop separate from Lightroom Classic.
@@ -48,7 +48,7 @@
 ### CommandPost v3.1.3 (8187)
 
 **🎉 Released:**
-- Sunday 6th December 2026
+- Sunday 6th December 2026 on the App Store
 
 **🎉 New Features**
 - Added **Live A/V Output Remote Streaming** to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.
@@ -71,7 +71,7 @@
 ### CommandPost v3.1.3 (8186)
 
 **🎉 Released:**
-- Saturday 5th December 2026
+- Saturday 5th December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Final Cut Pro A/V Output Monitor** (sandboxed CoreMediaIO Camera Extension with GPU scopes, anamorphic desqueeze, framing mattes, metadata burn-ins and fullscreen reference displays), plus optional **Blackmagic DeckLink** bridge support in CommandPost Helper.
@@ -100,7 +100,7 @@
 ### CommandPost v3.1.3 (8185)
 
 **🎉 Released:**
-- Thursday 3rd December 2026
+- Thursday 3rd December 2026 on TestFlight
 
 **🎉 New Features**
 - Added 525 actions for **Toon Boom Harmony** and 469 for **Toon Boom Storyboard Pro**. Install the bridge from the app’s section in CommandPost Settings, restart the Toon Boom app and try assigning a Harmony drawing command or a Storyboard Pro panel command to a button.
@@ -121,7 +121,7 @@
 ### CommandPost v3.1.3 (8184)
 
 **🎉 Released:**
-- Thursday 3rd December 2026
+- Thursday 3rd December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Final Cut Pro › Browser › Close Library by Name**. If two open libraries have the same name, choose the one you want using its reference from **List Open Libraries**. CommandPost checks the name in the File menu before closing the library and confirms it has left the sidebar.
@@ -136,7 +136,7 @@
 ### CommandPost v3.1.3 (8183)
 
 **🎉 Released:**
-- Thursday 3rd December 2026
+- Thursday 3rd December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Marker Toolbox** to import, annotate and export Final Cut Pro markers, and **Metaburner** to turn timeline metadata into burn-ins inside a compound clip. **Footage Sync** aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.
@@ -159,7 +159,7 @@
 ### CommandPost v3.1.3 (8182)
 
 **🎉 Released:**
-- Wednesday 2nd December 2026
+- Wednesday 2nd December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **DaVinci Resolve › Audio › Toggle Mute on Selected Audio Track** (also searchable as `Mute Selected Track`), reading whichever timeline clip(s) are currently selected via DaVinci Resolve Studio's Scripting API and toggling DaVinci Resolve's native **M (Mute)** button on those audio track(s) directly from the Edit page with no hardcoded track numbers ([#3598](https://github.com/CommandPost/CommandPost/issues/3598)). Thanks usky89!
@@ -178,7 +178,7 @@
 ### CommandPost v3.1.3 (8181)
 
 **🎉 Released:**
-- Wednesday 2nd December 2026
+- Wednesday 2nd December 2026 on TestFlight
 
 **🎉 New Features**
 - Added pure-Swift **Export Final Cut Pro Timeline to AAF** (`AAFKit`, zero third-party AAF libraries or Python runtime) for **Pro Tools**, **DaVinci Resolve (Fairlight)**, **Logic Pro** and **Adobe Audition**, supporting embedded 16-bit or 24-bit PCM audio with configurable handles or linked Broadcast Wave files while preserving audio roles, volume automation, fades, crossfades, pan and timeline markers.
@@ -206,7 +206,7 @@
 ### CommandPost v3.1.3 (8180)
 
 **🎉 Released:**
-- Tuesday 1st December 2026
+- Tuesday 1st December 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Avid Artist Color (Euphonix MC Color)** native Ethernet support with 59 assignable controls, in-app **Set Up Controls** guided setup, per-unit learned maps, scrubbed setup recording export and Final Cut Pro starters (no EuControl or vendor driver required).
@@ -234,7 +234,7 @@
 ### CommandPost v3.1.3 (8179)
 
 **🎉 Released:**
-- Monday 30th November 2026
+- Monday 30th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Behringer BCF2000** support with read-only active preset inspection, motorised faders and encoder rings supporting **Follow**, **Stay** and **Off** modes plus **Pause Output**.
@@ -254,7 +254,7 @@
 ### CommandPost v3.1.3 (8178)
 
 **🎉 Released:**
-- Sunday 29th November 2026
+- Sunday 29th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Capture One 16.9.1+** integration with Exposure and adjustment dials, ratings, colour tags, next/previous image, key actions and default starter banks.
@@ -281,7 +281,7 @@
 ### CommandPost v3.1.3 (8177)
 
 **🎉 Released:**
-- Saturday 28th November 2026
+- Saturday 28th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Choose Frame Size** with 33 searchable presets, custom dimensions and safe-area canvas preview for Final Cut Pro project and compound clip actions.
@@ -303,7 +303,7 @@
 ### CommandPost v3.1.2 (8176)
 
 **🎉 Released:**
-- Friday 27th November 2026
+- Friday 27th November 2026 on TestFlight
 
 **🔨 Improvements**
 - Improved **Avid Media Composer** panel connectivity (fixing 3.2.2 stuck on "Waiting for CommandPost") and introduced the hosted 3.3.0 Media Composer panel interface.
@@ -318,7 +318,7 @@
 ### CommandPost v3.1.1 (8175)
 
 **🎉 Released:**
-- Friday 27th November 2026
+- Friday 27th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Fill Empty Controls** to populate unassigned controls on an existing device bank without overwriting custom assignments, labels or artwork.
@@ -334,7 +334,7 @@
 ### CommandPost v3.1.1 (8174)
 
 **🎉 Released:**
-- Friday 27th November 2026
+- Friday 27th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Replace Selected Title Text**, **List Command Editor Commands** and **Read Keyword Shortcut Assignments** for Final Cut Pro.
@@ -350,7 +350,7 @@
 ### CommandPost v3.1.1 (8173)
 
 **🎉 Released:**
-- Friday 27th November 2026
+- Friday 27th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Korg nanoKONTROL2** CoreMIDI CC-mode discovery, scene reading and control mapping.
@@ -369,7 +369,7 @@
 ### CommandPost v3.1.1 (8172)
 
 **🎉 Released:**
-- Thursday 26th November 2026
+- Thursday 26th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **Add Default Layouts** preview in **Device Options** to inspect and apply starter layouts for supported applications alongside existing custom banks.
@@ -389,7 +389,7 @@
 ### CommandPost v3.1.0 (8171)
 
 **🎉 Released:**
-- Wednesday 25th November 2026
+- Wednesday 25th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added **CommandPost for Apple Watch** (embedded in the iPhone and iPad build, requiring watchOS 11 or later), mirroring the paired iPhone's buttons and banks.
@@ -402,7 +402,7 @@
 ### CommandPost v3.1.0 (8170)
 
 **🎉 Released:**
-- Tuesday 24th November 2026
+- Tuesday 24th November 2026 on TestFlight
 
 **🎉 New Features**
 - Launched **CommandPost for iPhone and iPad** and **CommandPost for Apple Vision Pro** as native remote control surface companions over the local network, with **Try the Sample** mode.
@@ -425,7 +425,7 @@
 ### CommandPost v3.0.0 (8169)
 
 **🎉 Released:**
-- Friday 20th November 2026
+- Friday 20th November 2026 on TestFlight
 
 **🎉 New Features**
 - Exposed Final Cut Pro **Workflow Extension** tools (**Pasteboard Buffer**, **Notes**, **FCPXML Editor** and **Batch Rename**) as 18 standalone actions usable from any button, automation or MCP client.
@@ -449,7 +449,7 @@
 ### CommandPost v3.0.0 (8168)
 
 **🎉 Released:**
-- Thursday 19th November 2026
+- Thursday 19th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added macOS built-in application actions covering **Open** for 48 apps, menu commands for 25 apps and 82 **System Settings** panels.
@@ -463,7 +463,7 @@
 ### CommandPost v3.0.0 (8167)
 
 **🎉 Released:**
-- Thursday 19th November 2026
+- Thursday 19th November 2026 on TestFlight
 
 **🎉 New Features**
 - Added initial support for **Final Cut Pro 13.0** (both Standard and Creator Studio editions), including 15 actions backed by Final Cut Pro 13's `fcptool` and keyless Share automation.
@@ -477,7 +477,7 @@
 ### CommandPost v3.0.0 (8166)
 
 **🎉 Released:**
-- Wednesday 18th November 2026
+- Wednesday 18th November 2026 on TestFlight
 
 **🎉 Initial TestFlight Release**
 - First public TestFlight release of **CommandPost v3**, a complete ground-up rewrite and redesign in Swift and SwiftUI for Apple silicon Macs.
