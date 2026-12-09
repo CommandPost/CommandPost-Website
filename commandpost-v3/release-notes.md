@@ -1,5 +1,44 @@
 # Release Notes
 
+### CommandPost v3.1.4 (8190)
+
+**🎉 Released:**
+- Thursday 10th December 2026
+
+**🎉 New Features**
+- Added direct USB and Bluetooth support for the **XPPen Pilot Pro Editing Console** (`ACC02-A`), verified **Ulanzi Deck Dock D200H** support ([#3520](https://github.com/CommandPost/CommandPost/issues/3520)), and added the **Razer Stream Controller X**. Thanks Scott Simmons and captvid-cmd!
+- Added **Multi-NLE Interactive Streaming & Native Clean Feeds** to stream interactive windows (with per-app audio, saved crop regions and View-Only click protection) from Final Cut Pro, Adobe Premiere Pro, DaVinci Resolve and Avid Media Composer to Apple Vision Pro, iPad and iPhone, plus native Clean Program / A/V Output feeds via the new **Adobe Mercury Transmit** plug-in (Premiere Pro, After Effects and Audition) and built-in **Avid Media Composer SRT** ingest with automatic NLE failover.
+- Added **Pro 2D Scopes & Apple Vision Pro Volumetric 3D Scopes** (including a dedicated Vision Pro Scopes window with 3D Colour Cube and 3D Hectorscope) alongside **Customisable Companion Gestures** across Apple Vision Pro (Shared Space & dual-hand Full Space with safety clutch), iPad/iPhone multi-touch pads and Apple Watch (Digital Crown, Double-Tap and clutched wrist motion).
+- Added deep **Avid Pro Tools** support with 178 direct actions (transport, edit modes, tools, zoom presets and custom commands), 543 menu actions, automation event triggers and tailored starter layouts.
+- Added a companion **Cinema Format Reader** Media Extension supporting ARRI ARRIRAW (`.ari` and `.mxfcp`), Phantom (`.cine`), Magic Lantern (`.mlv`), Lossless JPEG CinemaDNG, Nikon N-RAW (`.nev`) and R3D NE (`.r3dcp`).
+- Added a major **Control Surface & Loupedeck Pro Upgrade**:
+  - **Interactive Virtual Device Simulator** across 40+ modelled surfaces, **Settings Preview Mode** (previewing the selected app layout on connected surfaces while editing in Settings), unified **Device Doctor**, and **Control Surface Party Mode** in Settings (festive lights, motorised faders and *Jingle Bells* across all connected surfaces).
+  - **Two-State Toggle** keys, **N-State** buttons, **Companion Device Groups** (multi-deck sync), **Loupedeck CT** interactive 240×240 wheel widgets (2D colour wheel, live slider ring and haptic list scrub) and hardware **Fn** Hold/Latch shift layer, per-dial side **Strip Tap** zones with Bar/Arc gauges, **Loupedeck Live S** dial overlays, independent knob pages, **Reusable Dial Presets**, **TogglePage / Select & Last Profile** actions, **Dim mode** and **Console Sleep/Lock Blackout** with self-healing wake recovery.
+  - Multi-layer **Icon Designer** templates and custom SVG/PNG **Icon Packs**, per-bank **Page Wallpapers**, cross-model `.cplayout` import, a checksum-verified **Community Profiles** browser, and expanded `.lp5` profile import.
+- Added a major **Final Cut Pro & Workflow Extension Suite**:
+  - **14 Editor Quick-Win Actions** (including Match Frame Multicam to Source and Reverse Match Frame), opt-in **Auto-Trim to Selected Clip** on pasted items/titles/generators, a curated **Final Cut Pro Advanced Preferences** pane, **Floating Timeline Quick-Toggle Strip**, **Live Timeline Minimap**, **Quick-Title & Quick-Inspector HUDs**, **Bounce in Place** and **1-Click Save Video Thumbnail**.
+  - **Workflow Extension** upgrades adding a Master File Browser, opt-in Clipboard History Manager, Per-Library/Project Notes & PDF HUD, and an Always-Visible Project Tabs Bar.
+  - Sandboxed **Pro Media, Audio & Post-Production Toolkits**: Trimmed Media Manager, Offline Cross-Library Searchable Database, Complete Project Dependency Archiver, Force Relink & Volume Path Remapper, Final Cut Pro Crash Report & Plug-in Culprit Analyser, Offline Audio Ducker, MarkerToolbox exports (CSV/Markdown/YouTube/PDF and Gap Marker Track), Batch Multicam Flatten and 1-Click Send to Logic Pro.
+- Added **Beat Grid Markers, Footage Sync, NLE Project Toolkits & Media Integrity** (all sandboxed): offline beat/downbeat markers and Cut-to-Beat QC, upgraded audio cross-correlation and clock-drift sync, offline **Premiere Pro** (`.prproj`/`.mogrt`/proxy) and read-only **DaVinci Resolve** (`.drp`/`.drt`/`.dra`) project toolkits, **ASC MHL v2.0** and legacy `.mhl` verification with MHL-safe Finder Batch Rename, a **Camera Telemetry Inspector**, dark/print HTML-to-PDF reports, cloud-evicted media and mount guards, and AI/MCP visual QC tools.
+- Added native sandboxed **Slack**, **Discord**, **OBS Studio** (WebSocket 5), **Elgato Key Light**, **Home Assistant** and **WLED** actions, **OffShoot Pro / EditReady Pro / LucidLink** automations, **Capture One** custom shortcut sets, **Lightroom Classic** export presets and module-following banks, and **Claude Code / Codex** live status & haptic keys.
+- Added **Live-Saving Automations** (with context menu, search, filtering, sorting and `.cpautomation` import/export), **Any SF Symbol / Emoji / Icon Designer** profile icons, live **Stopwatch**, custom audio **Soundboard** toggle, **Mac System Meters** & Clock/Date widgets, CoreAudio active-device lit keys, and an **MCP Safety Net** (pre-mutation backups, Undo and sensitive-action approvals).
+- Published all **eight** matching signed and notarised companion installers on the [3.1.4-build-8190 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8190): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Helper-3.1.4-8190.dmg), the new [Adobe Mercury Transmit plug-in](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Transmit-Adobe-3.1.4-8190.pkg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Motion-Resolve-3.1.4-8190.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Motion-Premiere-3.1.4-8190.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Motion-Avid-3.1.4-8190.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-StreamDeck-Plugin-3.1.4-8190.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Logitech-Plugin-3.1.4-8190.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8190/CommandPost-Raycast-Plugin-3.1.4-8190.pkg).
+
+**🔨 Improvements**
+- Added separate **Turn Left / Turn Right** dial actions in Settings so dials can trigger independent actions in each direction ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
+- Added smooth 2D and diagonal dragging on the **Loupedeck CT** wheel touchscreen ([#3625](https://github.com/CommandPost/CommandPost/issues/3625)). Thanks Nariman Gafurov!
+- Remembered each open and browse file dialog’s last folder independently, audited default control surface layouts across all models (including iPad starter banks), and added diagram zoom (50–300%) with hover tooltips, **Try Action**, Copy/Paste Bank, Duplicate Profile, live running/focused dots on App Launcher keys, RGB565 dithering, Loupedeck haptic safety guards and CT outer-rim ghost-touch filtering.
+
+**🐞 Bug Fixes**
+- Fixed **Adobe Audition** editor focus detection and **Yamaha CC1** starter mappings ([#3620](https://github.com/CommandPost/CommandPost/issues/3620)). Thanks E-nigma-77!
+- Fixed **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheels slowing down with no timeline clip selected when Browser items are selected ([#3621](https://github.com/CommandPost/CommandPost/issues/3621)). Thanks Iain Anderson!
+- Fixed **Final Cut Pro Audio Inspector** volume actions failing under French and other non-English region settings ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
+- Fixed intermittent **Final Cut Pro Adjust Custom Speed** updates during rapid **Loupedeck CT** wheel turns ([#3625](https://github.com/CommandPost/CommandPost/issues/3625)). Thanks Nariman Gafurov!
+- Fixed **Full Disk Access** detection and recovery on macOS 26.7.3 / 27.3 and updated CommandPost to cleanly quit **CommandPost Helper** whenever CommandPost quits.
+- Fixed a Settings window minimum-width overflow caused by the Final Cut Pro Advanced Preferences category picker.
+
+---
+
 ### CommandPost v3.1.4 (8189)
 
 **🎉 Released:**
