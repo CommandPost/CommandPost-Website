@@ -14,6 +14,13 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
+- [Final Cut Pro + Loupedeck CT wheel: Custom Speed rotation is intermittent, and the wheel touch screen only offers stepped swipes (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3625)
+- [Volume control stops working (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3624)
+- [Effects & Transitions not applying (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3623)
+- [Creator Studio saves presets to the container path, but CommandPost reads the non-container path (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3622)
+- [Still an issue: BM Micro and Tangent Ripple Color Wheels controls are slow if clip is not selected [#3617] (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3621)
+- [Yamaha CC1 doesn't control Adobe Audition. (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3620)
+
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -21,6 +28,13 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
+
+- [Final Cut Pro + Loupedeck CT wheel: Custom Speed rotation is intermittent, and the wheel touch screen only offers stepped swipes (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3625)
+- [Volume control stops working (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3624)
+- [Effects & Transitions not applying (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3623)
+- [Creator Studio saves presets to the container path, but CommandPost reads the non-container path (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3622)
+- [Still an issue: BM Micro and Tangent Ripple Color Wheels controls are slow if clip is not selected [#3617] (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3621)
+- [Yamaha CC1 doesn't control Adobe Audition. (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3620)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
