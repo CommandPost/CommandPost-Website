@@ -5,7 +5,7 @@
 **CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
 
 !!!success
-[**Buy now** on the **App Store**](/buy/)
+[**Buy now** on the **App Store**](/commandpost-v3/buy/)
 !!!
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
