@@ -27,7 +27,7 @@ Main app features run inside Apple's Mac App Store sandbox. Actions that control
 | --- | --- | --- |
 | **Adobe Photoshop** | 28.0.0 or later | Native **UXP panel**, typed tool, layer, adjustment and document actions, smooth dial-driven **Scrubby Zoom**, **Brush Size** and **Brush Hardness** drags, menu bar actions and keyboard shortcuts. |
 | **Adobe Lightroom Classic** | 16.0.1 or later | Bundled **Lua plug-in** for Develop sliders (including global Develop Temperature), commands, presets and export presets, module-following banks, Library, Quick Develop (including resets), Tools & Masks, menu bar actions and keyboard shortcuts. |
-| **Adobe Lightroom (Desktop)** | 10.0 or later | Separate integration from Lightroom Classic covering Creative Cloud and Mac App Store editions with native typed actions, menu bar actions, keyboard shortcuts, state feedback and starter layouts. |
+| **Adobe Lightroom (Desktop)** | 10.0 or later | Separate integration from Lightroom Classic for Adobe's cloud-backed Lightroom desktop app (Creative Cloud and Mac App Store editions) with native typed actions, menu bar actions, keyboard shortcuts, state feedback and starter layouts. |
 | **Adobe After Effects** | 27.0.0 or later | 188 scripted actions, Universal Pasteboard clip & keyframe export from Final Cut Pro, menu bar actions and keyboard shortcuts. |
 | **Adobe Animate** | 27.0.1 or later | Native typed actions, menu bar actions, keyboard shortcuts, state feedback and starter layouts. |
 | **Capture One** | 16.9.1 or later | 170 scripted actions, custom shortcut sets, live state reads, keyboard shortcuts and starter layouts. |
@@ -74,7 +74,7 @@ Seven optional, signed and notarised companion installers are published on [GitH
 CommandPost v3 bundles sandboxed macOS Media Extensions on Apple silicon for native playback and RAW workflows in Final Cut Pro and QuickTime-compatible apps:
 
 - **Canon Cinema RAW (`.rmf`):** Native playback, `.wav` audio sidecar support and adjustable Cinema RAW controls in Final Cut Pro with persistent sidecars.
-- **24 `.*cp` RAW Still & Image Sequence Formats:** Native playback and image-sequence support for `.dngcp` (including Lossless JPEG CinemaDNG), `.nefcp`, `.nrwcp`, `.cr2cp`, `.cr3cp`, `.crwcp`, `.arwcp`, `.srfcp`, `.sr2cp`, `.rafcp`, `.rw2cp`, `.orfcp`, `.pefcp`, `.iiqcp`, `.3frcp`, `.fffcp`, `.rwlcp`, `.srwcp`, `.moscp`, `.dcrcp`, `.erfcp`, `.mrwcp`, `.x3fcp` and `.cpraw`.
+- **24 RAW Still & Image Sequence Formats:** Native playback and image-sequence support across 23 camera-specific `.*cp` extensions (`.dngcp` including Lossless JPEG CinemaDNG, `.nefcp`, `.nrwcp`, `.cr2cp`, `.cr3cp`, `.crwcp`, `.arwcp`, `.srfcp`, `.sr2cp`, `.rafcp`, `.rw2cp`, `.orfcp`, `.pefcp`, `.iiqcp`, `.3frcp`, `.fffcp`, `.rwlcp`, `.srwcp`, `.moscp`, `.dcrcp`, `.erfcp`, `.mrwcp` and `.x3fcp`) plus generic `.cpraw`.
 - **Cinema Format Reader:** Companion Media Extension supporting ARRI ARRIRAW (`.ari` and `.mxfcp`), Phantom (`.cine`), Magic Lantern (`.mlv`), Nikon N-RAW (`.nev`) and `.r3dcp` clips.
 
 ---

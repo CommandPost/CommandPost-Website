@@ -28,7 +28,7 @@ These control surfaces talk directly to CommandPost v3 without needing vendor ba
 | **duckyPad** | duckyPad (2020), duckyPad Pro (2024) | USB HID (with CommandPost profile exported from Device Options) |
 | **Elgato Stream Deck** | Original, Original V2, Mini, Mini V2, XL, XL revision 2, MK.2, Plus, + XL, Pedal, Neo, Module 6, Module 15, Module 32 | USB HID (14 models; per-key artwork, brightness, touch strips, dials and infobar supported where provided by the hardware) |
 | **Griffin** | PowerMate | USB HID (press, rotation & LED brightness) |
-| **Insta360** | USB Webcam & Gestures (Insta360 Link) | USB UVC (4 assignable on-device Apple Vision hand poses plus direct camera framing and focus controls) |
+| **Insta360** | USB Webcam & Gestures (Insta360 Link) | USB UVC (4 assignable hand poses recognised on your Mac via Apple's Vision framework — Open Hand, Fist, Index Finger & Two Fingers, separate from the camera's own gestures — plus 11 direct camera framing and focus controls) |
 | **Korg** | nanoKONTROL2 | USB MIDI (CC mode with scene read and External LEDs) |
 | **Logitech** | MX Creative Keypad | USB HID (9 display keys, 2 page buttons, per-key artwork & brightness) |
 | **Logitech** | MX Creative Dialpad | Bluetooth LE HID (4 buttons, dial & roller) |
@@ -118,4 +118,4 @@ Your single CommandPost v3 purchase includes companion control surfaces across A
 - **LEGO CyberMaster:** 26 built-in actions to control motors, lights, sounds, tones and sensors on a LEGO CyberMaster brick over a USB serial adapter and RF tower.
 - **Insta360 Link Camera:** 11 direct USB actions to read and adjust pan, tilt, zoom, manual focus and autofocus.
 - **Sound Devices MixPre-3 II:** 6 direct USB audio actions to select a recorder, inspect settings and adjust clock, USB stream formats and Core Audio buffer.
-- **Studio Lighting:** Native sandboxed control for **Elgato Key Light** and **WLED** devices (see [Integrations](/commandpost-v3/integrations/)).
+- **Studio Lighting & Smart Home:** Native sandboxed control for **Elgato Key Light**, **Home Assistant** and **WLED** devices (see [Integrations](/commandpost-v3/integrations/)).
