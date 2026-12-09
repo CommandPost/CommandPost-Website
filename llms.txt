@@ -7,7 +7,7 @@
 - [Download Helper](https://commandpost.fcp.cafe/commandpost-v3/helper.md): CommandPost Helper is an optional helper tool that gives Accessibility powers to CommandPost v3.
 - [Educational Pricing](https://commandpost.fcp.cafe/commandpost-v3/educational.md): Educational institutions can get a 50% discount when they purchase 20 or more copies through Apple School Manager.
 - [System Requirements](https://commandpost.fcp.cafe/commandpost-v3/system-requirements.md): Platform
-- [Control Surfaces](https://commandpost.fcp.cafe/commandpost-v3/control-surfaces.md): CommandPost v3 connects directly to 73 dedicated hardware models across 24 brands, 15 shortcut and vendor-assisted controller profiles, standard Mac inputs, companion Apple devices and embedded host panels — natively on Apple silicon Macs (Intel Macs and Rosetta are not supported).
+- [Control Surfaces](https://commandpost.fcp.cafe/commandpost-v3/control-surfaces.md): CommandPost v3 connects directly to 73 dedicated hardware models across 24 brands, 15 shortcut and vendor-assisted controller profiles, standard Mac inputs, companion Apple devices and embedded host panels — natively on Apple silicon Macs.
 - [Integrations](https://commandpost.fcp.cafe/commandpost-v3/integrations.md): CommandPost v3 runs natively on Apple silicon Macs (arm64 only; Intel Macs and Rosetta are not supported). It can automate any macOS application through
 - [Support](https://commandpost.fcp.cafe/commandpost-v3/support.md): The best place to get support is the FCP Cafe Discord.
 - [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v3/faq.md): Back in 2016, FCPX Hacks was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
