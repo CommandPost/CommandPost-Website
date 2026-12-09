@@ -1,18 +1,14 @@
 # Control Surfaces
 
-**CommandPost v3** connects directly to **73 dedicated hardware models across 24 brands**, **15 shortcut and vendor-assisted controller profiles**, standard Mac inputs, companion Apple devices and embedded host panels — natively on **Apple silicon Macs** (Intel Macs and Rosetta are not supported).
+**CommandPost v3** connects directly to **73 dedicated hardware models across 24 brands**, **15 shortcut and vendor-assisted controller profiles**, standard Mac inputs, companion Apple devices and embedded host panels — natively on **Apple silicon Macs**.
 
 Most direct hardware surfaces require **no vendor software or drivers**, work across Final Cut Pro and every other macOS application CommandPost controls, and support multiple identical units of the same model at the same time.
-
-!!!info Current catalogue & community verification
-This catalogue reflects CommandPost v3 through **v3.1.4 (Build 8190)**. Some newer and rarer models continue community verification as users test them in the field. If you own a supported device and notice a quirk, please let us know on the [FCP Cafe Discord](https://ltnt.tv/discord) or the [issue tracker](https://github.com/CommandPost/CommandPost/issues).
-!!!
 
 ---
 
 ## Direct Hardware Control Surfaces
 
-These control surfaces talk directly to CommandPost v3 without needing vendor background apps running.
+These control surfaces talk directly to **CommandPost v3** without needing vendor background apps running.
 
 | Brand | Supported Models | Connection & Notes |
 | --- | --- | --- |
@@ -55,7 +51,7 @@ These control surfaces talk directly to CommandPost v3 without needing vendor ba
 
 ## Shortcut & Vendor-Assisted Controllers
 
-These surfaces pair cleanly with CommandPost v3 using their supplied configurator or companion layer.
+These surfaces pair cleanly with **CommandPost v3** using their supplied configurator or companion layer.
 
 | Brand | Supported Models | Setup Notes |
 | --- | --- | --- |
