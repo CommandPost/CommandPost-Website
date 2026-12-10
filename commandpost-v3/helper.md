@@ -1,4 +1,4 @@
-# Download Helper & GitHub Downloads
+# Optional Downloads
 
 **CommandPost v3** itself is installed from the [Mac App Store](/commandpost-v3/buy/) (or TestFlight) and runs inside Apple's App Sandbox. Alongside the main app, we publish **eight optional, signed and notarised companion installers** on [GitHub Releases](https://github.com/CommandPost/CommandPost/releases) — **CommandPost Helper**, the **Adobe Mercury Transmit plug-in**, three **Apple Motion NLE plug-ins**, and three **External Action Plugins** for Stream Deck, Logitech Options+ / Loupedeck and Raycast.
 
