@@ -26,11 +26,11 @@ It also has deep support for **Avid Media Composer**, **Adobe Creative Cloud** a
 
 However it's not _just_ for video editors, it also has deep support for:
 
-- Toom Boom Storyboard Pro
-- Toom Boom Harmony
+- Toon Boom Storyboard Pro
+- Toon Boom Harmony
 - Slack
 - Raycast
-- Pixelmater Pro
+- Pixelmator Pro
 - Pages
 - Numbers
 - Motion
@@ -39,6 +39,7 @@ However it's not _just_ for video editors, it also has deep support for:
 - Keynote
 - Discord
 - Capture One
+- Avid Pro Tools
 - Adobe Photoshop
 - Adobe Lightroom Classic
 - Adobe Lightroom
