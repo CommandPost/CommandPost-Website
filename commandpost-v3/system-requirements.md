@@ -15,7 +15,7 @@
 
 **CommandPost v3** on the Mac App Store runs in Apple's App Sandbox and works without any additional software for direct control surfaces, companion devices, MIDI, OSC, HTTP requests, file transforms and sandbox-safe Mac actions.
 
-To control other applications via macOS Accessibility, post keyboard or mouse input, run host scripts or read media sidecar files for Sony Timecode Repair, install the matching version of the signed and notarised [CommandPost Helper](/commandpost-v3/helper/).
+To control other applications via macOS Accessibility, post keyboard or mouse input, run host scripts, read media sidecar files for Sony Timecode Repair or automatically pair the Adobe Mercury Transmit plug-in, install the matching version of the signed and notarised [CommandPost Helper](/commandpost-v3/helper/).
 
 ---
 
@@ -36,9 +36,14 @@ CommandPost v3 can trigger shortcuts, menu items and window actions in any macOS
 | **Adobe Premiere Pro** | 27.0.0 |
 | **Adobe Photoshop** | 28.0.0 |
 | **Adobe After Effects** | 27.0.0 |
-| **Adobe Lightroom Classic** | 16.0.1 _(Lightroom cloud is not supported)_ |
+| **Adobe Audition** | 27.0.0 |
+| **Adobe Animate** | 27.0.1 |
+| **Adobe Lightroom Classic** | 16.0.1 |
+| **Adobe Lightroom (Desktop)** | 10.0 |
 | **Avid Media Composer** | 2023.8 |
+| **Avid Pro Tools** | 25.6 (2025.06) |
 | **Capture One** | 16.9.1 |
+| **Toon Boom Harmony & Storyboard Pro** | 25.0 |
 | **Jumper** | Build 3658 |
 
 See [Integrations](/commandpost-v3/integrations/) for details on what each app supports and [Control Surfaces](/commandpost-v3/control-surfaces/) for the full list of supported hardware.

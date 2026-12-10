@@ -1,6 +1,6 @@
 # Control Surfaces
 
-**CommandPost v3** connects directly to **73 dedicated hardware models across 24 brands**, **15 shortcut and vendor-assisted controller profiles**, standard Mac inputs, companion Apple devices and embedded host panels — natively on **Apple silicon Macs**.
+**CommandPost v3** connects directly to **74 dedicated hardware models across 25 brands**, **15 shortcut and vendor-assisted controller profiles**, standard Mac inputs, companion Apple devices and embedded host panels — natively on **Apple silicon Macs**.
 
 Most direct hardware surfaces require **no vendor software or drivers**, work across Final Cut Pro and every other macOS application CommandPost controls, and support multiple identical units of the same model at the same time.
 
@@ -31,6 +31,7 @@ These control surfaces talk directly to **CommandPost v3** without needing vendo
 | **Logitech** | Craft Crown | USB Unifying receiver and Bluetooth (dial rotation, press, touch, proximity & backlight) |
 | **Logitech** | G13 | USB HID (keys, 4-way & analogue thumbstick, monochrome LCD with custom labels and live app/bank status, RGB backlight & Logitech Gaming Software XML profile import) |
 | **Loupedeck** | Original Loupedeck, Loupedeck+, Loupedeck CT, Loupedeck CT revision 2, Loupedeck Live, Loupedeck Live S | USB serial, network or CoreMIDI depending on model; includes CT interactive 240×240 wheel widgets (2D colour wheel, live slider ring, haptic list scrub & 2D diagonal drag), hardware **Fn** Hold/Latch layer, per-dial side **Strip Tap** zones with Bar/Arc gauges, Live S dial overlays, independent knob pages, optional RGB565 dithering & `.lp5` profile import |
+| **Mackie** | HUI (also Baby HUI and controllers in HUI mode) | MIDI (native HUI protocol with no DAW required; on the full-size HUI and HUI-mode desks: touch-sensitive motorised faders, V-Pots with LED rings, jog wheel, scribble strips, main LCD, timecode & meters. Baby HUI and smaller controllers use the subset of controls and displays they have) |
 | **Microsoft** | Surface Dial | Bluetooth HID (rotation, press & haptic click) |
 | **Monogram** | Monogram Creative Console | USB serial (Core, Button, Dial, Slider, Essential Keys, Orbiter & Mini modules discovered dynamically) |
 | **nOb Control** | nOb | USB HID (taken exclusively for CommandPost so the knob does not move your pointer) |
