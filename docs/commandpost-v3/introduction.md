@@ -6,7 +6,7 @@
 [**Buy now** on the **App Store**](/commandpost-v3/buy/)
 !!!
 
-**CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
+**CommandPost v3** is a _insanely_ powerful software platform that makes your macOS life **faster** and **lots more fun** (let's face it, everything is better with more buttons!). 🎛️
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
@@ -26,29 +26,29 @@ It also has deep support for **Avid Media Composer**, **Adobe Creative Cloud** a
 
 However it's not _just_ for video editors, it also has deep support for:
 
-- Toom Boom Storyboard Pro
-- Toom Boom Harmony
-- Slack
-- Raycast
-- Pixelmater Pro
-- Pages
-- Numbers
-- Motion
-- MainStage
-- Logic Pro
-- Keynote
-- Discord
-- Capture One
-- Adobe Photoshop
-- Adobe Lightroom Classic
-- Adobe Lightroom
-- Adobe Audition
-- Adobe Animate
 - Adobe After Effects
+- Adobe Animate
+- Adobe Audition
+- Adobe Lightroom
+- Adobe Lightroom Classic
+- Adobe Photoshop
+- Capture One
+- Discord
+- Keynote
+- Logic Pro
+- MainStage
+- Motion
+- Numbers
+- Pages
+- Pixelmater Pro
+- Raycast
+- Slack
+- Toom Boom Harmony
+- Toom Boom Storyboard Pro
 
 It also has **extensive** control surface support that doesn't require any additional software - allowing you to control your Mac _anyway_ you want.
 
-It has deep MCP support - so LLM's can drive _every_ aspect of CommandPost.
+It has deep **MCP support** - so LLM's can drive _every_ aspect of CommandPost.
 
 Combine CommandPost v3 with [Jumper](https://getjumper.io/?ref=fcpcafe), your favourite LLM (such as Claude, Codex, or Gemini), and your favourite NLE - and you can do INSANE things.
 
