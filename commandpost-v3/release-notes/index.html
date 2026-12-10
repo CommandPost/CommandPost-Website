@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850248776988">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850248970097">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.850248776988" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850248970097" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850248776988" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850248970097" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850248776988" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850248970097" data-turbo-eval="false" defer></script>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
@@ -289,6 +289,38 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="commandpost-v320-8191">CommandPost v3.2.0 (8191)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>To be confirmed <em>(draft, will be updated as the remaining Build 8191 work merges)</em></li>
+<li>Matching CommandPost Helper: link to be added when the 3.2.0-build-8191 release is published.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features</strong></p>
+<ul>
+<li>Added <strong>Analysed Final Cut Pro Library Search</strong> so <strong>Master Library Search</strong> finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords (<a href="https://github.com/CommandPost/CommandPost/issues/3626" class="outbound" target="_blank"><span>#3626</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>). Thanks FernKraft!</li>
+<li>Added native <strong>Mackie HUI</strong> support for the Mackie HUI, Baby HUI and controllers in HUI mode, with motorised faders, V-Pots, scribble strips, timecode and meters.</li>
+<li>Added <strong>Final Cut Pro Appearance, Marker &amp; Import Windows</strong> control, so the Timeline and Browser <strong>Clip Appearance</strong> popovers, the <strong>Marker Editor</strong>, the <strong>Transcode Media</strong> sheet and the <strong>Media Import</strong> window can be driven with the Window or Inspector actions. Marker and Transcode changes stay staged until you choose <strong>Done</strong> or <strong>OK</strong>.</li>
+<li>Added a <strong>Clear All</strong> button in Settings that clears every function of the selected control in one undoable step. Thanks Larrie X!</li>
+<li>Added <strong>After Effects</strong> animation preset, mask feather, opacity and expansion, <strong>Show Render Queue</strong> and <strong>Start Render</strong> actions, and <strong>Avid Pro Tools</strong> AudioSuite actions that follow the Flat List and Manufacturer layouts.</li>
+<li>Added <strong>Mercury Transmit Auto-Pairing</strong>: with CommandPost Helper installed, the Mercury Transmit plug-in in Adobe Premiere Pro, After Effects and Audition pairs automatically once CommandPost has verified Adobe&#x27;s signature.</li>
+<li>Expanded control surface support with <strong>Sleep and Lock Blackout</strong> on the <strong>Ulanzi D200H</strong> and <strong>D200X</strong>, <strong>Logitech G13</strong>, <strong>Xencelabs Quick Keys</strong> and <strong>Avid MC Color</strong>, <strong>MIDI 2.0</strong> groups and per-note controls, and <strong>DualSense adaptive trigger</strong> actions.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F528;</span> Improvements</strong></p>
+<ul>
+<li>Kept fast <strong>Scale</strong> and <strong>Position X and Y</strong> dial turns in Final Cut Pro responsive: switching between axes no longer rebuilds the Inspector, and <strong>Scroll Mouse</strong> dials on TourBox, Loupedeck, Stream Deck +, MIDI and other surfaces no longer queue up and stall. Thanks Larrie X!</li>
+<li>Restored fast-turn joining for After Effects, Premiere Pro and held-drag dial turns on non-panel surfaces, and <strong>Tangent</strong> and <strong>Blackmagic Micro Color Panel</strong> trackballs now pair held drags on both axes.</li>
+<li>Added a revertible <strong>Loupedeck</strong> placeholder upgrade notice, Loupedeck CT 2D wheel drag in printed bank sheets and <strong>Work Louder</strong> status in Hardware Settings. Razer keypads now stay lit in Manual Off when a control is set to Run While Off.</li>
+<li>Listed the Duplicate Color Mask, Color Mask type and softness, single-view wheel and curve, and Match Color Apply and Cancel actions from Build 8181 in the Final Cut Pro action register.</li>
+<li>Made <strong>Rec. 601</strong> sources read the same in the 2D and 3D <strong>Pro Scopes</strong>, and Premiere Pro captions now read as plain text in project inspections.</li>
+<li>Container presets, effects and transitions, the dial turns and new Final Cut Pro windows, Mercury Transmit auto-pairing and the After Effects and Pro Tools actions need the updated <strong>CommandPost Helper</strong>.</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F41E;</span> Bug Fixes</strong></p>
+<ul>
+<li>Fixed effects, transitions, titles and generators not applying reliably from the <strong>Search Console</strong> and <strong>Loupedeck CT</strong> with large third-party plug-in libraries, including when Final Cut Pro is not in front (<a href="https://github.com/CommandPost/CommandPost/issues/3623" class="outbound" target="_blank"><span>#3623</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>). Thanks Jonathan Kesselman and Nariman Gafurov!</li>
+<li>Fixed <strong>Final Cut Pro Creator Studio</strong> effects and colour presets saved in its container folder not appearing as actions (<a href="https://github.com/CommandPost/CommandPost/issues/3622" class="outbound" target="_blank"><span>#3622</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>). Thanks TechMixr!</li>
+<li>Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!</li>
+</ul>
+<hr>
 <h3 id="commandpost-v314-8190">CommandPost v3.1.4 (8190)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
