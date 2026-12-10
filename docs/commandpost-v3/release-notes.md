@@ -1,5 +1,35 @@
 # Release Notes
 
+### CommandPost v3.2.0 (8191)
+
+**🎉 Released:**
+- To be confirmed *(draft, will be updated as the remaining Build 8191 work merges)*
+- Matching CommandPost Helper: link to be added when the 3.2.0-build-8191 release is published.
+
+**🎉 New Features**
+- Added **Analysed Final Cut Pro Library Search** so **Master Library Search** finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords ([#3626](https://github.com/CommandPost/CommandPost/issues/3626)). Thanks FernKraft!
+- Added native **Mackie HUI** support for the Mackie HUI, Baby HUI and controllers in HUI mode, with motorised faders, V-Pots, scribble strips, timecode and meters.
+- Added **Final Cut Pro Appearance, Marker & Import Windows** control, so the Timeline and Browser **Clip Appearance** popovers, the **Marker Editor**, the **Transcode Media** sheet and the **Media Import** window can be driven with the Window or Inspector actions. Marker and Transcode changes stay staged until you choose **Done** or **OK**.
+- Added a **Clear All** button in Settings that clears every function of the selected control in one undoable step. Thanks Larrie X!
+- Added **After Effects** animation preset, mask feather, opacity and expansion, **Show Render Queue** and **Start Render** actions, and **Avid Pro Tools** AudioSuite actions that follow the Flat List and Manufacturer layouts.
+- Added **Mercury Transmit Auto-Pairing**: with CommandPost Helper installed, the Mercury Transmit plug-in in Adobe Premiere Pro, After Effects and Audition pairs automatically once CommandPost has verified Adobe's signature.
+- Expanded control surface support with **Sleep and Lock Blackout** on the **Ulanzi D200H** and **D200X**, **Logitech G13**, **Xencelabs Quick Keys** and **Avid MC Color**, **MIDI 2.0** groups and per-note controls, and **DualSense adaptive trigger** actions.
+
+**🔨 Improvements**
+- Kept fast **Scale** and **Position X and Y** dial turns in Final Cut Pro responsive: switching between axes no longer rebuilds the Inspector, and **Scroll Mouse** dials on TourBox, Loupedeck, Stream Deck +, MIDI and other surfaces no longer queue up and stall. Thanks Larrie X!
+- Restored fast-turn joining for After Effects, Premiere Pro and held-drag dial turns on non-panel surfaces, and **Tangent** and **Blackmagic Micro Color Panel** trackballs now pair held drags on both axes.
+- Added a revertible **Loupedeck** placeholder upgrade notice, Loupedeck CT 2D wheel drag in printed bank sheets and **Work Louder** status in Hardware Settings. Razer keypads now stay lit in Manual Off when a control is set to Run While Off.
+- Listed the Duplicate Color Mask, Color Mask type and softness, single-view wheel and curve, and Match Color Apply and Cancel actions from Build 8181 in the Final Cut Pro action register.
+- Made **Rec. 601** sources read the same in the 2D and 3D **Pro Scopes**, and Premiere Pro captions now read as plain text in project inspections.
+- Container presets, effects and transitions, the dial turns and new Final Cut Pro windows, Mercury Transmit auto-pairing and the After Effects and Pro Tools actions need the updated **CommandPost Helper**.
+
+**🐞 Bug Fixes**
+- Fixed effects, transitions, titles and generators not applying reliably from the **Search Console** and **Loupedeck CT** with large third-party plug-in libraries, including when Final Cut Pro is not in front ([#3623](https://github.com/CommandPost/CommandPost/issues/3623)). Thanks Jonathan Kesselman and Nariman Gafurov!
+- Fixed **Final Cut Pro Creator Studio** effects and colour presets saved in its container folder not appearing as actions ([#3622](https://github.com/CommandPost/CommandPost/issues/3622)). Thanks TechMixr!
+- Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!
+
+---
+
 ### CommandPost v3.1.4 (8190)
 
 **🎉 Released:**
