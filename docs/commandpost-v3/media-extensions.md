@@ -1,4 +1,4 @@
-# Media Extension
+# Media Extensions
 
 **CommandPost v3** includes built-in, Apple-sandboxed macOS **Media Extensions** for **Apple silicon Macs**. Once enabled in macOS System Settings, they bring native playback, import and live non-destructive Camera RAW development for cinema RAW formats, RAW still images and RAW image sequences to **Final Cut Pro**, **Motion**, **Compressor**, **QuickTime Player** and other macOS applications built on Apple's AVFoundation and VideoToolbox frameworks.
 
@@ -46,8 +46,8 @@ Some formats use dedicated CommandPost file extensions (matched case-insensitive
 
 CommandPost v3's Media Extensions are deliberately scoped so they never clash with Apple's built-in importers or third-party Media Extensions:
 
+- **Blackmagic RAW (`.braw`):** Never claimed by CommandPost — please use [BRAW Toolbox](https://brawtoolbox.fcp.cafe) instead.
 - **Standard RED `.r3d`:** Never claimed by CommandPost — left to Final Cut Pro's built-in RED support and RED workflows. Standard RED `.r3d` files are rejected cleanly even if renamed to `.r3dcp`.
-- **Blackmagic RAW (`.braw`):** Never claimed by CommandPost — left to dedicated extensions such as **BRAW Toolbox** with zero conflict.
 - **Standard `.mxf`:** Never claimed by CommandPost — left to Apple's built-in MXF importer and other MXF workflows.
 - **Standard still RAW extensions (`.dng`, `.nef`, `.cr3`, `.cr2`, `.arw`, `.raf`, etc.):** Left to macOS, Finder, Photos and Final Cut Pro's native still importer; use `.*cp` or `.cpraw` when you want Media Extension playback and live RAW processing.
 - **Unsupported compressed variants:** Compressed ARRIRAW HDE, ARRICORE, Sony X-OCN MXF, JPEG-compressed `.cine` and Delta/LZMA-compressed `.mlv` files are rejected cleanly with an unsupported-format error.
