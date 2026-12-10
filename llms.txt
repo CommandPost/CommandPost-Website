@@ -9,6 +9,7 @@
 - [System Requirements](https://commandpost.fcp.cafe/commandpost-v3/system-requirements.md): Platform
 - [Control Surfaces](https://commandpost.fcp.cafe/commandpost-v3/control-surfaces.md): CommandPost v3 connects directly to 73 dedicated hardware models across 24 brands, 15 shortcut and vendor-assisted controller profiles, standard Mac inputs, companion Apple devices and embedded host panels — natively on Apple silicon Macs.
 - [Integrations](https://commandpost.fcp.cafe/commandpost-v3/integrations.md): CommandPost v3 runs natively on Apple silicon Macs (arm64 only; Intel Macs and Rosetta are not supported). It can automate any macOS application through
+- [Media Extension](https://commandpost.fcp.cafe/commandpost-v3/media-extension.md): CommandPost v3 includes built-in, Apple-sandboxed macOS Media Extensions for Apple silicon Macs. Once enabled in macOS System Settings, they bring native
 - [Support](https://commandpost.fcp.cafe/commandpost-v3/support.md): The best place to get support is the FCP Cafe Discord.
 - [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v3/faq.md): Back in 2016, FCPX Hacks was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
 - [Troubleshooting](https://commandpost.fcp.cafe/commandpost-v3/troubleshooting.md): Coming soon!
