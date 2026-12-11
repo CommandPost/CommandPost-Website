@@ -83,6 +83,9 @@ jobs:
 
     runs-on: ubuntu-latest
 
+    env:
+      PILLOW_VERSION: "12.2.0"
+
     permissions:
       contents: write
 
@@ -96,18 +99,21 @@ jobs:
       # Retype 4.6.0 intermittently crashes during its parallel deploy phase
       # ("A concurrent update was performed on this collection..." or
       # "capacity ('-2') must be a non-negative value"). It's a race inside
-      # Retype, not a content problem, so retry the build once before failing.
+      # Retype, not a content problem, so limit concurrency and retry once.
       - id: retype-build
         uses: retypeapp/action-build@latest
         continue-on-error: true
         env:
           RETYPE_KEY: ${{ secrets.RETYPE_SECRET }}
+          # Work around Retype 4.6.0's concurrent file-copy cache corruption.
+          DOTNET_PROCESSOR_COUNT: "1"
 
       - name: Retry Retype build
         if: steps.retype-build.outcome == 'failure'
         uses: retypeapp/action-build@latest
         env:
           RETYPE_KEY: ${{ secrets.RETYPE_SECRET }}
+          DOTNET_PROCESSOR_COUNT: "1"
 
       # Retype's client reapplies image attributes in markup order. Setting src
       # before loading starts the download even for an offscreen image.
@@ -115,6 +121,23 @@ jobs:
         run: |
           find "$RETYPE_OUTPUT_PATH" -type f -name '*.html' -exec \
             perl -pi -e 's/<img\b([^>]*?) loading="lazy"/<img loading="lazy"$1/g' {} +
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Cache image previews between builds
+        uses: actions/cache@v4
+        with:
+          path: ${{ runner.temp }}/commandpost-image-cache
+          key: image-previews-pillow-${{ env.PILLOW_VERSION }}-${{ hashFiles('.github/scripts/optimize-images.py') }}-${{ hashFiles('docs/static/**/*.png', 'docs/static/**/*.jpg', 'docs/static/**/*.jpeg') }}
+          restore-keys: |
+            image-previews-pillow-${{ env.PILLOW_VERSION }}-${{ hashFiles('.github/scripts/optimize-images.py') }}-
+
+      - name: Optimize article images
+        run: |
+          python -m pip install "Pillow==${PILLOW_VERSION}"
+          python .github/scripts/optimize-images.py "$RETYPE_OUTPUT_PATH" "$RUNNER_TEMP/commandpost-image-cache"
 
       - uses: retypeapp/action-github-pages@latest
         with:
