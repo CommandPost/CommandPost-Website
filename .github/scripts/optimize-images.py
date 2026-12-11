@@ -113,7 +113,7 @@ class PageImages(HTMLParser):
         # Let the browser discover the lead image immediately, including on blog posts with an author avatar.
         lead = not self.seen_image or (figure and not self.seen_figure)
         if lead and (attrs.get("loading") or "").lower() == "lazy":
-            updated = re.sub(r"""\s+loading=(?:"lazy"|'lazy'|lazy)(?=\s|/?>)""", "", updated, flags=re.IGNORECASE)
+            updated = re.sub(r"""\s+loading\s*=\s*(?:"lazy"|'lazy'|lazy)(?=\s|/?>)""", "", updated, flags=re.IGNORECASE)
         elif not lead and "loading" not in attrs and attrs.get("fetchpriority") != "high":
             updated = updated[:4] + ' loading="lazy"' + updated[4:]
         self.seen_image = True
