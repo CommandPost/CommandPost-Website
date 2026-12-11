@@ -14,8 +14,6 @@ We also keep track of the most popular feature requests, based on the amount of 
 
 Here's a list of the **30 most popular** CommandPost feature requests:
 
-- [Allow searching of analysed Final Cut Pro metadata (December 8, 2026)](https://github.com/CommandPost/CommandPost/issues/3626)
-
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -23,8 +21,6 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost feature requests:
-
-- [Allow searching of analysed Final Cut Pro metadata (December 8, 2026)](https://github.com/CommandPost/CommandPost/issues/3626)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 

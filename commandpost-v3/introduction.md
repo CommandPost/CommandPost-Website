@@ -106,6 +106,10 @@ You can find lots more videos on the [CommandPost v2 section](/commandpost-v2/vi
 
 ---
 
+![](/static/commandpost-vision-pro.png){loading="lazy"}
+
+---
+
 ### Built for Professionals
 
 We developed new **CommandPost v2** features especially for **[Apollo: Missions to the Moon](https://www.imdb.com/title/tt9782756/)**, edited by [David Tillman](https://twitter.com/davidtillman).

@@ -14,9 +14,6 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
-- [Effects & Transitions not applying (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3623)
-- [Creator Studio saves presets to the container path, but CommandPost reads the non-container path (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3622)
-
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -24,9 +21,6 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
-
-- [Effects & Transitions not applying (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3623)
-- [Creator Studio saves presets to the container path, but CommandPost reads the non-container path (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3622)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
