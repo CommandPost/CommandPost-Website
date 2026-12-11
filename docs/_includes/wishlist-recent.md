@@ -1,1 +1,0 @@
-- [Allow searching of analysed Final Cut Pro metadata (December 8, 2026)](https://github.com/CommandPost/CommandPost/issues/3626)
