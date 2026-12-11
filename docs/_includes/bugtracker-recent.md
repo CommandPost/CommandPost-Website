@@ -1,2 +1,0 @@
-- [Effects & Transitions not applying (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3623)
-- [Creator Studio saves presets to the container path, but CommandPost reads the non-container path (December 7, 2026)](https://github.com/CommandPost/CommandPost/issues/3622)
