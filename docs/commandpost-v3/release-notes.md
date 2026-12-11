@@ -4,7 +4,6 @@
 
 **🎉 Released:**
 - Friday 11th December 2026
-- Matching signed and notarised companion installers on the [3.2.0-build-8191 release](https://github.com/CommandPost/CommandPost/releases/tag/3.2.0-build-8191): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Helper-3.2.0-8191.dmg), [Adobe Mercury Transmit plug-in](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Transmit-Adobe-3.2.0-8191.pkg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Resolve-3.2.0-8191.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Premiere-3.2.0-8191.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Avid-3.2.0-8191.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-StreamDeck-Plugin-3.2.0-8191.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Logitech-Plugin-3.2.0-8191.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Raycast-Plugin-3.2.0-8191.pkg).
 
 **🎉 New Features**
 - Added **Analysed Final Cut Pro Library Search** so **Master Library Search** finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords ([#3626](https://github.com/CommandPost/CommandPost/issues/3626)). Thanks FernKraft!
@@ -38,7 +37,7 @@
 ### CommandPost v3.1.4 (8190)
 
 **🎉 Released:**
-- Thursday 10th December 2026 *(Currently in App Review)*
+- Thursday 10th December 2026
 
 **🎉 New Features**
 - Added direct USB and Bluetooth support for the **XPPen Pilot Pro Editing Console** (`ACC02-A`), verified **Ulanzi Deck Dock D200H** support ([#3520](https://github.com/CommandPost/CommandPost/issues/3520)), and added the **Razer Stream Controller X**. Thanks Scott Simmons and captvid-cmd!
