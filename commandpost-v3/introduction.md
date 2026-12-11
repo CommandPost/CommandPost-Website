@@ -10,52 +10,85 @@
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
-This isn't some new vibe-coded... _thing_. It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
+It's updated... [a lot](/commandpost-v3/release-notes/). 🔥
 
-[![](/static/commandpost-logo.jpg)]()
+---
 
-It's been used for projects at **Netflix**, **Pixar** and the **BBC**. People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
+![](/static/commandpost-logo.jpg){loading="lazy"}
+
+---
+
+### Handcrafted
+
+This isn't some new vibe-coded... _thing_.
+
+It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
+
+It's been used for projects at **Netflix**, **Pixar** and the **BBC**.
+
+People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
 All of the 2024-2026 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
 
-**CommandPost v3** has been written in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's.
+**CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's and the latest macOS release.
 
-It adds **tens of thousands** of actions for Apple’s [Final Cut Pro](https://www.apple.com/final-cut-pro/) to make it even better and more enjoyable to edit with.
+---
 
-It also has deep support for **Avid Media Composer**, **Adobe Creative Cloud** and **Blackmagic DaVinci Resolve** - it's the go-to tool for professional video editors.
+### Game Changer
+
+We don't use this term lightly! **CommandPost v3** includes...
+
+- Built-in Automation Engine, Triggers, Watch Folders & Everyday Mac Utilities
+- iPhone, iPad, Apple Vision Pro & Apple Watch Companion Apps
+- Embedded Host Panels Across Every Major NLE & Photoshop plus Optional Vendor Plugins
+- Studio Lighting, Broadcast, Audio & Production Hardware Control (Plus Pro Tools & Compressor)
+- A/V Output Monitor, Live Remote Clean Feeds & Volumetric 3D Scopes
+- Apple Motion Template Plug-ins for DaVinci Resolve, Adobe Premiere, Avid Media Composer and even Finder's Quick Look
+- Built-in Native macOS Media Extensions (Camera RAW & Cinema Formats)
+- Cross-NLE Interchange & Final Cut Pro Team Collaboration
+- Sandboxed Post-Production Media, QC & Library Toolkits
+- Control Surface Power-User Ecosystem & Zero-Hardware Entry
+
+---
+
+### Universal
+
+**CommandPost v3** has deep support for **Avid Media Composer**, **Adobe Creative Cloud** and **Blackmagic DaVinci Resolve** - it's the go-to tool for professional video editors.
 
 However it's not _just_ for video editors, it also has deep support for:
 
-- Toon Boom Storyboard Pro
-- Toon Boom Harmony
-- Slack
-- Raycast
-- Pixelmator Pro
-- Pages
-- Numbers
-- Motion
-- MainStage
-- Logic Pro
-- Keynote
-- Discord
-- Capture One
-- Avid Pro Tools
-- Adobe Photoshop
-- Adobe Lightroom Classic
-- Adobe Lightroom
-- Adobe Audition
-- Adobe Animate
 - Adobe After Effects
+- Adobe Animate
+- Adobe Audition
+- Adobe Lightroom
+- Adobe Lightroom Classic
+- Adobe Photoshop
+- Avid Pro Tools
+- Capture One
+- Discord
+- Keynote
+- Logic Pro
+- MainStage
+- Motion
+- Numbers
+- Pages
+- Pixelmator Pro
+- Raycast
+- Slack
+- Toon Boom Harmony
+- Toon Boom Storyboard Pro
 
 It also has **extensive** control surface support that doesn't require any additional software - allowing you to control your Mac _anyway_ you want.
 
-It has deep MCP support - so LLM's can drive _every_ aspect of CommandPost.
+It has deep **MCP support** - so LLM's can drive _every_ aspect of CommandPost.
 
-Combine CommandPost v3 with [Jumper](https://getjumper.io/?ref=fcpcafe), your favourite LLM (such as Claude, Codex, or Gemini), and your favourite NLE - and you can do INSANE things.
+Combine **CommandPost v3** with [Jumper](https://getjumper.io/?ref=fcpcafe), your favourite LLM (such as Claude, Codex, or Gemini), and your favourite NLE - and you can do **INSANE** things. 🤯
 
 It's the most powerful assistant editor you'll ever have, regardless of what software or hardware you use. 🔥
 
-Onwards & Upwards!
+Onwards & Upwards! xx
+
+---
 
 ![](/static/commandpost-v3-01.png){loading="lazy"}
 
@@ -98,6 +131,8 @@ It has built-in actions for Final Cut Pro v13's new `fcptool`.
 
 It has deep support of Final Cut Pro, and includes an insanely powerful Workflow Extension.
 
+---
+
 ![](/static/commandpost-v3-06.png){loading="lazy"}
 
 ---
@@ -107,6 +142,8 @@ It has deep support of Final Cut Pro, and includes an insanely powerful Workflow
 **CommandPost v3** has deep LLM support - with built-in support for the **Model Context Protocol (MCP)**.
 
 Anything CommandPost can do... can be triggered by Claude, Codex, Copilot, Siri, or your favourite local LLM.
+
+---
 
 ![](/static/commandpost-v3-07.png){loading="lazy"}
 
@@ -122,6 +159,8 @@ CommandPost has been **built by filmmakers, for filmmakers**.
 However, it's also used by photographers, developers, scientists and macOS power users all over the world to seriously speed up mundane tasks through powerful and customisable automation tools.
 
 Yes, we really do have someone in Antarctica using CommandPost on their MacBook Pro. 🤯
+
+---
 
 ![](/static/commandpost-v3-02.png){loading="lazy"}
 
@@ -143,6 +182,8 @@ You can basically control **ANYTHING** on your Mac with a huge range of control 
 
 **[Tangent](/commandpost-v2/control-surfaces/tangent/)**, **[Monogram](/commandpost-v2/control-surfaces/monogram/)** and **[Loupedeck](/commandpost-v2/control-surfaces/loupedeck/)** all officially rely on CommandPost v2 for Final Cut Pro support.
 
+---
+
 ![](/static/commandpost-v3-04.png){loading="lazy"}
 
 ---
@@ -155,6 +196,8 @@ You can basically control **ANYTHING** on your Mac with a huge range of control 
 **CommandPost v3** has an insanely powerful **Search** that allows you to trigger ALL of CommandPost's actions.
 
 Like Spotlight, this is accessible system-wide, so you can trigger ANY action right from your keyboard.
+
+---
 
 ![](/static/commandpost-v3-05.png){loading="lazy"}
 
@@ -169,6 +212,8 @@ Like Spotlight, this is accessible system-wide, so you can trigger ANY action ri
 
 There's literally THOUSANDS of actions in CommandPost for controlling your favourite apps in almost UNLIMITED ways.
 
+---
+
 ![](/static/commandpost-v3-03.png){loading="lazy"}
 
 ---
@@ -182,6 +227,8 @@ CommandPost can do complex things with a single keystroke or button press.
 
 It has some INSANELY powerful actions.
 
+---
+
 ![](/static/commandpost-v3-08.png){loading="lazy"}
 
 ---
@@ -194,6 +241,8 @@ It has some INSANELY powerful actions.
 Whilst CommandPost was originally designed with Final Cut Pro in mind, it can actually control **ANY** Mac application.
 
 The Search will also list all your [Keyboard Maestro](https://www.keyboardmaestro.com/) macros, macOS Shortcuts and even AppleScript's!
+
+---
 
 ![](/static/commandpost-v3-09.png){loading="lazy"}
 
