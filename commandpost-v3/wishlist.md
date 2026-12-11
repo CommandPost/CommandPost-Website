@@ -14,6 +14,8 @@ We also keep track of the most popular feature requests, based on the amount of 
 
 Here's a list of the **30 most popular** CommandPost feature requests:
 
+- [Add control surface panel for Behringer X-Touch One (December 11, 2026)](https://github.com/CommandPost/CommandPost/issues/3627)
+
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -21,6 +23,8 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost feature requests:
+
+- [Add control surface panel for Behringer X-Touch One (December 11, 2026)](https://github.com/CommandPost/CommandPost/issues/3627)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
