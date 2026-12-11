@@ -3,14 +3,16 @@
 **The Swiss Army Knife for Hardcore Mac Nerds**
 
 !!!success
-[**Buy now** on the **App Store**](/commandpost-v3/buy/)
+[Buy now on the Apple App Store!](/commandpost-v3/buy/)
 !!!
 
-**CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
+**CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun** - everything is better with more buttons! 🎛️
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
 It's updated... [a lot](/commandpost-v3/release-notes/). 🔥
+
+Let the adventure begin...
 
 ---
 
@@ -28,9 +30,15 @@ It's been used for projects at **Netflix**, **Pixar** and the **BBC**.
 
 People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
-All of the 2024-2026 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
+All of the 2024 to 2026 **Apple Worldwide Developer Conference (WWDC)** session videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
 
 **CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's and the latest macOS release.
+
+There's is a HUGE amount of blood, sweat, tears, wires and knobs invested in CommandPost.
+
+---
+
+![](/static/stats.png){loading="lazy"}
 
 ---
 
@@ -49,11 +57,18 @@ We don't use this term lightly! **CommandPost v3** includes...
 - Sandboxed Post-Production Media, QC & Library Toolkits
 - Control Surface Power-User Ecosystem & Zero-Hardware Entry
 
+**CommandPost v2** had a LOT of functionality. **CommandPost v3** takes it to an entirely new dimension. 🤯
+
+
+---
+
+![](/static/commandpost-resolve.jpg){loading="lazy"}
+
 ---
 
 ### Universal
 
-**CommandPost v3** has deep support for **Avid Media Composer**, **Adobe Creative Cloud** and **Blackmagic DaVinci Resolve** - it's the go-to tool for professional video editors.
+**CommandPost v3** has deep support for **Final Cut Pro**, **Avid Media Composer**, **Adobe Creative Cloud** and **Blackmagic DaVinci Resolve** - it's the go-to tool for professional video editors.
 
 However it's not _just_ for video editors, it also has deep support for:
 
@@ -85,8 +100,6 @@ It has deep **MCP support** - so LLM's can drive _every_ aspect of CommandPost.
 Combine **CommandPost v3** with [Jumper](https://getjumper.io/?ref=fcpcafe), your favourite LLM (such as Claude, Codex, or Gemini), and your favourite NLE - and you can do **INSANE** things. 🤯
 
 It's the most powerful assistant editor you'll ever have, regardless of what software or hardware you use. 🔥
-
-Onwards & Upwards! xx
 
 ---
 
@@ -123,7 +136,11 @@ We've also built custom tools for Denmark’s second largest production company,
 
 [![](/static/blood-and-gold.jpg){loading="lazy"}](https://www.youtube.com/watch?v=mqNzrsUerYw)
 
-We can't wait to see what people do with CommandPost v3!
+We can't wait to see what people do with **CommandPost v3**!
+
+---
+
+![](/static/commandpost-avid.jpg){loading="lazy"}
 
 ---
 
