@@ -32,7 +32,7 @@ It's been used for projects at **Netflix**, **Pixar** and the **BBC**.
 
 People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
-All of the 2024 to 2026 **Apple Worldwide Developer Conference (WWDC)** session videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
+All of the 2021 to 2026 **Apple Worldwide Developer Conference (WWDC)** session videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
 
 **CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's and the latest macOS release.
 
