@@ -3,8 +3,8 @@
 ### CommandPost v3.2.0 (8191)
 
 **🎉 Released:**
-- To be confirmed
-- Matching CommandPost Helper and companion installers: links to be added when the `3.2.0-build-8191` GitHub Release is published.
+- Friday 11th December 2026
+- Matching signed and notarised companion installers on the [3.2.0-build-8191 release](https://github.com/CommandPost/CommandPost/releases/tag/3.2.0-build-8191): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Helper-3.2.0-8191.dmg), [Adobe Mercury Transmit plug-in](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Transmit-Adobe-3.2.0-8191.pkg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Resolve-3.2.0-8191.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Premiere-3.2.0-8191.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Motion-Avid-3.2.0-8191.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-StreamDeck-Plugin-3.2.0-8191.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Logitech-Plugin-3.2.0-8191.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.2.0-build-8191/CommandPost-Raycast-Plugin-3.2.0-8191.pkg).
 
 **🎉 New Features**
 - Added **Analysed Final Cut Pro Library Search** so **Master Library Search** finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords ([#3626](https://github.com/CommandPost/CommandPost/issues/3626)). Thanks FernKraft!
@@ -31,6 +31,7 @@
 - Fixed **Final Cut Pro Creator Studio** effects and colour presets saved in its container folder not appearing as actions ([#3622](https://github.com/CommandPost/CommandPost/issues/3622)). Thanks TechMixr!
 - Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!
 - Fixed stale **CommandPost Helper** feedback remaining visible after a Helper restart succeeds, and ensured authenticated Helper sessions that still require permissions report clear permission guidance.
+- Fixed **A/V Output Monitor** responsive window layout, scopes toolbar overlap, inspector clipping and popover positioning across narrow and right-to-left layouts.
 
 ---
 
