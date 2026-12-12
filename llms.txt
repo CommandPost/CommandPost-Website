@@ -19,7 +19,7 @@
 - [Release Notes](https://commandpost.fcp.cafe/commandpost-v3/release-notes.md): 🎉 Released:
 - [Credits](https://commandpost.fcp.cafe/commandpost-v3/credits.md): CommandPost was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
 - [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v3/privacy.md): This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.
-- [Contribute](https://commandpost.fcp.cafe/commandpost-v3/contribute.md): The CommandPost website is entirely open source and hosted on GitHub.
+- [Contribute](https://commandpost.fcp.cafe/commandpost-v3/contribute.md): The CommandPost website is entirely open source and hosted on CloudFlare.
 
 ## CommandPost v2
 

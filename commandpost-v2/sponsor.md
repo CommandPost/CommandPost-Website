@@ -76,7 +76,7 @@ You can learn more and download a free trial via the [Metaburner website](https:
 
 Alternatively, you can also make a contribution via **[PayPal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=HQK87KLKY8EVN)**.
 
-If you're in Australia, we can also generate a **tax invoice** with GST for you - just [contact us](mailto:support@latenitefilms.com?subject=CommandPost).
+If you're in Australia, we can also generate a **tax invoice** with GST for you - just [contact us](mailto:support+commandpost@latenitefilms.com?subject=CommandPost).
 
 ---
 

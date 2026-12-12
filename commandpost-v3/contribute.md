@@ -1,10 +1,10 @@
 # Contribute
 
-The CommandPost website is entirely open source and hosted on [GitHub](https://github.com).
+The CommandPost website is entirely open source and hosted on [CloudFlare](https://cloudflare.com).
 
 [GitHub](https://github.com) is a **safe and secure** developers platform used by **over 73 million users** worldwide.
 
-CommandPost uses [VentraIP](https://ventraip.com.au) for domain hosting.
+CommandPost uses [CloudFlare](https://cloudflare.com) for domain hosting.
 
 You can make changes to the site by [submitting pull requests on GitHub](https://github.com/CommandPost/CommandPost-Website).
 
@@ -16,7 +16,7 @@ The entire site is written in [Markdown](https://www.markdownguide.org), so it's
 
 The website is build on [Retype](https://retype.com), which has a lot of power and flexibility, so you can easily add all kinds of [components](https://retype.com/components/) just using Markdown.
 
-However, if you're not confident using GitHub, you can also email us content here: [support@latenitefilms.com](mailto:support@latenitefilms.com?subject=FCPCafe)
+However, if you're not confident using GitHub, you can also email us content here: [support+commandpost@latenitefilms.com](mailto:support+commandpost@latenitefilms.com)
 
 ---
 
@@ -109,7 +109,7 @@ If changes are required, they'll add comments within the pull request.
 
 If you have questions, you can ask them on the [Discussions board](https://github.com/CommandPost/CommandPost/discussions).
 
-You can also email us here: [support@latenitefilms.com](mailto:support@latenitefilms.com?subject=CommandPost)
+You can also email us here: [support+commandpost@latenitefilms.com](mailto:support+commandpost@latenitefilms.com)
 
 ---
 
