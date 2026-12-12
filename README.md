@@ -19,3 +19,9 @@ retype start docs
 
 The publishing workflow generates the hidden redirect pages in `docs/legacy-redirects/`
 before each build. Re-run the script locally after adding pages.
+
+The generator preserves the old `/commandpost-v2/` and `/commandpost-v3/` URLs.
+Its `UNVERSIONED` list also maps the files and folders that were published at
+the site root before the version split. The shared `/faq/`, `/release-notes/`
+and `/system-requirements/` links go to v3. The homepage, `/helper/`, `/privacy/`
+and `/support/` have their own hidden redirects directly in `docs/`.
