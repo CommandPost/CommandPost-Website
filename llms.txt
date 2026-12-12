@@ -32,6 +32,7 @@
 - [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v2/faq.md): Below is some frequently asked questions about CommandPost v2.
 - [Release Notes](https://commandpost.fcp.cafe/commandpost-v2/release-notes.md): CommandPost v2 is no longer actively maintained or supported.
 - [Videos](https://commandpost.fcp.cafe/commandpost-v2/videos.md): CommandPost v2 is no longer actively maintained or supported.
+- [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v2/privacy.md): By using our site and products, you consent to this privacy policy.
 
 ### Interface
 
@@ -905,4 +906,3 @@
 - [plugins.textedit.application.manager](https://commandpost.fcp.cafe/commandpost-v2/api-references/plugins/plugins.textedit.application.manager.md): Registers TextEdit with the Core Application Manager.
 - [plugins.zoom.application.manager](https://commandpost.fcp.cafe/commandpost-v2/api-references/plugins/plugins.zoom.application.manager.md): Registers Zoom with the Core Application Manager if installed.
 - [plugins.zoom.shortcuts](https://commandpost.fcp.cafe/commandpost-v2/api-references/plugins/plugins.zoom.shortcuts.md): Trigger Zoom Shortcuts
-- [Privacy Policy](https://commandpost.fcp.cafe/commandpost-v2/privacy.md): By using our site and products, you consent to this privacy policy.
