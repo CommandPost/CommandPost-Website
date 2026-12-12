@@ -25,6 +25,6 @@ When requesting technical support, we recommend including the following informat
 - Final Cut Pro Version (if installed)
 - A screenshot of the **About This Mac** screen so we can see your system specs
 
-You can also email us: [support@latenitefilms.com](mailto:support@latenitefilms.com?subject=CommandPost)
+You can also email us: [support+commandpost@latenitefilms.com](mailto:support+commandpost@latenitefilms.com)
 
 We're based in **Melbourne, Australia** - you can check the timezone [here](https://www.timeanddate.com/worldclock/australia/melbourne).
