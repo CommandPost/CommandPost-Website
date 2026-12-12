@@ -1,6 +1,6 @@
 # cp.ui.ScrollArea.Builder
 
-[Builder](cp.ui.Builder.md) class for [ScrollArea](cp.ui.ScrollArea.lua).
+[Builder](cp.ui.Builder.md) class for [ScrollArea](cp.ui.ScrollArea.md).
 
 ---
 

@@ -14,7 +14,7 @@ nav:
 
 links:
 - text: Buy
-  link: /commandpost-v3/buy
+  link: /commandpost-v3/buy.md
   icon: desktop-download
 
 - text: Discord
@@ -42,7 +42,7 @@ footer:
   copyright: "&copy; Copyright {{ year }} LateNite Films Pty Ltd. All rights reserved."
   links:
     - text: Contribute
-      link: /commandpost-v2/contribute
+      link: /commandpost-v3/contribute.md
       icon: mark-github
 
 poweredByRetype: false

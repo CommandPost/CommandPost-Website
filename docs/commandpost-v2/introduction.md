@@ -59,7 +59,7 @@ We've also built custom tools for Denmark’s second largest production company,
 > _“ Titles to Keywords is a huge timesaver when editing complex scenes. Couldn’t live without it anymore. And directors love that every delivery of any line from any take is just one click away! ”_<br />
 > **[Knut Hake](http://www.knuthake.de)** <font size="2">- _Editor on Netflix's Blood Red Sky_</font>
 
-**Blood & Gold** was cut on Final Cut Pro and made extensive use of CommandPost's [Titles to Keywords Toolbox](https://commandpost.io/toolbox/titles-to-keywords/).
+**Blood & Gold** was cut on Final Cut Pro and made extensive use of CommandPost's [Titles to Keywords Toolbox](/commandpost-v2/toolbox/titles-to-keywords.md).
 
 [![](/static/blood-and-gold.jpg){loading="lazy"}](https://www.youtube.com/watch?v=mqNzrsUerYw)
 

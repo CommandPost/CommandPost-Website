@@ -96,6 +96,13 @@ jobs:
         with:
           dotnet-version: 9.0.x
 
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate redirects for previous CommandPost URLs
+        run: python .github/scripts/generate-redirects.py docs
+
       # Retype 4.6.0 intermittently crashes during its parallel deploy phase
       # ("A concurrent update was performed on this collection..." or
       # "capacity ('-2') must be a non-negative value"). It's a race inside
@@ -121,10 +128,6 @@ jobs:
         run: |
           find "$RETYPE_OUTPUT_PATH" -type f -name '*.html' -exec \
             perl -pi -e 's/<img\b([^>]*?) loading="lazy"/<img loading="lazy"$1/g' {} +
-
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
 
       - name: Cache image previews between builds
         uses: actions/cache@v4

@@ -1,4 +1,4 @@
 ---
-redirect: /commandpost-v3/introduction/
+redirect: /commandpost-v3/introduction.md
 visibility: hidden
 ---

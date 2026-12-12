@@ -1,3 +1,13 @@
+<script>
+    // Keep section links and query strings when following a local Retype redirect.
+    if (location.hash || location.search) {
+        const refresh = document.querySelector('meta[http-equiv="refresh"]');
+        const target = refresh?.content.match(/^0;\s*url=(.+)$/i)?.[1];
+        if (target && new URL(target, location.href).origin === location.origin) {
+            location.replace(target + location.search + location.hash);
+        }
+    }
+</script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <style>
     /* Hide Logos on Mobile */

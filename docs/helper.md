@@ -1,3 +1,4 @@
 ---
-redirect: /commandpost-v3/helper
+redirect: /commandpost-v3/helper.md
+visibility: hidden
 ---

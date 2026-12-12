@@ -1,3 +1,4 @@
 ---
-redirect: /commandpost-v3/support
+redirect: /commandpost-v3/support.md
+visibility: hidden
 ---
