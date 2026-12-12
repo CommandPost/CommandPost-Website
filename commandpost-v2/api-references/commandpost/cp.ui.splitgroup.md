@@ -78,7 +78,7 @@ resulting in something like `{ Element, Splitter, Element }`.
 | --------------------------------------------|-------------------------------------------------------------------------------------|
 | **Signature**                               | `cp.ui.SplitGroup.childrenUI <cp.prop: table of axuielementObject, read-only>`                                                                    |
 | **Type**                                    | Field                                                                     |
-| **Description**                             | The list of `axuielementObject`s for the sections, sorted in [top-down](cp.fn.ax.md#topDown) order.                                                                     |
+| **Description**                             | The list of `axuielementObject`s for the sections, sorted in [top-down](cp.fn.ax.md#topdown) order.                                                                     |
 | **Notes**                                   | None |
 | **Source**                                  | [src/extensions/cp/ui/SplitGroup.lua line 53](https://github.com/CommandPost/CommandPost/blob/develop/src/extensions/cp/ui/SplitGroup.lua#L53) |
 

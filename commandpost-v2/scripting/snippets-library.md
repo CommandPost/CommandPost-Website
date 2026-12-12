@@ -19,7 +19,7 @@ Also remember that CommandPost is entirely written in Lua, so you can [explore t
 ---
 
 !!!
-Want to add a Snippet? [Submit via GitHub!](/commandpost-v2/contribute/)
+Want to add a Snippet? [Submit via GitHub!](/commandpost-v3/contribute.md)
 !!!
 
 ---

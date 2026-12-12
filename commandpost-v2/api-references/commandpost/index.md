@@ -308,7 +308,7 @@
 | [cp.ui.Row](cp.ui.Row.md)                          | Represents an `AXRow` `axuielement`.     |
 | [cp.ui.Row.Builder](cp.ui.Row.Builder.md)                          | Defines a `Row` builder.     |
 | [cp.ui.ScrollArea](cp.ui.ScrollArea.md)                          | A `ScrollArea` represents an `AXScrollArea`. They primarily function as a "portal"     |
-| [cp.ui.ScrollArea.Builder](cp.ui.ScrollArea.Builder.md)                          | [Builder](cp.ui.Builder.md) class for [ScrollArea](cp.ui.ScrollArea.lua).     |
+| [cp.ui.ScrollArea.Builder](cp.ui.ScrollArea.Builder.md)                          | [Builder](cp.ui.Builder.md) class for [ScrollArea](cp.ui.ScrollArea.md).     |
 | [cp.ui.ScrollBar](cp.ui.ScrollBar.md)                          | Provides access to `AXScrollBar` `axuielement` values.     |
 | [cp.ui.SearchField](cp.ui.SearchField.md)                          | A [TextField](cp.ui.TextField.md) with a subrole of `AXSearchField`.     |
 | [cp.ui.Sheet](cp.ui.Sheet.md)                          | Sheet UI Module.     |
