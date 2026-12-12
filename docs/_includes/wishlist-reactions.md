@@ -1,1 +1,0 @@
-- [Add control surface panel for Behringer X-Touch One (December 11, 2026)](https://github.com/CommandPost/CommandPost/issues/3627)
