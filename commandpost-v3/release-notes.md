@@ -1,5 +1,52 @@
 # Release Notes
 
+### CommandPost v3.2.1 (8192)
+
+[Download CommandPost Helper 3.2.1 (8192)](https://github.com/CommandPost/CommandPost/releases/download/3.2.1-build-8192/CommandPost-Helper-3.2.1-8192.dmg)
+
+**🎉 New Features**
+
+- Use the new sidebar in **Settings** to browse categories or search for a setting. Select a category to see its options on the right.
+- Added **Learn** to **Press Keyboard Shortcut** and **Hold Keyboard Shortcut**. Click Learn and press a shortcut on your keyboard to fill in the key and its modifiers together. Thanks Scott Simmons!
+- The new Welcome window opens with a Power On animation and chime, finds supported devices and apps, and helps you set up Apple companion surfaces and Custom Menus. When you update, Welcome opens once if you haven’t seen this tour. You can close it, revisit Welcome or replay the opening animation from Help. Special thanks to Iain Anderson for all his ideas and support!
+- Type a timecode calculation such as `01:00:00:00 + 00:00:10:00` straight into **Search Console**. Choose the frame rate to see the result in timecode, frames and elapsed time. Press Return to copy the timecode. There’s also an assignable **Timecode Calculator** action and a read-only MCP tool (`timecode_calculate`).
+- When **Search Console** finds no matching action, click **Ask** or press Return to ask a question about CommandPost. **AI Help** can use Apple Intelligence where available or a cloud provider you approve. Choose a provider or turn off AI Help in **Settings › Menu Bar**.
+- Added native **Behringer X-Touch One** control surface support in **MidiRel** mode over USB, with an offline-editable panel diagram, a **Final Cut Pro** Editing starter bank, motorised fader feedback, 13-segment encoder ring, eight-position level meter, 12-cell segment display and two-line scribble strip ([#3627](https://github.com/CommandPost/CommandPost/issues/3627)). Thanks CaptainNibbers!
+- Added **Blackmagic Design DeckLink** and **UltraStudio** options to **A/V Output**. Choose a device and display mode in **Settings › A/V Output** or the **A/V Output Monitor** inspector. Four assignable actions control output, and MCP can read its status (`decklink_status_get`). This feature requires the optional **CommandPost Helper** and **Blackmagic Desktop Video**.
+- Added 27 **Final Cut Pro** actions for use with **CommandPost Helper**. For example, you can select the active library, list **Command Editor** groups, use **Replace All** in just the selected title and read **Timeline Duration**. The new actions also cover Browser clips and columns, **Photos, Videos, and Audio**, **Keyword Shortcuts**, **Timeline Solo**, **Project History** and **Inspector Full Height**.
+- Save the positions of your Mac displays and your choice of main display in named layouts. Seven assignable actions in **Mac › Displays** also work over MCP. You can inspect, list, save, restore or apply layouts and turn automatic recall on or off. Automatic recall by port is off by default. If a dock or adaptor hides the port, apply a named layout to the same compatible displays.
+- Customise Tangent labels for a whole control, a single event such as Press or Turn, or a bank heading. The Set Tangent Display Text action lets you change or clear a label from a control or automation. Thanks Matt Cohen!
+- With the CommandPost panel connected in Premiere Pro, **Read Lumetri Colour State** shows the selected video count and the first selected video’s settings. Apply Lumetri Colour to ungraded clips or adjust Exposure on selected video clips. If a clip has several Lumetri effects, adjustments target the last one.
+- With CommandPost Helper, reset Capture One white balance to Shot, adjust Colour Balance hue and Keystone, or check the active layer.
+
+**🔨 Improvements**
+
+- In **Search Console**, start a search with the app’s full name to prioritise matching commands for that app. With **Compressor** frontmost, `final cut pro go to end` selects Final Cut Pro’s **Go to End**. Typing `go to end` selects the Compressor command.
+- The **action catalogue** returns matches faster as you type.
+- **Send FCPXML to Logic Pro** and **Send Current Project to Logic Pro** can now open the exported AAF in **Logic Pro Creator Studio**. If both Logic Pro editions are running, CommandPost prefers the active one. The **Mackie HUI** port warning also recognises Creator Studio.
+- Updated **Logic Pro Creator Studio 13.0.1** menu actions to recognise more titles in German, Spanish, French, Italian, Japanese, Korean, Portuguese, Simplified Chinese and Traditional Chinese. You can now assign **Logic Pro › Intelligence Features › Reset Permissions**. A saved **File › Share › Song to iTunes…** assignment also works when the menu shows **Song to Music…** with Tracks focused.
+- **Settings › Software Updates** now shows a green tick beside **Installed Helper** when it matches CommandPost. The Helper and virtual keyboard settings show less routine status text and still explain problems that need attention.
+- Grouped related controls in **Settings** for **Slack**, **Discord**, **OBS Studio**, **Studio Lighting & Smart Home** and other integrations so they’re easier to read in narrow windows. When a control can’t run an action, its message stays visible for the same length of time even if you switch windows. Where relevant, it links to **CommandPost Helper** setup.
+
+**🐞 Bug Fixes**
+
+- Fixed a crash that could prevent CommandPost from opening on macOS 15 Sequoia (thanks for reporting Stig Håvard Dirdal!).
+- Right-clicking or Control-clicking the **CommandPost menu bar icon** now opens its menu directly beneath the highlighted icon. A regular click still toggles the **Search Console**. Thanks Vigneswaran Rajkumar!
+- Fixed full-screen image updates on the **Elgato Stream Deck Neo Infobar**, the small display between the two touch points.
+- Improved automatic detection for **Loupedeck CT Revision 2** units where the upper screen stayed blank while the wheel updated. On the **Loupedeck CT** and **CT Revision 2**, choose **Automatic**, **Original Loupedeck** or **Razer** in **Hardware Settings → Top Screen Method**. CommandPost remembers your choice for each device. Thanks M. F. Ruckus!
+- In the **A/V Output Monitor**, project and clip captions now follow the incoming picture when no timeline is selected. An Avid SRT picture shows **Avid Media Composer (SRT)**, including in Automatic mode. You can switch between clean and burned-in programme output without titles from the previous setting reappearing on the stream.
+- **Settings › Avid Media Composer** now recognises the released, unsigned 1.0.0 `CommandPost.avpi` panel after a manual install. Settings can update that copy when a replacement is available and leaves modified or unknown panel files in place.
+- Fixed **Tangent Element** panels rejecting the first display command after connection. CommandPost can now write text or clear a line as soon as the panel is ready.
+- Fixed **Monogram Core** failing to reconnect when part of an earlier USB reply was still in its buffer. The Core also stays connected when firmware 2.0.18 returns error 203 during a brightness change.
+- Fixed the size of USB commands sent to the wired **XPPen Pilot Pro (ACC02-A)** during startup and when changing dial speed or haptic strength.
+- Fixed **Physical USB Keyboard** failing to list assignable keys on the **Work Louder Nomad [E]** typing interface and the **Logitech Unifying USB receiver** with product ID `C52B`.
+- Fixed an intermittent problem in Final Cut Pro where choosing a sound effects source immediately after listing the sources could leave the previous source selected.
+- Fixed a problem where pressing Return in Search Console could run an earlier search result after you changed the search or closed the window.
+- In Final Cut Pro, CommandPost Helper checks the selected Browser clip again when reading RAW settings.
+- Fixed a problem adjusting **Reorient 360** Convergence on a stereo clip in Final Cut Pro Creator Studio.
+
+---
+
 ### CommandPost v3.2.0 (8191)
 
 **🎉 Released:**
