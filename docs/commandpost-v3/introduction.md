@@ -6,15 +6,17 @@
 [Buy now on the Apple App Store!](/commandpost-v3/buy/)
 !!!
 
-**CommandPost v3** is a insanely powerful software platform that makes your macOS life **faster** and **lots more fun**!
+**CommandPost v3** is a insanely powerful **software platform** that makes your macOS life **faster** and **lots more fun**!
+
+It allows you to trigger **THOUSANDS** of actions from **HUNDREDS** of control surfaces.
 
 Everything is better with more buttons! 🎛️
 
 It runs on **Mac**, **iPhone**, **iPad**, **Vision Pro** and **Apple Watch**. 🤯
 
-It's updated... [a lot](/commandpost-v3/release-notes/). 🔥
+It's updated [regularly](/commandpost-v3/release-notes/) based on **YOUR** feedback. 🔥
 
-Let the adventure begin...
+_**Let the adventures begin...**_
 
 ---
 
@@ -24,9 +26,15 @@ Let the adventure begin...
 
 ### Handcrafted
 
-This isn't some new vibe-coded... _thing_.
+This is **NOT** some "vibe-coded" app with unreadable code.
 
-It's grown over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in Film & Television.
+Whilst LLMs (like Claude, Codex, Gemini and Grok) were absolutely used for automated testing, experimentation, and bug hunting CommandPost v3 has been **developed by a human filmmaker**.
+
+**CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI (CommandPost v2 was Objective-C and Lua), and optimised for modern Apple Silicon Mac's and the latest macOS release.
+
+It's powered by LateNite technologies such as [FCPXMLKit](https://fcp.cafe/latenite/#fcpxmlkit) - which is also used in [Metaburner](https://metaburner.fcp.cafe), [Capacitor](https://fcp.cafe/latenite/#capacitor), [Keyframe Toolbox](https://keyframetoolbox.fcp.cafe/), and [VFX Toolbox](https://vfxtoolbox.fcp.cafe/).
+
+It's grown massively over the [last decade](/commandpost-v2/release-notes/), based on feedback from industry professionals working in **Film & Television**.
 
 It's been used for projects at **Netflix**, **Pixar** and the **BBC**.
 
@@ -34,13 +42,21 @@ People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
 
 All of the 2021 to 2026 **Apple Worldwide Developer Conference (WWDC)** session videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
 
-**CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI, and optimised for modern Apple Silicon Mac's and the latest macOS release.
+However, it's also used by **developers**, **scientists** and macOS power users all over the world to seriously speed up mundane tasks through powerful and customisable automation tools.
 
 There's is a HUGE amount of blood, sweat, tears, wires and knobs invested in CommandPost.
 
 ---
 
-![](/static/stats.png){loading="lazy"}
+<div style="position: relative; padding-top: 177.77777777777777%;">
+  <iframe
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/049d36ba7ef10047745504f6ac1861c0/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2F049d36ba7ef10047745504f6ac1861c0%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    loading="lazy"
+    style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
+    allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
+    allowfullscreen="true"
+  ></iframe>
+</div>
 
 ---
 
@@ -60,7 +76,6 @@ We don't use this term lightly! **CommandPost v3** includes...
 - Control Surface Power-User Ecosystem & Zero-Hardware Entry
 
 **CommandPost v2** had a LOT of functionality. **CommandPost v3** takes it to an entirely new dimension. 🤯
-
 
 ---
 
