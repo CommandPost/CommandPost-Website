@@ -2,10 +2,10 @@
 
 ### CommandPost v3.2.1 (8192)
 
-[Download CommandPost Helper 3.2.1 (8192)](https://github.com/CommandPost/CommandPost/releases/download/3.2.1-build-8192/CommandPost-Helper-3.2.1-8192.dmg)
+**🎉 Released:**
+- Monday 14th December 2026
 
-**🎉 New Features**
-
+**🎉 New Features:**
 - Use the new sidebar in **Settings** to browse categories or search for a setting. Select a category to see its options on the right.
 - Added **Learn** to **Press Keyboard Shortcut** and **Hold Keyboard Shortcut**. Click Learn and press a shortcut on your keyboard to fill in the key and its modifiers together. Thanks Scott Simmons!
 - The new Welcome window opens with a Power On animation and chime, finds supported devices and apps, and helps you set up Apple companion surfaces and Custom Menus. When you update, Welcome opens once if you haven’t seen this tour. You can close it, revisit Welcome or replay the opening animation from Help. Special thanks to Iain Anderson for all his ideas and support!
@@ -19,8 +19,7 @@
 - With the CommandPost panel connected in Premiere Pro, **Read Lumetri Colour State** shows the selected video count and the first selected video’s settings. Apply Lumetri Colour to ungraded clips or adjust Exposure on selected video clips. If a clip has several Lumetri effects, adjustments target the last one.
 - With CommandPost Helper, reset Capture One white balance to Shot, adjust Colour Balance hue and Keystone, or check the active layer.
 
-**🔨 Improvements**
-
+**🔨 Improvements:**
 - In **Search Console**, start a search with the app’s full name to prioritise matching commands for that app. With **Compressor** frontmost, `final cut pro go to end` selects Final Cut Pro’s **Go to End**. Typing `go to end` selects the Compressor command.
 - The **action catalogue** returns matches faster as you type.
 - **Send FCPXML to Logic Pro** and **Send Current Project to Logic Pro** can now open the exported AAF in **Logic Pro Creator Studio**. If both Logic Pro editions are running, CommandPost prefers the active one. The **Mackie HUI** port warning also recognises Creator Studio.
@@ -28,8 +27,7 @@
 - **Settings › Software Updates** now shows a green tick beside **Installed Helper** when it matches CommandPost. The Helper and virtual keyboard settings show less routine status text and still explain problems that need attention.
 - Grouped related controls in **Settings** for **Slack**, **Discord**, **OBS Studio**, **Studio Lighting & Smart Home** and other integrations so they’re easier to read in narrow windows. When a control can’t run an action, its message stays visible for the same length of time even if you switch windows. Where relevant, it links to **CommandPost Helper** setup.
 
-**🐞 Bug Fixes**
-
+**🐞 Bug Fixes:**
 - Fixed a crash that could prevent CommandPost from opening on macOS 15 Sequoia (thanks for reporting Stig Håvard Dirdal!).
 - Right-clicking or Control-clicking the **CommandPost menu bar icon** now opens its menu directly beneath the highlighted icon. A regular click still toggles the **Search Console**. Thanks Vigneswaran Rajkumar!
 - Fixed full-screen image updates on the **Elgato Stream Deck Neo Infobar**, the small display between the two touch points.
@@ -52,7 +50,7 @@
 **🎉 Released:**
 - Friday 11th December 2026
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Analysed Final Cut Pro Library Search** so **Master Library Search** finds analysed transcripts, Find People results and visually similar clips across analysed Final Cut Pro 13.0 libraries, and imports matching clips, multicams and keywords ([#3626](https://github.com/CommandPost/CommandPost/issues/3626)). Thanks FernKraft!
 - Added **Open**, **Toggle** and **Close Search Console** actions (`CommandPost › Search Console`) to open or hide the Search Console from any control surface button, Custom Menu or automation, matching the shortcut in **Settings › Menu Bar** in either the attached or floating presentation.
 - Added **Full Action & MCP Parity** across menus, the menu bar, windows, Settings controls and companion devices: eligible CommandPost menu commands, window pages, diagnostics and Settings controls can now be assigned to a control surface, Custom Menu or automation, or run over MCP (with Settings actions and device sorting requiring the `administration` MCP scope). Examples include **Open CommandPost**, Settings sections, **Activity**, **Welcome**, **What’s New**, **Virtual Surface**, **Open A/V Output Scopes Window**, **Copy** and **Save Diagnostics**, **Pause** and **Resume Triggers** and **Watch Folders**, **Sort Devices By**, **Party Mode** and **Show Bank Changes**, plus new **iPhone**, **iPad** and **Apple Vision Pro** actions on your Mac to remotely switch paired companions between modes such as **Live A/V Monitor**, **Editing Windows**, **Grading Pads**, **Scopes**, **3D Scopes** and **Grading Deck**.
@@ -63,7 +61,7 @@
 - Added **Mercury Transmit Auto-Pairing**: with CommandPost Helper installed, the Mercury Transmit plug-in in Adobe Premiere Pro, After Effects and Audition pairs automatically once CommandPost has verified Adobe's signature.
 - Expanded control surface support with **Sleep and Lock Blackout** on the **Ulanzi D200H** and **D200X**, **Logitech G13**, **Xencelabs Quick Keys** and **Avid MC Color**, **MIDI 2.0** groups and per-note controls, and **DualSense adaptive trigger** actions.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved **Final Cut Pro** Inspector and scroll dial responsiveness: switching between **Scale** and **Position X and Y** dials in the same Inspector section now reuses the narrowed Inspector read instead of rebuilding the Inspector on every switch (re-validating the live window, section and destination field before committing), and waiting **Scroll Mouse** line turns on TourBox, Loupedeck, Stream Deck +, MIDI and other surfaces batch into a shared waiting scroll while one is running. Thanks Larrie X!
 - Restored fast-turn joining for **After Effects** transform dials, **Premiere Pro** position and transport dials (preserving reversals at limits and jog-before-button order while keeping bounded Opacity, Scale and Volume clip adjustments as individual steps) and held-drag dial turns on non-panel surfaces, and **Tangent** and **Blackmagic Micro Color Panel** trackballs now pair held drags on both axes.
 - Hardened **Final Cut Pro** reference-surface recognition and verification across all ten supported Final Cut Pro interface languages, including Timeline and Browser Clip Appearance, Marker Editor, Transcode Media and Media Import surfaces, Browser column and filmstrip identity, RAW focus and sheet cleanup.
@@ -72,7 +70,7 @@
 - Made **Rec. 601** sources read the same in the 2D and 3D **Pro Scopes**, and Premiere Pro captions now read as plain text in project inspections.
 - Container presets, effects and transitions, the dial turns and new Final Cut Pro windows, Mercury Transmit auto-pairing and the After Effects and Pro Tools actions need the updated **CommandPost Helper**.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed effects, transitions, titles and generators not applying reliably from the **Search Console** and **Loupedeck CT** with large third-party plug-in libraries, including when Final Cut Pro is not in front ([#3623](https://github.com/CommandPost/CommandPost/issues/3623)). Thanks Jonathan Kesselman and Nariman Gafurov!
 - Fixed **Final Cut Pro Creator Studio** effects and colour presets saved in its container folder not appearing as actions ([#3622](https://github.com/CommandPost/CommandPost/issues/3622)). Thanks TechMixr!
 - Fixed a control that only inherits thresholds not being removable from All Applications. Thanks Larrie X!
@@ -86,7 +84,7 @@
 **🎉 Released:**
 - Thursday 10th December 2026
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added direct USB and Bluetooth support for the **XPPen Pilot Pro Editing Console** (`ACC02-A`), verified **Ulanzi Deck Dock D200H** support ([#3520](https://github.com/CommandPost/CommandPost/issues/3520)), and added the **Razer Stream Controller X**. Thanks Scott Simmons and captvid-cmd!
 - Added **Multi-NLE Interactive Streaming & Native Clean Feeds** to stream interactive windows (with per-app audio, saved crop regions and View-Only click protection) from Final Cut Pro, Adobe Premiere Pro, DaVinci Resolve and Avid Media Composer to Apple Vision Pro, iPad and iPhone, plus native Clean Program / A/V Output feeds via the new **Adobe Mercury Transmit** plug-in (Premiere Pro, After Effects and Audition) and built-in **Avid Media Composer SRT** ingest with automatic NLE failover.
 - Added **Pro 2D Scopes & Apple Vision Pro Volumetric 3D Scopes** (including a dedicated Vision Pro Scopes window with 3D Colour Cube and 3D Hectorscope) alongside **Customisable Companion Gestures** across Apple Vision Pro (Shared Space & dual-hand Full Space with safety clutch), iPad/iPhone multi-touch pads and Apple Watch (Digital Crown, Double-Tap and clutched wrist motion).
@@ -104,12 +102,12 @@
 - Added native sandboxed **Slack**, **Discord**, **OBS Studio** (WebSocket 5), **Elgato Key Light**, **Home Assistant** and **WLED** actions, **OffShoot Pro / EditReady Pro / LucidLink** automations, **Capture One** custom shortcut sets, **Lightroom Classic** export presets and module-following banks, and **Claude Code / Codex** live status & haptic keys.
 - Added **Live-Saving Automations** (with context menu, search, filtering, sorting and `.cpautomation` import/export), **Any SF Symbol / Emoji / Icon Designer** profile icons, live **Stopwatch**, custom audio **Soundboard** toggle, **Mac System Meters** & Clock/Date widgets, CoreAudio active-device lit keys, and an **MCP Safety Net** (pre-mutation backups, Undo and sensitive-action approvals).
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Added separate **Turn Left / Turn Right** dial actions in Settings so dials can trigger independent actions in each direction ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
 - Added smooth 2D and diagonal dragging on the **Loupedeck CT** wheel touchscreen ([#3625](https://github.com/CommandPost/CommandPost/issues/3625)). Thanks Nariman Gafurov!
 - Remembered each open and browse file dialog’s last folder independently, audited default control surface layouts across all models (including iPad starter banks), and added diagram zoom (50–300%) with hover tooltips, **Try Action**, Copy/Paste Bank, Duplicate Profile, live running/focused dots on App Launcher keys, RGB565 dithering, Loupedeck haptic safety guards and CT outer-rim ghost-touch filtering.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed **Adobe Audition** editor focus detection and **Yamaha CC1** starter mappings ([#3620](https://github.com/CommandPost/CommandPost/issues/3620)). Thanks E-nigma-77!
 - Fixed **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheels slowing down with no timeline clip selected when Browser items are selected ([#3621](https://github.com/CommandPost/CommandPost/issues/3621)). Thanks Iain Anderson!
 - Fixed **Final Cut Pro Audio Inspector** volume actions failing under French and other non-English region settings ([#3624](https://github.com/CommandPost/CommandPost/issues/3624)). Thanks Jonathan Kesselman!
@@ -124,7 +122,7 @@
 **🎉 Released:**
 - Monday 7th December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Multi-Display ProRes Screen Recording & 5-Angle Final Cut Pro Multicam** to record left and right 5K displays (plus optional bottom-right webcam picture-in-picture) alongside webcam video and Sound Devices MixPre audio to ProRes, then build a DTD-valid five-angle Final Cut Pro multicam timeline directly in a new or existing library.
 - Added **Universal Pasteboard & Motion Template Relinker** ([#47](https://github.com/CommandPost/CommandPost/issues/47), [#3049](https://github.com/CommandPost/CommandPost/issues/3049), [#2785](https://github.com/CommandPost/CommandPost/issues/2785)) to convert copied Final Cut Pro items for Apple Motion and Apple Motion `OZPasteListType` back to Final Cut Pro, convert Final Cut Pro clips and keyframes for Adobe Premiere Pro and After Effects, inspect active pasteboard formats and relink missing Motion Templates directly on the pasteboard.
 - Added **Copy Table Under Pointer** ([#2448](https://github.com/CommandPost/CommandPost/issues/2448)) to copy any table or outline beneath the mouse cursor as TSV or RFC 4180 CSV via CommandPost Helper.
@@ -132,10 +130,10 @@
 - Added a **Scan For Motion Templates** button in Settings and an assignable `fcp.content.rescan` action so newly installed templates and presets can be rescanned on demand ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
 - Published all seven matching signed and notarised companion installers on the [3.1.4-build-8189 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8189): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Helper-3.1.4-8189.dmg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Resolve-3.1.4-8189.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Premiere-3.1.4-8189.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Motion-Avid-3.1.4-8189.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-StreamDeck-Plugin-3.1.4-8189.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Logitech-Plugin-3.1.4-8189.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8189/CommandPost-Raycast-Plugin-3.1.4-8189.pkg).
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Sped up **Blackmagic Micro Color Panel** and **Tangent Ripple** colour wheel updates when no clip is selected (playhead target) via an anchored playhead fast path, and raised Tangent Ripple outer trackball normal sensitivity to match Midtones and Micro Color Panel ([#3617](https://github.com/CommandPost/CommandPost/issues/3617)). Thanks Iain Anderson!
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed saved `.effectsPreset` items failing as unavailable in Final Cut Pro, traversed non-localised and symlinked Motion Template directories safely and improved preset category resolution ([#3618](https://github.com/CommandPost/CommandPost/issues/3618)). Thanks TechMixr!
 - Fixed inline **Automation** step and numeric parameter edits being lost on navigation or duplication by automatically debouncing and flushing live edits and adding `Cmd+S` save without affecting modal binding sheets ([#3619](https://github.com/CommandPost/CommandPost/issues/3619)). Thanks TechMixr!
 
@@ -146,18 +144,18 @@
 **🎉 Released:**
 - Monday 7th December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added deep **Adobe Audition 2027**, **Adobe Lightroom (Desktop)** and **Adobe Animate 2027** support with native typed actions, shortcuts, menus, state feedback and starter control surface layouts for all three applications, keeping Lightroom desktop separate from Lightroom Classic.
 - Added **Canon `.rmf` Cinema RAW Controls** in Final Cut Pro with clean-room Media Extension RAW processing (10 parameters, 7 output colour spaces and persistent sidecars).
 - Added **Automations Duplication & Inline Creation** ([#3614](https://github.com/CommandPost/CommandPost/issues/3614), [#3615](https://github.com/CommandPost/CommandPost/issues/3615)) to duplicate whole automations and individual steps (including nested steps), and create a new automation seeded with the selected action directly from the binding editor. Thanks Iain Anderson!
 - Added **Multi-Mac Companion Pairing & Vision Pro Control Access** on iPhone, iPad and Apple Vision Pro so you can pair with another Mac or switch between paired Macs without forgetting existing pairings, follow the active paired Mac for Live A/V Output, and open Settings or Control Surface directly from the Vision Pro A/V Monitor bottom ornament and status overlay.
 - Published all seven matching signed and notarised companion installers on the [3.1.4-build-8188 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.4-build-8188): [CommandPost Helper](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Helper-3.1.4-8188.dmg), Apple Motion plug-ins for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Resolve-3.1.4-8188.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Premiere-3.1.4-8188.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Motion-Avid-3.1.4-8188.pkg), plus External Action Plugins for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-StreamDeck-Plugin-3.1.4-8188.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Logitech-Plugin-3.1.4-8188.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.4-build-8188/CommandPost-Raycast-Plugin-3.1.4-8188.pkg).
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Defaulted newly assigned **Blackmagic Micro Color Panel** relative controls to `0.1` sensitivity ([#3616](https://github.com/CommandPost/CommandPost/issues/3616)). Thanks Iain Anderson!
 - Hardened execution deadlines, cancellation, queues, host panels and error handling across Final Cut Pro, Adobe Creative Cloud, DaVinci Resolve, Avid Media Composer, Capture One, Toon Boom, Everyday Mac, Creator Studio and Core Bridges.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed false host-language mismatch errors in **Lightroom Classic** and automatically resolved Library and Develop module `Settings` counterparts (such as `Paste Settings from Previous`) ([#3616](https://github.com/CommandPost/CommandPost/issues/3616)). Thanks Iain Anderson!
 - Resolved **Apple Vision Pro A/V Output** VideoToolbox encoder crashes, Vision Pro black-screen recovery, clean-feed IOSurface pool exhaustion, Final Cut Pro audio capture, unexpanded overlay fallback tokens and locale formatting on ports and process IDs.
 - Fixed **Apple Motion** plug-in animated template parameter XML curve patching, Adobe Premiere Pro frame-0 scrubbing stalls and Dark Mode contrast in Edit Template Settings.
@@ -169,7 +167,7 @@
 **🎉 Released:**
 - Sunday 6th December 2026 on the App Store
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Live A/V Output Remote Streaming** to stream real-time Final Cut Pro A/V Output to Apple Vision Pro, iPhone and iPad, including HDR, 360° and stereoscopic timelines over Wi-Fi or Developer Strap.
 - Added **Final Cut Pro Team Collaboration** ([#3553](https://github.com/CommandPost/CommandPost/issues/3553)) to package, merge and synchronise Final Cut Pro library and event changes with versioned snapshots, SHA-256 open-library safety guards and built-in conflict review. Thanks fleelife!
 - Added **External Action Bridge & Optional Plugins** with an opt-in loopback bridge in Settings, interactive Allow pairing and sensitive-action gating, plus optional notarised User-Domain `.pkg` installers on the [3.1.3-build-8187 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8187) for [Elgato Stream Deck](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-StreamDeck-Plugin-3.1.3-8187.pkg), [Logitech Options+ & Loupedeck 6.x](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Logitech-Plugin-3.1.3-8187.pkg) and [Raycast](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8187/CommandPost-Raycast-Plugin-3.1.3-8187.pkg). Thanks Scott Simmons!
@@ -178,11 +176,11 @@
 - Added **Analogue Stick Dead Zones & Threshold Triggers** ([#3610](https://github.com/CommandPost/CommandPost/issues/3610), [#3612](https://github.com/CommandPost/CommandPost/issues/3612)), including per-controller analogue dead zones, clearer Speed vs Move assignment guidance and configurable one-shot threshold triggers on analogue sticks, triggers, sliders and faders. Thanks Iain Anderson!
 - Added **Lightroom Classic Develop Temperature** Set, Adjust and Reset actions for global Develop Temperature. Thanks Iain Anderson!
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved dial and trackball responsiveness on **Tangent Ripple** and **Blackmagic Micro Color Panel** ([#3608](https://github.com/CommandPost/CommandPost/issues/3608), [#3547](https://github.com/CommandPost/CommandPost/issues/3547)). Thanks Iain Anderson!
 - Cached active **Final Cut Pro Command Set** lookup to eliminate rapid-trigger timeouts and preserve ordered trigger bursts ([#3611](https://github.com/CommandPost/CommandPost/issues/3611)). Thanks Iain Anderson!
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed **Korg nanoKONTROL2** `CTRL` port matching and generic MIDI CC button learning ([#3609](https://github.com/CommandPost/CommandPost/issues/3609), [#3613](https://github.com/CommandPost/CommandPost/issues/3613)). Thanks Iain Anderson!
 
 ---
@@ -192,7 +190,7 @@
 **🎉 Released:**
 - Saturday 5th December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Final Cut Pro A/V Output Monitor** (sandboxed CoreMediaIO Camera Extension with GPU scopes, anamorphic desqueeze, framing mattes, metadata burn-ins and fullscreen reference displays), plus optional **Blackmagic DeckLink** bridge support in CommandPost Helper.
 - Added built-in **Multi-Format Media Extensions** supporting Canon `.rmf` Cinema RAW clips (with Metal/CPU debayering and `.wav` sidecars) and 24 `.*cp` RAW still and image sequence formats (`dngcp`, `nefcp`, `cr2cp`, `cr3cp`, `arwcp` and more).
 - Added optional notarised **Apple Motion plug-in** installers (Build 5, Apple Silicon) on the [3.1.3-build-8186 release](https://github.com/CommandPost/CommandPost/releases/tag/3.1.3-build-8186) for [DaVinci Resolve](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Resolve-5.pkg), [Adobe Premiere Pro](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Premiere-5.pkg) and [Avid Media Composer](https://github.com/CommandPost/CommandPost/releases/download/3.1.3-build-8186/CommandPost-Motion-Avid-5.pkg).
@@ -201,13 +199,13 @@
 - Added **Adobe Premiere Pro 27** timeline editing and turnover actions and **Premiere Pro Project Downgrader**.
 - Added direct USB **Insta360 Link** camera controls and assignable hand gestures, **Sound Devices MixPre-3 II** USB audio settings, **Search Console** pinned/hidden actions and named macro/Shortcut/menu discovery, five-step first-install onboarding overview, and a post-update **What’s New** screen.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Added **Logitech G13** Logitech Gaming Software XML profile import, custom button labels showing assigned shortcuts, 4-way assignable thumb-stick directions and live application/bank LCD status ([#3605](https://github.com/CommandPost/CommandPost/issues/3605)). Thanks Adkimery!
 - Added **Blackmagic Speed Editor** Timeline Snapping lamp feedback, **Binepad BNK16 Wireless** HID boot-keyboard pairing, and per-file **Watch Folder** review before dispatch.
 - Enabled automatic **CommandPost Helper** updates by default once installed so staged matching Helper updates finish in place when idle. Thanks Larrie X!
 - Improved **Workflow Extension** playhead scrubbing speed and responsiveness, renamed the extension entry cleanly to **CommandPost v3** in Final Cut Pro, remembered the last selected source in **Assign Press**, fitted device diagrams cleanly beside the inspector and wrapped the **Assignments For** layout status note. Thanks Larrie X!
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed **Tangent Ripple** starter dial direction so clockwise turns increase brightness and saturation ([#3606](https://github.com/CommandPost/CommandPost/issues/3606)), and corrected Button **A** and Button **B** positions between the trackballs in the Ripple diagram ([#3607](https://github.com/CommandPost/CommandPost/issues/3607)). Thanks Iain Anderson!
 - Fixed AppKit control assignment drag-and-drop initiation and compatible drop-target highlighting ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)). Thanks Iain Anderson!
 - Fixed **Adobe Premiere Pro 27** native **Apply Preset** delivery across both normal and wide Effects panels using unmodified pointer events and Effect Controls confirmation.
@@ -221,17 +219,17 @@
 **🎉 Released:**
 - Thursday 3rd December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added 525 actions for **Toon Boom Harmony** and 469 for **Toon Boom Storyboard Pro**. Install the bridge from the app’s section in CommandPost Settings, restart the Toon Boom app and try assigning a Harmony drawing command or a Storyboard Pro panel command to a button.
 - Six of the Storyboard Pro actions are under **Conformation**. Round-trip a copy of a storyboard edit through Final Cut Pro using FCPXML 1.13 to 1.15, or through Premiere Pro, DaVinci Resolve or Media Composer using OpenTimelineIO. These file actions run without the Helper and can carry panel IDs, shot IDs and captions back into Storyboard Pro.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Updated the iPhone, iPad and Apple Vision Pro app icons. On a companion, try switching banks, triggering a Toon Boom action and checking the result in Activity on the Mac.
 - **Final Cut Pro Smart Trim** now checks the source in and out points after each trim. **Window Layout Snapshots** now capture the selected library or event when saving a Libraries sidebar layout.
 - Improved import of large CommandPost 2 Stream Deck layouts, including layouts with empty buttons and custom artwork ([#3603](https://github.com/CommandPost/CommandPost/issues/3603)). Thanks stopedog!
 - To retest assignment editing on an existing layout, try **Copy Assignment**, **Paste Assignment** and **Remove from All Applications**, then drag a tile to reorder the Control List ([#3565](https://github.com/CommandPost/CommandPost/issues/3565)). Thanks Iain Anderson!
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed MIDI devices failing to connect when CoreMIDI takes longer to start. The **Avid (Digidesign) Command\|8** now enables its faders as soon as the unit answers, without needing a button press or fader touch first.
 - Fixed **Find Paired Dial** on the **Ulanzi D100H** returning before Bluetooth had finished looking up connected devices. Pair the dial in **System Settings › Bluetooth**, allow CommandPost Bluetooth access and try **Find Paired Dial** again.
 
@@ -242,10 +240,10 @@
 **🎉 Released:**
 - Thursday 3rd December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Final Cut Pro › Browser › Close Library by Name**. If two open libraries have the same name, choose the one you want using its reference from **List Open Libraries**. CommandPost checks the name in the File menu before closing the library and confirms it has left the sidebar.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - **Restore Window Layout Snapshot** now restores Final Cut Pro’s Browser sidebar mode. In Libraries mode it also restores the List or Filmstrip view, clip filter and search text.
 - Selecting a **Lightroom Classic Develop** tool now checks which tool Lightroom actually selected. Try switching between Crop, Masking and Point Color from an assigned bank.
 - Updated **Keyboard Shortcuts** setup on macOS 27.3 to point to **System Settings › Privacy & Security › System & App Protection Override**. If the permission still appears to be missing after you grant it, choose **Retry Helper Setup** or relaunch CommandPost Helper ([#3591](https://github.com/CommandPost/CommandPost/issues/3591)). Thanks Nitin Nazeer!
@@ -257,19 +255,19 @@
 **🎉 Released:**
 - Thursday 3rd December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Marker Toolbox** to import, annotate and export Final Cut Pro markers, and **Metaburner** to turn timeline metadata into burn-ins inside a compound clip. **Footage Sync** aligns multicam footage and separately recorded audio using embedded timecode or an LTC audio track. All three run without the Helper.
 - Added actions to inspect Motion project files, convert legacy Final Cut Pro 7 `.fcp` projects to XML or OpenTimelineIO, inspect and transform Final Cut Pro libraries, and send a Mac library to Final Cut Pro for iPad.
 - Added **Ask Google Antigravity** through CommandPost Helper and **Ask Gemini with an API Key**. The Gemini key in **Settings › Language Model API Keys** also works in Marker Toolbox.
 - Import a CommandPost 2 `.cpStreamDeck` layout from **Device Options**, or select individual starter banks when adding default or application layouts ([#3603](https://github.com/CommandPost/CommandPost/issues/3603), [#3600](https://github.com/CommandPost/CommandPost/issues/3600)). Thanks stopedog and Iain Anderson!
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Moving the playhead in a 500-clip Final Cut Pro 13 timeline took about one second in testing, down from five. Added **Commit Multicam** and improved marker navigation on large timelines.
 - Enabled 12 more **DaVinci Resolve Fusion** actions, including jumping to the render range’s start or end and toggling motion blur. Supported Resolve toggles show a tick on your control surface when active, so you can see whether **Linked Selection** is on while playback is stopped ([#3599](https://github.com/CommandPost/CommandPost/issues/3599)). Thanks usky89!
 - Added bank cycling from a knob and per-bank LED colours on **Loupedeck CT**, and made shortcuts work with non-Latin keyboard layouts ([#3602](https://github.com/CommandPost/CommandPost/issues/3602)).
 - The **Avid Media Composer** panel now keeps the same `1.0.0` portal installed as CommandPost updates its panel interface.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed **Shuttle Playback** continuing on an endless ring after you move another control, and the **Logitech MX Creative Keypad** display going blank while another app is in front ([#3601](https://github.com/CommandPost/CommandPost/issues/3601), [#3604](https://github.com/CommandPost/CommandPost/issues/3604)). Thanks Iain Anderson and jeetrc!
 - Fixed **Send Current Project** timeline import in DaVinci Resolve and sequence naming in Premiere Pro. Lightroom Classic **Quick Develop** resets now wait for the setting to reset before returning to Library.
 
@@ -280,15 +278,15 @@
 **🎉 Released:**
 - Wednesday 2nd December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **DaVinci Resolve › Audio › Toggle Mute on Selected Audio Track** (also searchable as `Mute Selected Track`), reading whichever timeline clip(s) are currently selected via DaVinci Resolve Studio's Scripting API and toggling DaVinci Resolve's native **M (Mute)** button on those audio track(s) directly from the Edit page with no hardcoded track numbers ([#3598](https://github.com/CommandPost/CommandPost/issues/3598)). Thanks usky89!
 - Added a **Clear** toolbar button to the Activity window that clears displayed log entries while preserving replay guards, running automations, retained workflow runs and pending Language Model approvals ([#3597](https://github.com/CommandPost/CommandPost/issues/3597)). Thanks TechMixr!
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Added `mute` and `unmute` search keywords to DaVinci Resolve **Turn Track On or Off** and **Toggle Track On or Off** ([#3598](https://github.com/CommandPost/CommandPost/issues/3598)). Thanks usky89!
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8182), removing back-deployed 27.2 `Date` comparison symbols during remote pairing expiry checks.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed an immediate launch crash on earlier macOS 27.2 builds (such as Apple's review seed `26B5086k`) caused by Xcode 27.2 weak-linking Foundation's back-deployed `Date.<=` and `Date.>=` symbols across CommandPost, CommandPost Helper and companion apps, and added an archive validation guard to prevent regressions.
 - Fixed Final Cut Pro Effects browser application on large third-party effect libraries by retrying transient `kAXErrorCannotComplete` macOS Accessibility busy responses, skipping full linear grid scans on grids over 128 items, reading category sidebar rows via batched attributes without walking offscreen rows, and filtering post-search grid tiles directly by title ([#3597](https://github.com/CommandPost/CommandPost/issues/3597)). Thanks TechMixr!
 
@@ -299,20 +297,20 @@
 **🎉 Released:**
 - Wednesday 2nd December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added pure-Swift **Export Final Cut Pro Timeline to AAF** (`AAFKit`, zero third-party AAF libraries or Python runtime) for **Pro Tools**, **DaVinci Resolve (Fairlight)**, **Logic Pro** and **Adobe Audition**, supporting embedded 16-bit or 24-bit PCM audio with configurable handles or linked Broadcast Wave files while preserving audio roles, volume automation, fades, crossfades, pan and timeline markers.
 - Added **Yamaha CC1 (Direct USB)** native USB CDC-ACM serial driver with direct access to all 12 colour 72x72 LCD keys, 15 RGB button LEDs, 4 rotary encoders, jog wheel, 100 mm touch-gated motorised fader (**Follow**, **Stay** or **Off**) and four Final Cut Pro starter banks with no vendor driver required.
 - Added **Smart Trim** actions, 20 new **Command Editor** and **Colour Inspector** actions (single-view switching for Color Wheels, Color Curves and Hue/Saturation Curves, Match Color source read, Apply and Cancel, and Color Mask duplicate, type, softness, colour and onscreen toggle), generic Inspector direct **Reset** and row button presses, and Browser state capture in **Window Layout Snapshots** for Final Cut Pro.
 - Added signed-verified DaVinci Resolve Fusion **Step Back One Frame** beside **Step Forward One Frame**.
 - Added an **Adobe Premiere Pro 27** C++ Control Surface SDK transport bridge with 17 `premiere.transport.*` actions and transparent routing of 20 transport key actions with automatic Helper fallback.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Completed **Razer** (`0x00`) and **Tangent Element** LED dimming across control surfaces.
 - Updated **Blackmagic Micro Color Panel** starter bindings with Jog, Play/Pause, Previous/Next Edit and Play Selection ([#3590](https://github.com/CommandPost/CommandPost/issues/3590)), finer tenth-step Color Adjustments ([#3592](https://github.com/CommandPost/CommandPost/issues/3592)), smooth coalescing **Temperature** and **Tint** scrubbers ([#3588](https://github.com/CommandPost/CommandPost/issues/3588)), ~340 ms **Toggle Color Correction** ([#3589](https://github.com/CommandPost/CommandPost/issues/3589)) and 0.2 s ring stillness ([#3593](https://github.com/CommandPost/CommandPost/issues/3593)). Thanks Iain Anderson!
 - Added `fcptool` XML validation for OpenTimelineIO-to-FCPXML round-trips and completed live verification across DaVinci Resolve Studio 21.2.0.6, Adobe Lightroom Classic 16.0.1, all eight English Apple Creator Studio apps, Jumper, Yamaha CC1 and Korg nanoKONTROL2.
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8181).
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed Helper updater recovery so stale or interrupted Helper update transactions no longer block permanently with `"A different Helper update is awaiting completion"`, bypassed cached Info.plist and trust lookups so manual Helper replacement in `/Applications` is picked up immediately on Check Now, and added clearer Gatekeeper approval guidance for quarantined downloads ([#3596](https://github.com/CommandPost/CommandPost/issues/3596)).
 - Allowed deleting an active device without stalling or failing ([#3586](https://github.com/CommandPost/CommandPost/issues/3586)). Thanks Iain Anderson!
 - Fixed **Reset Color Wheels** actions to act on the clip under the playhead without requiring explicit selection first ([#3587](https://github.com/CommandPost/CommandPost/issues/3587)). Thanks Iain Anderson!
@@ -327,7 +325,7 @@
 **🎉 Released:**
 - Tuesday 1st December 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Avid Artist Color (Euphonix MC Color)** native Ethernet support with 59 assignable controls, in-app **Set Up Controls** guided setup, per-unit learned maps, scrubbed setup recording export and Final Cut Pro starters (no EuControl or vendor driver required).
 - Added pure-Swift **OpenTimelineIO** (`.otio`) support, including FCPXML-to-OTIO conversion for four destination profiles, `.otio` cuts back to FCPXML, four `.otio` file actions, `.fcpxmld` watch folders, DaVinci Resolve OTIO import options and **Send as** (Automatic, Final Cut Pro 7 XML or OpenTimelineIO) in **Send Current Project to Adobe Premiere Pro**.
 - Added **Sony Timecode Repair** for zero-start Sony MP4 clips in FCPXML 1.13 to 1.15 using sidecar or MP4 metadata, available in **Send Current Project to DaVinci Resolve**, **Repair Sony Timecode in FCPXML File** and the FCP 7 XML and OpenTimelineIO converters.
@@ -338,7 +336,7 @@
 - Added **Reset Quick Develop** actions for Adobe Lightroom Classic Library.
 - Added an opt-in **Use over Bluetooth** diagnostic switch for Blackmagic Speed Editor, Bluetooth firmware and serial diagnostics for TourBox Elite, read-only HID++ lighting diagnostics for Logitech MX Creative Dialpad and duckyPad firmware range warnings.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Enforced strict **All Applications** scoping: once an application has a layout on a device, unassigned controls show blank rather than inheriting from All Applications, across Mac, iPhone, iPad, Apple Watch and Apple Vision Pro. Thanks Iain Anderson!
 - Updated **Blackmagic Micro Color Panel** trackball axis mapping ([#3578](https://github.com/CommandPost/CommandPost/issues/3578)) and refreshed starter layouts (`Colour Wheels`, momentary `BYPASS`, `Comparison Viewer` on `H/LITE` and `Enhance Light and Colour` on `AUTO COLOR`, [#3567](https://github.com/CommandPost/CommandPost/issues/3567)). Thanks Iain Anderson!
 - Improved **Two Actions, One Each Way** to run every earned step with bounded catch-up, optional **Accelerate fast turns** and diagonal trackball rolls ([#3579](https://github.com/CommandPost/CommandPost/issues/3579)). Thanks Iain Anderson!
@@ -355,17 +353,17 @@
 **🎉 Released:**
 - Monday 30th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Behringer BCF2000** support with read-only active preset inspection, motorised faders and encoder rings supporting **Follow**, **Stay** and **Off** modes plus **Pause Output**.
 - Added **Avid (Digidesign) Command|8** USB support with touch-sensitive motorised faders and guided Hardware Test support.
 - Added **Adobe Photoshop** dial actions (**Scrubby Zoom**, **Brush Size** and **Brush Hardness by Dial**) under **Mac → Mouse → Adobe Photoshop** ([#3576](https://github.com/CommandPost/CommandPost/issues/3576)). Thanks Iain Anderson!
 - Added right-click and `Shift-F10` button editing (assign, rename, change icon, copy, paste, remove and move, with Undo in CommandPost) inside the CommandPost panel for **Avid Media Composer**, **Adobe Premiere Pro** and **DaVinci Resolve**.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved Final Cut Pro clip volume on dials ([#3575](https://github.com/CommandPost/CommandPost/issues/3575)) with bounded `-96` to `+12 dB` `0.1 dB` steps, no queued pile-up, optional **Add a keyframe at the playhead** and updated Micro Color Panel fine volume steps. Thanks Iain Anderson!
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for CommandPost 3.1.3 (8179).
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Closed the Final Cut Pro Timeline Index column chooser automatically if a Notes column visibility change fails instead of leaving it open.
 
 ---
@@ -375,21 +373,21 @@
 **🎉 Released:**
 - Sunday 29th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Capture One 16.9.1+** integration with Exposure and adjustment dials, ratings, colour tags, next/previous image, key actions and default starter banks.
 - Added **Ulanzi D100H** direct Bluetooth dial support in **Add Devices**.
 - Expanded **LEGO CyberMaster** support with 23 new actions covering sounds, tones, three sensor inputs, both wheel motors, external motor/light, battery and Stop All braking.
 - Added **Activity Export** (PDF and plain text) for sharing structured bug reports.
 - Added **Follow Final Cut Pro Color Inspector** in **Manage Banks**, **Reset Color Wheels** actions and right-click Copy, Paste and Remove Assignment plus drag-and-drop Control List tiles with Undo. Thanks Iain Anderson!
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Aligned **Blackmagic Micro Color Panel** trackballs to match Tangent Element colour puck movement, with refreshed Final Cut Pro starter banks (finer knobs, 360° Hue wrap, `PREV`/`NEXT CLIP` and full wheel resets). Thanks Iain Anderson!
 - Updated all host panels (Premiere Pro, Photoshop, Media Composer and DaVinci Resolve) to version 3.1.3.
 - Made **Add Devices** batch additions roughly five times faster and sped up reading long Final Cut Pro timelines.
 - Enabled **Move the Playhead by Frames** on rings and trackballs, improved **Two Actions, One Each Way**, extended **Add Correction If Missing** to Color Adjustments and Curves, and added diagonal trackball pointer movement. Thanks Iain Anderson!
 - Allowed removing an **All Applications** assignment from a single application. Thanks Iain Anderson!
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed 7-bit MIDI knobs spanning Final Cut Pro colour ranges without command flooding. Thanks Iain Anderson!
 - Fixed **Play Around** on US keyboards and preserved the **Group** column in List View. Thanks Iain Anderson!
 - Fixed DaVinci Resolve **Set Clip Volume** and audio clip value writes, and added **Reset Clip** actions. Thanks usky89!
@@ -402,7 +400,7 @@
 **🎉 Released:**
 - Saturday 28th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Choose Frame Size** with 33 searchable presets, custom dimensions and safe-area canvas preview for Final Cut Pro project and compound clip actions.
 - Added **Batch Rename** recipes with step pipelines, live previews, per-clip exclusion and saved reusable recipes across Final Cut Pro, Premiere Pro, DaVinci Resolve and Media Composer panels.
 - Expanded the **Avid Media Composer**, **Adobe Premiere Pro** and **DaVinci Resolve** panels with **Pasteboard Buffer**, **Batch Rename**, **Notes**, **Code Editor** (FCPXML, Final Cut Pro 7 XML and EDL) and **Pasteboard Editor**.
@@ -410,11 +408,11 @@
 - Added **Workflow Extension Pasteboard Buffer** export, import and iCloud Drive / file-provider sharing for editor-to-editor collaboration.
 - Added **Ulanzi D200X**, **Yamaha CC1** (Generic MIDI and Control Center hotkeys), named **Binepad** models and **Brainmagic Orbital2** to **Add Devices**.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Reduced Tangent Element dial and trackball settle time on Final Cut Pro colour grades from over 5 seconds to 362 ms.
 - Sped up large-profile bank switching and validation in profiles with tens of thousands of bindings (from 266 ms to 107 ms in memory).
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed dial overlay highlight sizing so positive and negative steps render the same circle size ([#3560](https://github.com/CommandPost/CommandPost/issues/3560)). Thanks Iain Anderson!
 
 ---
@@ -424,7 +422,7 @@
 **🎉 Released:**
 - Friday 27th November 2026 on TestFlight
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved **Avid Media Composer** panel connectivity (fixing 3.2.2 stuck on "Waiting for CommandPost") and introduced the hosted 3.3.0 Media Composer panel interface.
 - Improved **Tangent Element** (Tk, Bt, Kb and Mf) physical display updates, factory Final Cut Pro Colour bank sensitivity and keyboard navigation in **Test Hardware** diagrams.
 - Updated **Adobe Premiere Pro** UXP panel to 3.3.2 with automatic reconnection when CommandPost restarts.
@@ -439,11 +437,11 @@
 **🎉 Released:**
 - Friday 27th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Fill Empty Controls** to populate unassigned controls on an existing device bank without overwriting custom assignments, labels or artwork.
 - Added **LEGO CyberMaster** serial connection check action (**Check CyberMaster Connection**).
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Separated original **Loupedeck CT** (`PID 0x0003`) and **Loupedeck CT Revision 2** (`PID 0x0007`) USB detection in **Add Devices**, with DaVinci Resolve Editing starter banks.
 - Updated **DaVinci Resolve Studio**, **Adobe Premiere Pro** (3.2.1 with custom Creative Cloud plugin artwork) and **Avid Media Composer** (3.2.2) host panels.
 - Continued companion polish across iPhone, iPad, Apple Watch and Apple Vision Pro.
@@ -455,11 +453,11 @@
 **🎉 Released:**
 - Friday 27th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Replace Selected Title Text**, **List Command Editor Commands** and **Read Keyword Shortcut Assignments** for Final Cut Pro.
 - Added named **BRAW Toolbox**, **RED RAW** and **ProRes RAW** controls and ISO staging actions for Final Cut Pro.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved Final Cut Pro Browser focus detection, named clip reveal and Timeline Clips Index column reads.
 - Improved **Activate Main Window** explicit edition targeting across Standard and Creator Studio Final Cut Pro.
 - Updated iPhone, iPad, Apple Watch and Apple Vision Pro companion builds for 3.1.1 (8174).
@@ -471,7 +469,7 @@
 **🎉 Released:**
 - Friday 27th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Korg nanoKONTROL2** CoreMIDI CC-mode discovery, scene reading and control mapping.
 - Added **CommandPost 2 `.cpLoupedeckCT`** layout import preview and **Set Control Feedback** automation action.
 - Added **Adobe Premiere Pro**, **Adobe Photoshop**, **Adobe Lightroom Classic**, **Avid Media Composer** and **DaVinci Resolve Studio** panel installs and typed actions (including Premiere sequence playhead stepping, Lightroom Classic Library/Develop preset actions and Media Composer project/bin commands).
@@ -479,7 +477,7 @@
 - Added **Remember Bank for Each Application** in **Manage Banks** and **Settings** search filtering.
 - Added **Adjust Custom Speed** dial support and **Highlights Tint**, **Highlights Warmth** and **Midtones Warmth** actions for Final Cut Pro.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Added **Loupedeck CT** wheel swipe and side-screen double-tap gestures plus held-Fn base-bank fallback for wheel turns.
 - Improved **Logitech Craft** Crown connection status and turn/press reliability.
 
@@ -490,17 +488,17 @@
 **🎉 Released:**
 - Thursday 26th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **Add Default Layouts** preview in **Device Options** to inspect and apply starter layouts for supported applications alongside existing custom banks.
 - Added **Export Timeline Index as CSV** and **Export Browser Columns as CSV** for Final Cut Pro.
 - Added **Jumper** settings and licence status integration.
 - Added **DaVinci Resolve Studio** scripting, key, menu and Fusion **Step Forward One Frame** actions.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved diagonal trackball and joystick Color Board movement (including **Tangent Ripple** fine diagonal moves and **Monogram** dial Turn, Press and Release). Thanks Iain Anderson!
 - Improved Final Cut Pro Inspector banks for video, audio and title clips, plus Creator Studio multicam effect application.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed an **Apple Watch** companion crash when delivering layouts from a paired iPhone.
 
 ---
@@ -510,10 +508,10 @@
 **🎉 Released:**
 - Wednesday 25th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added **CommandPost for Apple Watch** (embedded in the iPhone and iPad build, requiring watchOS 11 or later), mirroring the paired iPhone's buttons and banks.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Simplified **Apple Vision Pro** pairing with **Copy Pairing Code** on Mac and **Paste** on Vision Pro (in addition to manual entry and saved QR code images).
 
 ---
@@ -523,7 +521,7 @@
 **🎉 Released:**
 - Tuesday 24th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Launched **CommandPost for iPhone and iPad** and **CommandPost for Apple Vision Pro** as native remote control surface companions over the local network, with **Try the Sample** mode.
 - Added support for **DeepDeck**, **duckyPad** and **duckyPad Pro**, **Work Louder** (Work Board, Loop Pad, Nano Pad and Micro Pad) and **nOb** control surfaces.
 - Added **Import Loupedeck Profile** (`.lp5`) for Loupedeck CT, Live, Live S and Razer Stream Controller with dry-run preview and **Undo Import**.
@@ -535,7 +533,7 @@
 - Added **Silence Keys** for Razer keypads, **Copy Assignments** between applications and Final Cut Pro editions, manual/alphabetical sidebar sorting, profile deletion and a floating Spotlight-style **Search Console**.
 - Lowered minimum macOS requirement to **macOS 15.6** on Apple silicon.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Moved profiles to a stable `Application Support/CommandPost/Profiles` folder with automatic migration from 3.0.0.
 - Added plain-English device connection failure reasons, the **CommandPost Helper Setup** checklist and expanded MCP tools (`layout_get`, `layout_apply`, `assignments_copy`, `loupedeck_profile_import`, `profile_delete`).
 
@@ -546,20 +544,20 @@
 **🎉 Released:**
 - Friday 20th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Exposed Final Cut Pro **Workflow Extension** tools (**Pasteboard Buffer**, **Notes**, **FCPXML Editor** and **Batch Rename**) as 18 standalone actions usable from any button, automation or MCP client.
 - Added **Read Workflow Extension Timeline**, **Set Workflow Extension Playhead** and **Adjust Workflow Extension Playhead** actions.
 - Added **Set Final Cut Pro Language** and **Read Final Cut Pro Language**.
 - Added 15 MCP tools for reading and constructing full control surface layouts in one request.
 - Added reviewed support for **Final Cut Pro 13.0 Creator Studio**.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved the Workflow Extension panel with bank switching, inline button editing, Pasteboard Buffer thumbnails/custom artwork, XML syntax highlighting and auto-launching CommandPost.
 - Sped up Final Cut Pro dial steps to under half a second with rapid-turn coalescing and fast empty-selection feedback.
 - Automatically refreshed new **Motion Templates** and effect presets in the action browser within seconds.
 - Redesigned device **Hardware Settings** with direct brightness sliders, colour wells and switches, and simplified Helper status in Settings.
 
-**🐞 Bug Fixes**
+**🐞 Bug Fixes:**
 - Fixed applying titles, generators, effects and transitions in Final Cut Pro 12.4 and 13.0, and fixed Browser Search in the Workflow Extension on Final Cut Pro 13.
 - Fixed **Razer** keypad connections on macOS 27.
 
@@ -570,7 +568,7 @@
 **🎉 Released:**
 - Thursday 19th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added macOS built-in application actions covering **Open** for 48 apps, menu commands for 25 apps and 82 **System Settings** panels.
 - Added **Send HTTP Request** with Keychain-stored secret headers.
 - Added bidirectional **Shortcuts** integration (**Run Automation** and **Stop All** in Shortcuts and Spotlight, plus file input support).
@@ -584,11 +582,11 @@
 **🎉 Released:**
 - Thursday 19th November 2026 on TestFlight
 
-**🎉 New Features**
+**🎉 New Features:**
 - Added initial support for **Final Cut Pro 13.0** (both Standard and Creator Studio editions), including 15 actions backed by Final Cut Pro 13's `fcptool` and keyless Share automation.
 - Added sidebar search and automatic single-unit hardware pairing when a matching device is connected.
 
-**🔨 Improvements**
+**🔨 Improvements:**
 - Improved the guided **Test Hardware** verification flow and included numerous stability and bug fixes from the first TestFlight round.
 
 ---
