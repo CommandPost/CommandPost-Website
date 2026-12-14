@@ -14,6 +14,9 @@ We also keep track of the most popular feature requests, based on the amount of 
 
 Here's a list of the **30 most popular** CommandPost feature requests:
 
+- [Search Console persistent filtering (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3630)
+- [Revert Final Cut Pro Panes back to original state (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3629)
+
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
 ---
@@ -21,6 +24,9 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 ### Recently Added
 
 Here's a list of the **30 most recently added** CommandPost feature requests:
+
+- [Search Console persistent filtering (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3630)
+- [Revert Final Cut Pro Panes back to original state (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3629)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
