@@ -1,1 +1,2 @@
+- [Problems with Adobe Audition & CommandPost v3.2.1 (Build 8192) (December 14, 2026)](https://github.com/CommandPost/CommandPost/issues/3632)
 - [A/V Output Camera Extension Update text truncated (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3631)
