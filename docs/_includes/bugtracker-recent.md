@@ -1,0 +1,1 @@
+- [A/V Output Camera Extension Update text truncated (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3631)
