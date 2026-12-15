@@ -1,5 +1,43 @@
 # Release Notes
 
+### CommandPost v3.2.2 (8193)
+
+**🎉 Released:**
+- Tuesday 15th December 2026
+
+**🎉 New Features:**
+- Added an opt-in, App Sandbox-safe **Virtual Mackie Control** (`CommandPost MCU`) CoreMIDI **DAW Bridge** in **Settings › Control Surfaces › DAW Bridge** (off by default), letting control surfaces and companion devices drive DAWs with a **Logic Pro** MCU starter layout, interactive **Self-Test**, port conflict checks, diagnostics and read-only MCP status.
+- Added **Virtual HUI** (`CommandPost HUI`) surface mode to the **DAW Bridge** with **Generic HUI**, **Pro Tools** and **Cubase or Nuendo** host mappings, 14-bit motorised faders with reflection quarantine and volume guards, scoped automation controls with local confirmation in Settings, a **Pro Tools** HUI + PTSL starter layout, interactive HUI **Self-Test**, diagnostics and redacted MCP status.
+- Added **Gemini Image Studio** (generate, edit, outpaint and split layers using your Gemini API key with opt-in cloud consent) alongside **Prompt-to-Icon** in the Icon Designer and **Prompt-to-Wallpaper** in the Page Wallpaper editor, layered **Final Cut Pro** (`.fcpxmld`) and **Apple Motion** (`.motn`) subject cutout exports, an **AI Still** proxy in the Final Cut Pro Workflow Extension, **Cross-NLE Clean-Feed Capture** directly into Gemini Image Studio, optional **DaVinci Resolve Media Pool** sRGB still import via CommandPost Helper, and approval-gated actions and MCP tools.
+- Added a native **USB-C & Hardware Port Inspector** for Apple Silicon Macs displaying cable e-marker ratings, USB Power Delivery, Thunderbolt and DisplayPort link speeds, and port health counters, with custom port labels, health warning alerts (cable limits, overcurrent events and rapid reconnects), automation triggers, live surface feedback, actions and MCP tools.
+- Added a custom **Final Cut Pro** **Clip Export** share destination and **ProRes Extraction** window for lossless ProRes clip extraction from timelines and standalone movies, complete with clip filters, job review, assignable actions and MCP tools.
+- Added native sandboxed **Dyson Purifier** (`HP09` Hot+Cool and `TP09` Cool) local-network MQTT control and Bonjour discovery in **Settings › Studio Lighting & Smart Home**, with 33 assignable actions, coalesced dials, live button labels, Keychain password storage and MCP tools.
+- Added an optional one-time **Import from MyDyson…** sheet in **Settings › Studio Lighting & Smart Home** using email, password and verification-code sign-in to fetch local MQTT credentials for Dyson purifiers without a Wi-Fi password sticker; account details live only in memory for the sheet and are never stored or logged.
+- Added **Semantic Button Lights** with live state and role-based colour feedback across supported control surfaces (including Yamaha CC1, Loupedeck, X-Touch One, nanoKONTROL2, Mackie HUI, Command|8 and BCF2000), plus the read-only `button_lights_get` MCP tool.
+- Added a pure-Swift **EDL Engine** with multi-event match preflight review and verified cuts-only outbound EDL export (**CMX 3600**, **File32** and **File129**).
+- Added an **Avid EDL to Final Cut Pro** conform engine that conforms resolved EDL reviews into browser-linked **FCPXML** Sync Clips and Multicam Clips, preserving J/L split edits, retimes and sound-only edits with sandboxed preview and publication.
+- Added the **Pro Tools EDL Bridge** with upgraded EDL preflight, media-free **Offline Guide AAF** export, **Reconform Change Markers** and live Pro Tools session and marker handoff (Pro Tools 2025.06 or later for live actions; offline guide AAF export works without Pro Tools).
+- Added **Compressor** CLI MXF proxy preparation with reel metadata annotations, MobID-clean naming and post-render verification of reel, filename, duration and timecode.
+- Added an assignable and MCP-callable **Final Cut Pro** pasteboard action that wraps copied clips in an alternate-size, DTD-valid **Sync Clip**, leaving non-XML clipboard contents untouched.
+- Added **Play Trackpad Haptic Tap** (`mac.haptic.perform` under **Mac › Sound**) using public macOS Force Touch trackpad haptics (Generic, Alignment and Level Change), opt-in **AI Coding Agents** trackpad haptic cues in Settings with matching MCP tools, and a shared `HapticRateGovernor` rate cap covering both Force Touch trackpad and Loupedeck vibration calls.
+
+**🔨 Improvements:**
+- Added an always-visible **Source**, **Category**, **Subcategory** and **Clear** filter bar directly underneath the **Search Console** search field ([#3633](https://github.com/CommandPost/CommandPost/issues/3633)). Thanks Matthieu Laclau!
+- **Search Console** now saves your active drill-down filter, hidden sources and an opt-in **Hide Uninstalled Apps** toggle across relaunches strictly as global preferences on your Mac, with new controls in **Settings › Menu Bar**, a **Sources Shown** menu, five setting actions and optional MCP preference fields ([#3630](https://github.com/CommandPost/CommandPost/issues/3630)). Thanks freppair!
+- Expanded native **Elgato Key Light** support across **Key Light**, **Key Light Air**, **Key Light Mini**, **Key Light Neo**, **Key Light Pro**, **Ring Light** and **Light Strip** with full HSB colour, brightness and temperature control (21 actions), live semantic feedback and four dedicated MCP tools.
+- Expanded **Footage Sync** with dynamic continuity metadata passthrough and matching Final Cut Pro Metadata View export, multi-event bin planning and writing (matching Avid MobID names and duplicate sound files), tab-delimited **ALE** export, and opt-in offline audio enhancements (**Voice Isolation** and **Loudness** on external sound).
+- Added offline **FCPXML** pre-parse DTD validation covering Apple’s official FCPXML 1.0–1.15 DTDs (`fcp.xml.validate-dtd`) and a direct **FCPXML 1.13** OpenTimelineIO-to-FCPXML writer gated by DTD, semantic and readback verification, with full action and MCP parity.
+- Improved **Yamaha CC1** support with companion software conflict diagnosis, sleep and lock blackout power policy, updated setup documentation and a **Logic Pro** starter bank.
+
+**🐞 Bug Fixes:**
+- Fixed **Final Cut Pro** Effects and Transitions panes staying visible after running **Search Console** Apply commands by restoring pane visibility reliably even after slow timeline re-reads or project changes ([#3629](https://github.com/CommandPost/CommandPost/issues/3629)). Thanks freppair!
+- Prevented Camera Extension update status text from truncating in **Settings › A/V Output** ([#3631](https://github.com/CommandPost/CommandPost/issues/3631)).
+- Protected **Final Cut Pro** Inspector and menu edits in **CommandPost Helper** so adjustments stop safely instead of targeting the wrong control when the selected clip or Inspector controls change mid-edit.
+- Restored **Final Cut Pro** Reorient 360 **Convergence** adjustments when both a slider and a numeric field appear together in the Video Inspector.
+- Fixed **Adobe Audition 2027** workspace focus detection blocking `audition.key.*` shortcut actions and eliminated a **CommandPost Helper** shortcut XML polling spike by caching unchanged shortcut presets ([#3632](https://github.com/CommandPost/CommandPost/issues/3632)). Thanks Juox Aeon!
+
+---
+
 ### CommandPost v3.2.1 (8192)
 
 **🎉 Released:**
