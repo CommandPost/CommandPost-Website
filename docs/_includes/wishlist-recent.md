@@ -1,2 +1,0 @@
-- [Search Console persistent filtering (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3630)
-- [Revert Final Cut Pro Panes back to original state (December 13, 2026)](https://github.com/CommandPost/CommandPost/issues/3629)
