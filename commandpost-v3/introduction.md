@@ -38,9 +38,7 @@ It's grown massively over the [last decade](/commandpost-v2/release-notes/), bas
 
 It's been used for projects at **Netflix**, **Pixar** and the **BBC**.
 
-People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
-
-All of the 2021 to 2026 **Apple Worldwide Developer Conference (WWDC)** session videos were graded using Tangent panels in Final Cut Pro controlled by **CommandPost v2**. 🎚️
+People at companies such as **Avid** and **Adobe** use it daily.
 
 However, it's also used by **developers**, **scientists** and macOS power users all over the world to seriously speed up mundane tasks through powerful and customisable automation tools.
 
