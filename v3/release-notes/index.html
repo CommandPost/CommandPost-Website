@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850696124537">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.850711404952">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.850696124537" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.850711404952" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850696124537" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.850711404952" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850696124537" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.850711404952" data-turbo-eval="false" defer></script>
 
     <script>
         // Keep section links and query strings when following a local Retype redirect.
@@ -299,6 +299,26 @@
 
                 <!-- Page content  -->
 <h1 id="release-notes">Release Notes</h1>
+<h3 id="commandpost-v323-8194">CommandPost v3.2.3 (8194)</h3>
+<p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
+<ul>
+<li>Wednesday 16th December 2026</li>
+</ul>
+<p><strong><span class="docs-emoji">&#x1F389;</span> New Features:</strong></p>
+<ul>
+<li>Added an expanded <strong>A/V Output Monitor</strong> QC and colour-inspection suite featuring an <strong>HDR Nit Inspector</strong>, <strong>Clip Check Zebras</strong>, <strong>Rec. 709</strong> and <strong>Display P3</strong> gamut warnings, live <strong>Peak / Avg / MaxCLL / MaxFALL</strong> telemetry with clickable telemetry pills, a <strong>Hover Pixel Probe</strong> and persistent <strong>Colour Pins</strong>, <strong>A/B Difference QC</strong>, GPU 3D <code translate="no" v-pre>.cube</code> <strong>Viewing LUTs</strong> with camera log presets, single-key <strong>Raw Bypass</strong> and <strong>LUT Split Wipe</strong>, an <strong>8× Detail Loupe</strong>, <strong>Multi-View Monitor Windows</strong>, <strong>Golden Ratio</strong>, <strong>Golden Spiral</strong>, <strong>Diagonal</strong> and <strong>Symmetry</strong> framing guides, and frame and scope reuse when paused to reduce GPU work.</li>
+<li>Added a summonable <strong>Radial Shuttle &amp; Jog Wheel HUD</strong> across <strong>Final Cut Pro</strong>, <strong>Adobe Premiere Pro</strong>, <strong>DaVinci Resolve</strong>, <strong>Avid Media Composer</strong> and <strong>Logic Pro</strong>, with Force Touch trackpad haptics.</li>
+<li>Added <strong>Companion Review</strong> with live GPU <strong>Ink</strong> and ephemeral <strong>Laser</strong> draw-over across <strong>iPad</strong>, <strong>iPhone</strong>, <strong>Apple Vision Pro</strong> and <strong>Mac</strong>, timecode-pinned <strong>Frame Notes</strong> and a view-only <strong>NDA Watermark</strong> preset.</li>
+<li>Added a sandboxed <strong>Zero-Compression ZIP64 Packager</strong> available in the Everyday Mac UI, via <strong>Finder Selection</strong> and <strong>Watch Folders</strong>, and through assignable actions and MCP.</li>
+<li>Added an <strong>A/V Output Monitor</strong> GPU <strong>Blanking QC</strong> overlay and <strong>SDR / HDR Calibration Test Patterns</strong>, with optional Clean Feed and <strong>Blackmagic Design DeckLink</strong> routing.</li>
+<li>Added 9 cross-NLE <strong>Timeline Playhead Bookmarks</strong> across <strong>DaVinci Resolve</strong>, <strong>Final Cut Pro</strong>, <strong>Adobe Premiere Pro</strong> and <strong>Avid Media Composer</strong> with live control surface feedback, plus a <strong>Baked-Master Notcher</strong> for XML, EDL, FCP 7 XML and OpenTimelineIO (OTIO) with DTD-validated <strong>FCPXML</strong> export.</li>
+<li>Expanded the <strong>DaVinci Resolve Toolkit</strong> with one-tap <strong>Clip Property Cycling</strong>, quick timeline and database project utilities, a searchable parametric <strong>Timeline Index</strong> with <strong>Autocolour</strong>, <strong>Autogroup</strong> and <strong>Autoflag</strong>, a <strong>Clip &amp; Media Pool Metadata Inspector</strong>, <strong>Marker Toolbox</strong> sync with filtered batch editing, CSV and HTML colour swatch reports and <strong>Batch Render from Markers</strong>, local on-device Vision visual clip clustering to copy grades and Fusion compositions between timelines or apply grades from Gallery stills, and an opt-in read-only local-LAN <strong>Web Companion</strong> dashboard.</li>
+<li>Added a sandboxed <strong>Dolby Vision XML QC Inspector</strong> (CM 2.9, 4.0 and 5.1.0) with an <strong>L1 Peak-Luminance Heatmap</strong>, custom deliverable validation presets, trimmed subclip XML and <strong>CMX 3600 EDL</strong> export, batch folder processing and optional <strong>DaVinci Resolve</strong> playhead sync.</li>
+<li>Added <strong>Push-to-Talk Voice Commands</strong> and <strong>Instant Action Grammar</strong> with on-device speech recognition, a non-focus-stealing HUD, contextual repeat phrases, an optional local loopback Whisper server (127.0.0.1 / [::1]) and opt-in Search Console AI Help fallback.</li>
+<li>Added <strong>Guide Mode</strong> and a click-through visual overlay anchored to application windows, including <strong>Show Me</strong> directly from <strong>Search Console</strong>.</li>
+<li>Added <strong>CommandPost Helper</strong> UI element inspection and precision actions, automation execution modes (<strong>Dry Run</strong>, <strong>Background</strong> and <strong>Drive</strong>) with window-occlusion safety checks, a <strong>Double-Escape Kill Switch</strong> (working in CommandPost, or in any app when CommandPost Helper&#x27;s global kill switch is armed) with <strong>User-Input-Wins</strong> priority for input-posting automations, a <strong>Floating Safety Confirmation Pill</strong>, <strong>Private Single-App Capture</strong> and <strong>Screen Change Triggers</strong>, <strong>Per-App Automation Notes</strong>, automatic secret redaction, a live <strong>What Leaves Your Mac</strong> privacy disclosure, <strong>Diagnostics Doctor</strong> and a 6-stage <strong>Action Latency Profiler</strong>.</li>
+</ul>
+<hr>
 <h3 id="commandpost-v322-8193">CommandPost v3.2.2 (8193)</h3>
 <p><strong><span class="docs-emoji">&#x1F389;</span> Released:</strong></p>
 <ul>
