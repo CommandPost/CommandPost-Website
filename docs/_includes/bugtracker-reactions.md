@@ -1,0 +1,1 @@
+- [Problem with D100H Dial & Motion Templates (December 16, 2026)](https://github.com/CommandPost/CommandPost/issues/3634)
