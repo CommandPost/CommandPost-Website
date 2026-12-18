@@ -1,1 +1,4 @@
-- [Problem with D100H Dial & Motion Templates (December 16, 2026)](https://github.com/CommandPost/CommandPost/issues/3634)
+- [A/V output monitor Skews output image after closing and opening. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3642)
+- [Master Search Multicam clips import incorrectly with errors. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3641)
+- [Master Search Import to Target Library error (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3640)
+- [Support for Yamaha's CC1 father slider and Adobe Audition (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3639)
