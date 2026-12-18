@@ -75,7 +75,6 @@
 - [Intro](https://commandpost.fcp.cafe/commandpost-v2/toolbox/intro.md): CommandPost v2 is no longer actively maintained or supported.
 - [Notion](https://commandpost.fcp.cafe/commandpost-v2/toolbox/notion.md): CommandPost v2 is no longer actively maintained or supported.
 - [Titles](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles.md): CommandPost v2 is no longer actively maintained or supported.
-- [Shot Data](https://commandpost.fcp.cafe/commandpost-v2/toolbox/shot-data.md): CommandPost v2 is no longer actively maintained or supported.
 - [Auto Sequence](https://commandpost.fcp.cafe/commandpost-v2/toolbox/auto-sequence.md): CommandPost v2 is no longer actively maintained or supported.
 - [Titles to Keywords](https://commandpost.fcp.cafe/commandpost-v2/toolbox/titles-to-keywords.md): CommandPost v2 is no longer actively maintained or supported.
 - [Sony Timecode Repair](https://commandpost.fcp.cafe/commandpost-v2/toolbox/sony-timecode.md): CommandPost v2 is no longer actively maintained or supported.

@@ -14,9 +14,7 @@ Thanks for a decade of support and adventures! 🥳
 
 CommandPost is a [open source](https://github.com/CommandPost/CommandPost/blob/develop/LICENSE.md) macOS application that makes your post production and editing life **faster** and **lots more fun** (everything is better with more buttons!). 🎛️
 
-It's been used for projects at **Netflix**, **Pixar** and the **BBC**. People at companies such as **Apple**, **Avid** and **Adobe** use it daily.
-
-All of the 2024 and 2025 **Apple Worldwide Developer Conference (WWDC)** videos were graded using Tangent panels in Final Cut Pro controlled by CommandPost. 🥳
+It's been used for projects at **Netflix**, **Pixar** and the **BBC**. People at companies such as **Avid** and **Adobe** use it daily.
 
 After **9 years of free updates**, to ensure that CommandPost continues to be developed, improved, and stay open-source, we've decided that you need at least **ONE** paid [LateNite application](https://apps.apple.com/au/developer/latenite-films-pty-ltd/id1652018641) installed to use CommandPost moving forward - consider it "inner circle" software (i.e. only our mates get access to it).
 
