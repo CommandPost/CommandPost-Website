@@ -1,5 +1,27 @@
 # Release Notes
 
+### CommandPost v3.4.0 (8196)
+
+**🎉 Released:**
+- Thursday 24th December 2026
+
+**🎉 New Features:**
+- Added **Auto Sequence** for **Final Cut Pro** (`fcp.xml.auto-sequence`) to rebuild exported FCPXML 1.13–1.15 projects in original source timecode order for source-timecode sync maps and Metadata Burn-In dailies sequences that preserve exact source timecode for clean relinking, stacking overlapping clips as connected clips with transitive overlap grouping, preserving sequence formats on moved clips, supporting optional **Remove Gaps**, handling untrimmed clips, standard clips, compound, multicam and synchronised clips, auditions and linear retimes, validating output against Apple’s FCPXML DTDs, and reporting every omitted item with its reason ([#3667](https://github.com/CommandPost/CommandPost/issues/3667)). Thanks iván de paz!
+- Added **Titles to Keywords** (`fcp.xml.titles-to-keywords`) and **Create Titles from Text** (`fcp.xml.titles-from-text`) alongside a unified **FCPXML Tools** window (with drag-and-drop, paste, report preview, direct send to Final Cut Pro, drag-out and save), turning titles connected over a timeline into merged keyword ranges on the underlying Browser clips (including compound, multicam and synchronised clips) with configurable frame handles, optional `FAVORITE` and `REJECT` rating conversion, new-event or merge-into-existing-event output, Basic Title project generation from text lists (up to 500 titles), Watch Folder support, assignable actions and five dedicated MCP tools ([#3667](https://github.com/CommandPost/CommandPost/issues/3667)). Thanks iván de paz!
+- Added optional **AJA SDI and HDMI** Rec. 709 SDR video playout support alongside **Blackmagic Design DeckLink** in **Settings › A/V Output** and the **A/V Output Monitor** inspector, powered by a dedicated sandbox-isolated bridge inside **CommandPost Helper** (build 8196 or later) and the user’s separately installed **AJA Retail Driver**, with shared single-route hardware reservation across AJA and DeckLink, live owner health monitoring, four assignable actions and the read-only `aja_status_get` MCP tool. This initial release covers Rec. 709 SDR video playout only (capture, HDR, audio and embedded timecode are not yet included); driver access and physical SDI/HDMI hardware verification (including multi-channel format switching) remain subject to live hardware testing.
+
+**🔨 Improvements:**
+- The **Final Cut Pro Workflow Extension** now persists your active panel selection (including the **Roles Mixer** and every extension tool) across closing and reopening the window and relaunching Final Cut Pro, holding the Roles Mixer’s place while reconnecting to a mix, retrying Automation access checks cleanly, and adding assignable **Show Workflow Extension Panel** and **Read Workflow Extension Panel** actions with MCP support through `action_execute`.
+- Extended the **Roles-Based Final Cut Pro Audio Mixer** **Load FCPXML** action (`fcp.mixer.load`) and MCP workflow to accept inline FCPXML project text directly alongside local file selection.
+
+**🐞 Bug Fixes:**
+- Fixed the **Roles-Based Final Cut Pro Audio Mixer** empty-state message sitting off-centre in both the standalone console and compact Workflow Extension HUD by centring it across the visible canvas independently of the scrolling strip deck while respecting the Loudness sidebar.
+- Fixed dragging **Final Cut Pro** Library projects onto the **Roles-Based Audio Mixer** by adding a shared drag-and-drop canvas across both the standalone window and the Workflow Extension panel (empty and loaded states) supporting Final Cut Pro projects, `.fcpxml` files and `.fcpxmld` bundles up to 4 MiB with visual drop highlighting.
+- Fixed the **Load FCPXML** file chooser failing to appear visibly or ignoring repeat clicks by presenting anchored, cancellable host-window file panels in both CommandPost and the Workflow Extension.
+- Fixed **Follow Project** in the **Roles-Based Audio Mixer** hiding the `.fcpbundle` permission sheet behind Final Cut Pro or dropping updates mid-read by bringing CommandPost forward when a new read-only library grant is needed, remembering verified library grants per Final Cut Pro edition for silent repeat reuse, validating the active project before replacing an existing watch, keeping per-edition tracking across panel reconnections, and replaying pending timeline changes once a Follow check finishes.
+
+---
+
 ### CommandPost v3.3.0 (8195)
 
 **🎉 Released:**
