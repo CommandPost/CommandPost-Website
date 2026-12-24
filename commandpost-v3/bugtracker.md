@@ -14,9 +14,10 @@ To submit a new bug report, simply sign up for a free GitHub account and post an
 
 Here's a list of the **30 most popular** CommandPost bug reports:
 
-- [A/V output monitor Skews output image after closing and opening. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3642)
-- [Master Search Multicam clips import incorrectly with errors. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3641)
-- [Support for Yamaha's CC1 father slider and Adobe Audition (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3639)
+- [Apply effect fails from Stream Deck XL in FCP 13.0.1 (Creator Studio): "action deadline expired" (December 22, 2026)](https://github.com/CommandPost/CommandPost/issues/3666)
+- [Modify Marker and Type Change does not seems to work (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3655)
+- [Ducky Pad can't seems to be connected (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3654)
+- [Ulanzi DH100 Dial not pairting (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3651)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
@@ -26,9 +27,10 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
 
-- [A/V output monitor Skews output image after closing and opening. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3642)
-- [Master Search Multicam clips import incorrectly with errors. (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3641)
-- [Support for Yamaha's CC1 father slider and Adobe Audition (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3639)
+- [Apply effect fails from Stream Deck XL in FCP 13.0.1 (Creator Studio): "action deadline expired" (December 22, 2026)](https://github.com/CommandPost/CommandPost/issues/3666)
+- [Modify Marker and Type Change does not seems to work (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3655)
+- [Ducky Pad can't seems to be connected (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3654)
+- [Ulanzi DH100 Dial not pairting (December 21, 2026)](https://github.com/CommandPost/CommandPost/issues/3651)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
 
