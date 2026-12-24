@@ -14,6 +14,7 @@ We also keep track of the most popular feature requests, based on the amount of 
 
 Here's a list of the **30 most popular** CommandPost feature requests:
 
+- [Add deep support for Adobe InDesign (December 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3668)
 - [[Feature Request] Loupedeck CT wheel widget enhancements, modular integrations & MCP additions (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3646)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
@@ -24,6 +25,7 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 
 Here's a list of the **30 most recently added** CommandPost feature requests:
 
+- [Add deep support for Adobe InDesign (December 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3668)
 - [[Feature Request] Loupedeck CT wheel widget enhancements, modular integrations & MCP additions (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3646)
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
