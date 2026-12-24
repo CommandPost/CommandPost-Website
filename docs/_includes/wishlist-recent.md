@@ -1,1 +1,2 @@
+- [Add deep support for Adobe InDesign (December 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3668)
 - [[Feature Request] Loupedeck CT wheel widget enhancements, modular integrations & MCP additions (December 18, 2026)](https://github.com/CommandPost/CommandPost/issues/3646)
