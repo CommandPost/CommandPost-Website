@@ -46,9 +46,9 @@ There's is a HUGE amount of blood, sweat, tears, wires and knobs invested in Com
 
 ---
 
-<div style="position: relative; padding-top: 56.25%; background: #000;">
+<div style="position: relative; padding-top: 56.25%;">
   <iframe
-    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/049d36ba7ef10047745504f6ac1861c0/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2F049d36ba7ef10047745504f6ac1861c0%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
+    src="https://customer-2n8dqn7i3032pr6x.cloudflarestream.com/ae706653c5a42275a32b7fca0050dccc/iframe?poster=https%3A%2F%2Fcustomer-2n8dqn7i3032pr6x.cloudflarestream.com%2Fae706653c5a42275a32b7fca0050dccc%2Fthumbnails%2Fthumbnail.jpg%3Ftime%3D%26height%3D600"
     loading="lazy"
     style="border: none; position: absolute; top: 0; left: 0; height: 100%; width: 100%;"
     allow="accelerometer; gyroscope; autoplay; encrypted-media; picture-in-picture;"
