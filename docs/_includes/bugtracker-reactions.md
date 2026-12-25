@@ -1,1 +1,0 @@
-- [Issues with Keyboard Shortcuts (December 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3669)
