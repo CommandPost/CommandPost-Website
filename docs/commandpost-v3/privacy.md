@@ -17,3 +17,5 @@ You can read Apple's App Store Privacy Policy [here](https://www.apple.com/legal
 We use this GitHub Repository for documentation hosting and technical support. You can read GitHub's Privacy Policy [here](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
 If you have any questions or concerns, you can [submit an issue](https://github.com/latenitefilms/BRAWToolbox/issues), or email us: `support+commandpost@latenitefilms.com`
+
+For technical details on companion device mutual TLS 1.3 key-pinning, 6-digit pairing verification, macOS per-app permissions and on-device action confirmation, see [Security & Architecture](/commandpost-v3/security/).

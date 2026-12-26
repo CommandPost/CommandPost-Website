@@ -95,18 +95,38 @@ You can trigger any CommandPost action without dedicated editing hardware.
 
 ## Companion Apple Devices
 
-Your single CommandPost v3 purchase includes companion control surfaces across Apple's platforms, pairing securely over your local network or cable with **Multi-Mac Pairing** and no cloud account.
+Your single CommandPost v3 purchase includes companion control surfaces across Apple's platforms, connecting directly over your local network or cable with **Multi-Mac Pairing** — no router ports, proprietary LateNite servers or third-party account required.
+
+<div class="cp-pairing-strip" role="list" aria-label="Three-step companion device pairing process">
+  <div class="cp-pairing-step" role="listitem">
+    <span class="cp-pairing-num" aria-hidden="true">1</span>
+    <h4>Install on Mac &amp; Companion</h4>
+    <p>Install CommandPost v3 on your Apple silicon Mac and on your iPhone, iPad, Apple Watch or Apple Vision Pro using your single Universal Purchase.</p>
+  </div>
+  <div class="cp-pairing-step" role="listitem">
+    <span class="cp-pairing-num" aria-hidden="true">2</span>
+    <h4>Scan or Enter Pairing Code</h4>
+    <p>Open <strong>Settings › iPhone, iPad and Apple Vision Pro</strong> on your Mac to generate a single-use 5-minute code, then scan the QR code or enter it on your companion.</p>
+  </div>
+  <div class="cp-pairing-step" role="listitem">
+    <span class="cp-pairing-num" aria-hidden="true">3</span>
+    <h4>Verify Matching Digits &amp; Approve</h4>
+    <p>Confirm the 6-digit verification code matches on both screens and click <strong>Allow</strong> on your Mac to pin both devices over mutual TLS 1.3.</p>
+  </div>
+</div>
 
 - **CommandPost for iPhone & iPad:** Touch button grids with live bank switching and artwork, continuous colour grading wheels, customisable multi-touch and Apple Pencil gestures, and Live A/V Output & 2D Scopes monitoring.
 - **CommandPost for Apple Watch:** Independent banks on your wrist with Digital Crown encoder, Double Tap and clutched wrist motion, relayed automatically through your paired iPhone.
 - **CommandPost for Apple Vision Pro:** Native visionOS control surface supporting Wi-Fi and the Apple Vision Pro Developer Strap cable, Shared Space and dual-hand Full Space gestures with safety clutch, Live A/V Output & interactive NLE window streaming (including HDR, 360° and stereoscopic timelines), and volumetric **3D Colour Cube** and **3D Hectorscope** scopes.
+
+See [Security & Architecture](/commandpost-v3/security/) for details on mutual TLS 1.3 key-pinning and 6-digit verification, [What Needs CommandPost Helper](/commandpost-v3/helper/#what-needs-commandpost-helper) for sandbox vs Helper capabilities, or [Try CommandPost in Your Browser](/commandpost-v3/try-in-browser/) to explore a virtual touch deck right now.
 
 ---
 
 ## Embedded Host Panels & AI Control
 
 - **Host Panels:** Trigger banks and edit button assignments directly inside **Final Cut Pro** (Workflow Extension), **DaVinci Resolve** (Workflow Integration), **Adobe Premiere Pro** (UXP Panel), **Adobe Photoshop** (UXP Panel) and **Avid Media Composer** (AVPI Panel), including right-click and `Shift-F10` button editing in Resolve, Premiere Pro and Media Composer.
-- **Model Context Protocol (MCP):** Enable the opt-in local MCP server (with pre-mutation backups, Undo and sensitive-action approvals) so Claude, Codex, Copilot or your favourite local LLM can inspect devices, banks and profiles and run actions directly.
+- **Model Context Protocol (MCP):** Enable the opt-in local MCP server (`127.0.0.1`, off by default, with pre-mutation backups, Undo and on-device human approvals for sensitive actions) so Claude, Codex, Copilot or your favourite local LLM can inspect devices, banks and profiles and run the exact same CommandPost actions directly. [Try MCP `action_execute` in your browser →](/commandpost-v3/try-in-browser/)
 
 ---
 
