@@ -1,20 +1,20 @@
 # Privacy Policy
 
-This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.
+This is the privacy policy for the CommandPost v3 macOS, iOS, iPadOS, watchOS and visionOS applications distributed on the Apple App Store and TestFlight.
 
-CommandPost v3 does not collect any user data. No personal information is transmitted, stored, or used by this application.
+CommandPost v3 collects **no app analytics or telemetry**. It does not use any third-party analytics or tracking SDKs, and it contains no in-app purchases or advertisements.
 
-CommandPost v3 does not use any third-party analytics or tracking tools. It does not contain any in-app purchases or advertisements.
+## Local Storage & Optional Network Activity
 
-CommandPost v3 does not communicate with any LateNite servers or tracking services, and only makes outbound network connections when you explicitly configure or trigger network-capable actions (such as HTTP Request actions, studio integrations or API-backed AI actions). It does not access any data on your device beyond what is necessary for the features you use.
+- **Local-first storage:** Your profiles, control-surface layouts, notes and preferences are stored locally on your device. CommandPost does not collect or upload your personal data to LateNite servers.
+- **Optional automatic CommandPost Helper update checks:** By default, CommandPost periodically checks GitHub Releases for matching **CommandPost Helper** updates when launched and when due. You can disable automatic Helper update checks at any time in **CommandPost › Settings › Software Updates**.
+- **User-directed outbound connections & transfers:** Any other network requests or data transfers happen only when you configure or trigger them — for example, HTTP Request actions, studio lighting or chat integrations, API-backed AI Ask actions, local AI/MCP clients you authorise on your Mac, or cloud-synced folders / Apple iCloud services you choose to use.
 
-Apple may collect and use certain usage and performance data from the apps that are available on the App Store. This data is used to help improve the App Store and the overall user experience.
+## Apple App Store & GitHub
 
-This data collection is not specific to any individual user, and it is not possible for app developers to opt out of this data collection by Apple.
+Apple may collect and use certain usage and performance data from apps distributed through the App Store to help improve the App Store and overall user experience. This data collection is not specific to any individual user, and developers cannot opt out of Apple's App Store analytics. You can read Apple's App Store Privacy Policy [here](https://www.apple.com/legal/privacy/data/en/app-store/).
 
-You can read Apple's App Store Privacy Policy [here](https://www.apple.com/legal/privacy/data/en/app-store/).
-
-We use this GitHub Repository for documentation hosting and technical support. You can read GitHub's Privacy Policy [here](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
+We use GitHub for documentation hosting, optional companion/Helper releases, and technical support. You can read GitHub's Privacy Policy [here](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement).
 
 If you have any questions or concerns, you can [submit an issue](https://github.com/CommandPost/CommandPost/issues), or email us: `support+commandpost@latenitefilms.com`
 

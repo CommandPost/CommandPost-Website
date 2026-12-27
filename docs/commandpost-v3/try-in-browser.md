@@ -50,7 +50,7 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
           <div class="cp-dial-module">
             <div class="cp-dial-control-wrap">
               <button type="button" class="cp-dial-step" data-cp-dial-dec aria-label="Decrease dial value">−</button>
-              <div class="cp-dial" data-cp-dial role="slider" tabindex="0" aria-label="Colour / Gain Dial" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0" aria-valuetext="0.00 EV">
+              <div class="cp-dial" data-cp-dial role="slider" tabindex="0" aria-label="Colour / Brightness Dial" aria-valuemin="-1" aria-valuemax="1" aria-valuenow="0" aria-valuetext="0.00">
                 <svg viewBox="0 0 78 78" aria-hidden="true">
                   <circle cx="39" cy="39" r="30" fill="#131822" stroke="#2c364b" stroke-width="5"/>
                   <circle cx="39" cy="39" r="30" fill="none" stroke="#539bf5" stroke-width="5" stroke-linecap="round" transform="rotate(135 39 39)" data-cp-dial-arc stroke-dasharray="70.7 188.5"/>
@@ -64,8 +64,8 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
             </div>
             <div class="cp-dial-meta">
               <div class="cp-dial-title-row">
-                <span class="cp-dial-title" data-cp-dial-title>Colour / Gain Dial</span>
-                <span class="cp-dial-readout" data-cp-dial-readout>0.00 EV</span>
+                <span class="cp-dial-title" data-cp-dial-title>Colour / Brightness Dial</span>
+                <span class="cp-dial-readout" data-cp-dial-readout>0.00</span>
               </div>
               <span class="cp-dial-id" data-cp-dial-id>fcp.color.wheels.global.brightness.adjust</span>
               <div class="cp-dial-hint-row">
@@ -159,7 +159,7 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
           </svg>
           <div class="cp-monitor-hud">
             <span class="cp-hud-pill" data-cp-hud-state>PAUSED</span>
-            <span class="cp-hud-pill" data-cp-hud-gain>GAIN 0.00 EV</span>
+            <span class="cp-hud-pill" data-cp-hud-gain>BRIGHTNESS 0.00 (sim)</span>
           </div>
           <div class="cp-search-overlay" data-cp-search-overlay hidden>
             <div class="cp-search-overlay-title">CommandPost Search Console</div>

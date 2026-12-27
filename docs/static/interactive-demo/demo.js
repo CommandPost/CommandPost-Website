@@ -37,10 +37,12 @@
       docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
       docsLabel: "Video Editing & Colour Integrations",
       dial: {
-        title: "Colour / Gain Dial",
+        title: "Colour / Brightness Dial",
         actionID: "fcp.color.wheels.global.brightness.adjust",
         resetActionID: "fcp.color.wheels.global.brightness.reset",
-        mcpStepLabel: "+0.20 EV",
+        mcpStepLabel: "+0.20 brightness",
+        mcpDelta: 20,
+        mcpStep: 0.01,
         min: -1.0,
         max: 1.0,
         step: 0.05,
@@ -49,10 +51,10 @@
         helperRequired: true,
         docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
         docsLabel: "Colour Wheel & Inspector Docs",
-        description: "Adjusts global exposure / gain on the neutral sample grade using the same continuous dial binding as physical encoders.",
+        description: "Adjusts Final Cut Pro Color Wheels global brightness (unitless: before + delta * step, default step 0.01). Preview monitor rendering is an illustrative browser simulation.",
         format: function (v) {
           const sign = v > 0 ? "+" : "";
-          return sign + v.toFixed(2) + " EV";
+          return sign + v.toFixed(2);
         }
       },
       buttons: [
@@ -484,6 +486,8 @@
     let renderedMcpApp = null;
     let deckButtonNodes = new Map();
     let mcpButtonNodes = new Map();
+    const activeMicPointers = new Set();
+    const activeMicKeys = new Set();
 
     function stopPlaybackTimers() {
       if (rafId !== null) {
@@ -500,6 +504,8 @@
       if (disposed) return;
       disposed = true;
       state.playing = false;
+      activeMicPointers.clear();
+      activeMicKeys.clear();
       state.micHoldActive = false;
       state.micMute = false;
       stopPlaybackTimers();
@@ -583,26 +589,61 @@
       rafId = window.requestAnimationFrame(tick);
     }
 
-    function releaseMicHold(reason) {
-      if (!state.micHoldActive) return;
-      state.micHoldActive = false;
-      state.micMute = false;
-      if (reason) {
-        announce("Released Hold Mic Mute (" + reason + ") — Mac microphone restored.");
-      } else {
-        announce("Released Hold Mic Mute — Mac microphone restored.");
-      }
-      renderAll();
+    function isMicHeld() {
+      return activeMicPointers.size > 0 || activeMicKeys.size > 0;
     }
 
-    function startMicHold() {
-      if (state.micHoldActive) return;
-      const micDef = BANKS.system.buttons.find(function (b) { return b.key === "micMute"; });
-      if (micDef) selectInspectorAction(micDef);
-      state.micHoldActive = true;
-      state.micMute = true;
-      announce("Holding Mic Mute — Mac microphone muted until released.");
-      renderAll();
+    function syncMicHoldState(wasHeld, reason) {
+      const nowHeld = isMicHeld();
+      state.micHoldActive = nowHeld;
+      state.micMute = nowHeld;
+      if (!wasHeld && nowHeld) {
+        const micDef = BANKS.system.buttons.find(function (b) { return b.key === "micMute"; });
+        if (micDef) selectInspectorAction(micDef);
+        announce("Holding Mic Mute — Mac microphone muted until released.");
+        renderAll();
+      } else if (wasHeld && !nowHeld) {
+        if (reason) {
+          announce("Released Hold Mic Mute (" + reason + ") — Mac microphone restored.");
+        } else {
+          announce("Released Hold Mic Mute — Mac microphone restored.");
+        }
+        renderAll();
+      }
+    }
+
+    function beginMicPointerHold(pointerId) {
+      const wasHeld = isMicHeld();
+      activeMicPointers.add(pointerId);
+      syncMicHoldState(wasHeld, null);
+    }
+
+    function endMicPointerHold(pointerId, reason) {
+      if (!activeMicPointers.has(pointerId)) return;
+      const wasHeld = isMicHeld();
+      activeMicPointers.delete(pointerId);
+      syncMicHoldState(wasHeld, reason);
+    }
+
+    function beginMicKeyHold(keyName) {
+      const wasHeld = isMicHeld();
+      activeMicKeys.add(keyName);
+      syncMicHoldState(wasHeld, null);
+    }
+
+    function endMicKeyHold(keyName, reason) {
+      if (!activeMicKeys.has(keyName)) return;
+      const wasHeld = isMicHeld();
+      activeMicKeys.delete(keyName);
+      syncMicHoldState(wasHeld, reason);
+    }
+
+    function releaseMicHold(reason) {
+      if (!isMicHeld() && !state.micHoldActive) return;
+      const wasHeld = isMicHeld() || state.micHoldActive;
+      activeMicPointers.clear();
+      activeMicKeys.clear();
+      syncMicHoldState(wasHeld, reason);
     }
 
     function getDialValue() {
@@ -621,7 +662,7 @@
       if (state.activeApp === "video") {
         delta = Number((fixed - state.gainEV).toFixed(2));
         if (delta === 0) return { changed: false, value: fixed, delta: 0 };
-        if (recordUndo) pushUndo("Gain " + d.format(state.gainEV));
+        if (recordUndo) pushUndo("Brightness " + d.format(state.gainEV));
         state.gainEV = fixed;
       } else if (state.activeApp === "daw") {
         delta = Number((fixed - state.faderDB).toFixed(2));
@@ -656,7 +697,7 @@
 
       if (state.activeApp === "video") {
         if (state.gainEV !== d.neutral) {
-          pushUndo("Gain " + d.format(state.gainEV));
+          pushUndo("Brightness " + d.format(state.gainEV));
           state.gainEV = d.neutral;
           changed = true;
         }
@@ -703,7 +744,8 @@
           layout: "left",
           actionID: "mac.window.tile",
           parameters: { position: "left-half" },
-          label: "Tile Window (Left Half)"
+          label: "Tile Left Half",
+          description: "Tiles the active window to the left half of the display (mac.window.tile, position: left-half)."
         };
       }
       if (state.windowLayout === "left") {
@@ -711,15 +753,29 @@
           layout: "right",
           actionID: "mac.window.tile",
           parameters: { position: "right-half" },
-          label: "Tile Window (Right Half)"
+          label: "Tile Right Half",
+          description: "Tiles the active window to the right half of the display (mac.window.tile, position: right-half)."
         };
       }
       return {
         layout: "full",
         actionID: "mac.window.fill",
         parameters: {},
-        label: "Fill Window"
+        label: "Fill Window",
+        description: "Expands the active window to fill the visible display area (mac.window.fill)."
       };
+    }
+
+    function getResolvedButtonMeta(btnDef) {
+      if (btnDef.key === "tileWindow") {
+        const step = getNextWindowLayoutAction();
+        return Object.assign({}, btnDef, {
+          label: step.label,
+          actionID: step.actionID,
+          description: step.description
+        });
+      }
+      return btnDef;
     }
 
     function executeAction(actionKey, source) {
@@ -729,11 +785,20 @@
       });
       if (!btnDef) return null;
 
-      selectInspectorAction(btnDef);
+      const resolvedWindowStep = actionKey === "tileWindow" ? getNextWindowLayoutAction() : null;
+      const resolvedMeta = resolvedWindowStep
+        ? Object.assign({}, btnDef, {
+            label: resolvedWindowStep.label,
+            actionID: resolvedWindowStep.actionID,
+            description: resolvedWindowStep.description
+          })
+        : btnDef;
+
+      selectInspectorAction(resolvedMeta);
       const via = source === "mcp" ? " via MCP" : "";
       let resultData = {
         status: "succeeded",
-        actionID: btnDef.actionID,
+        actionID: resolvedMeta.actionID,
         application: bank.appName,
         source: source === "mcp" ? "mcp" : "virtual-control-surface",
         illustrativeSimulation: true
@@ -885,7 +950,7 @@
           break;
         }
         case "tileWindow": {
-          const nextStep = getNextWindowLayoutAction();
+          const nextStep = resolvedWindowStep || getNextWindowLayoutAction();
           state.windowHistory.push(state.windowLayout);
           state.windowLayout = nextStep.layout;
           resultData.actionID = nextStep.actionID;
@@ -915,6 +980,8 @@
         }
         case "micMute": {
           /* MCP cannot sustain an indefinite hold action; physical Tab 1 uses pointer/key press-and-release. */
+          activeMicPointers.clear();
+          activeMicKeys.clear();
           state.micHoldActive = false;
           state.micMute = false;
           resultData.status = "unavailable";
@@ -1116,7 +1183,7 @@
           '<span class="cp-key-id" data-cp-id></span>';
 
         btn.addEventListener("focus", function () {
-          selectInspectorAction(btnDef);
+          selectInspectorAction(getResolvedButtonMeta(btnDef));
         }, { signal: signal });
 
         if (btnDef.holdOnly) {
@@ -1124,32 +1191,36 @@
             if (e.button !== 0 && e.pointerType === "mouse") return;
             try { btn.setPointerCapture(e.pointerId); } catch (_) {}
             btn.focus();
-            startMicHold();
+            beginMicPointerHold(e.pointerId);
           }, { signal: signal });
-          btn.addEventListener("pointerup", function () {
-            releaseMicHold("released");
+          btn.addEventListener("pointerup", function (e) {
+            endMicPointerHold(e.pointerId, "released");
           }, { signal: signal });
-          btn.addEventListener("pointercancel", function () {
-            releaseMicHold("cancelled");
-          }, { signal: signal });
-          btn.addEventListener("pointerleave", function (e) {
-            if (e.pointerType === "mouse" && state.micHoldActive) {
-              releaseMicHold("pointer left control");
+          btn.addEventListener("pointercancel", function (e) {
+            if (activeMicPointers.has(e.pointerId)) {
+              endMicPointerHold(e.pointerId, "cancelled");
+            } else {
+              releaseMicHold("cancelled");
             }
           }, { signal: signal });
-          btn.addEventListener("lostpointercapture", function () {
-            releaseMicHold("capture lost");
+          btn.addEventListener("pointerleave", function (e) {
+            if (e.pointerType === "mouse" && activeMicPointers.has(e.pointerId)) {
+              endMicPointerHold(e.pointerId, "pointer left control");
+            }
+          }, { signal: signal });
+          btn.addEventListener("lostpointercapture", function (e) {
+            endMicPointerHold(e.pointerId, "capture lost");
           }, { signal: signal });
           btn.addEventListener("keydown", function (e) {
             if ((e.key === " " || e.key === "Enter") && !e.repeat) {
               e.preventDefault();
-              startMicHold();
+              beginMicKeyHold(e.key === " " ? "Space" : "Enter");
             }
           }, { signal: signal });
           btn.addEventListener("keyup", function (e) {
             if (e.key === " " || e.key === "Enter") {
               e.preventDefault();
-              releaseMicHold("key released");
+              endMicKeyHold(e.key === " " ? "Space" : "Enter", "key released");
             }
           }, { signal: signal });
           btn.addEventListener("blur", function () {
@@ -1195,12 +1266,7 @@
         if (btnDef.key === "tileWindow") {
           const nextStep = getNextWindowLayoutAction();
           displayActionID = nextStep.actionID;
-          displayLabel =
-            nextStep.layout === "left"
-              ? "Tile Left Half"
-              : nextStep.layout === "right"
-                ? "Tile Right Half"
-                : "Fill Window";
+          displayLabel = nextStep.label;
         }
 
         btn.setAttribute("aria-label", displayLabel + " (" + displayActionID + ")");
@@ -1312,7 +1378,10 @@
         let reqParams = {};
         let nextVal = getDialValue() + d.largeStep;
         if (bank.id === "video") {
-          reqParams = { delta: d.largeStep };
+          const step = d.mcpStep || 0.01;
+          const delta = d.mcpDelta || 20;
+          reqParams = { delta: delta, step: step };
+          nextVal = getDialValue() + delta * step;
         } else if (bank.id === "daw") {
           const ticks = 13; // ~+3.0 dB on 1/128 normalized travel
           reqParams = { slot: "selected", value: ticks };
@@ -1453,7 +1522,7 @@
 
       if (refs.previewHudGain) {
         if (state.activeApp === "video") {
-          refs.previewHudGain.textContent = "GAIN " + BANKS.video.dial.format(state.gainEV);
+          refs.previewHudGain.textContent = "BRIGHTNESS " + BANKS.video.dial.format(state.gainEV) + " (sim)";
         } else if (state.activeApp === "daw") {
           refs.previewHudGain.textContent =
             "A1 " + (state.dawMute ? "MUTED" : BANKS.daw.dial.format(state.faderDB));
@@ -1837,6 +1906,8 @@
         state.windowLayout = "full";
         state.windowHistory = [];
         state.sysMute = false;
+        activeMicPointers.clear();
+        activeMicKeys.clear();
         state.micMute = false;
         state.micHoldActive = false;
         state.undoStack = [];
