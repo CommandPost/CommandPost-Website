@@ -3,7 +3,7 @@
 **The Swiss Army Knife for Hardcore Mac Nerds**
 
 !!!success
-[Buy now on the Apple App Store!](/commandpost-v3/buy/) · [Try CommandPost in your browser](/commandpost-v3/try-in-browser/)
+[Buy now on the Apple App Store!](/commandpost-v3/buy/)
 !!!
 
 **CommandPost v3** is a insanely powerful **software platform** that makes your macOS life **faster** and **lots more fun**!
@@ -26,9 +26,7 @@ _**Let the adventures begin...**_
 
 ### Handcrafted
 
-This is **NOT** some "vibe-coded" app with unreadable code.
-
-Whilst LLMs (like Claude, Codex, Gemini and Grok) were absolutely used for automated testing, experimentation, and bug hunting CommandPost v3 has been **developed by a human filmmaker**.
+This is **NOT** some "vibe-coded" app with unreadable code that's just appeared - CommandPost has been around for **over a decade**.
 
 **CommandPost v3** has been completely re-written and re-designed in Swift and SwiftUI (CommandPost v2 was Objective-C and Lua), and optimised for modern Apple Silicon Mac's and the latest macOS release.
 
@@ -43,6 +41,8 @@ People at companies such as **Avid** and **Adobe** use it daily.
 However, it's also used by **developers**, **scientists** and macOS power users all over the world to seriously speed up mundane tasks through powerful and customisable automation tools.
 
 There's is a HUGE amount of blood, sweat, tears, wires and knobs invested in CommandPost.
+
+Whilst LLMs (like Claude, Codex, Gemini and Grok) were absolutely used for automated testing, experimentation, and bug hunting CommandPost v3 has been **developed by a human filmmaker**.
 
 ---
 
