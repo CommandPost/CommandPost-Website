@@ -108,9 +108,7 @@ Click **CLOSE**, and you're ready to use CommandPost!
 
 You can access CommandPost's features via it's [menubar icon](/commandpost-v2/interface/menubar/).
 
-Have fun!
-
----
+Have fun!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

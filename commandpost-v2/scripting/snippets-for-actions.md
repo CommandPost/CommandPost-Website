@@ -251,9 +251,7 @@ hs.eventtap.keyStroke({"cmd"}, "down", 0)
  -- Need To Assign Toggle Fade Out in FCPX
 hs.eventtap.keyStroke({"cmd", "alt"}, "f", 0)
 hs.eventtap.keyStroke({"ctrl"}, "s", 0)
-```
-
----
+```---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

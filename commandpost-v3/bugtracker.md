@@ -22,9 +22,7 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 
 Here's a list of the **30 most recently added** CommandPost bug reports:
 
-The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
-
----
+The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

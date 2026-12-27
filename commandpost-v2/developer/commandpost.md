@@ -27,9 +27,7 @@ If there's a 3rd party extension that you need for development, you can add it t
 
 If you want to make new features for CommandPost, you can build them as a plugin and store them in the `plugins` folder.
 
-If you have any questions about this, feel free to [submit an issue](https://github.com/CommandPost/CommandPost/issues).
-
----
+If you have any questions about this, feel free to [submit an issue](https://github.com/CommandPost/CommandPost/issues).---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

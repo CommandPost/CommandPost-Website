@@ -162,9 +162,7 @@ c=a..b -- c contains 'hello world'
 ```lua
 stringLength=#'hello world'
 tableSize=#{1,2,3,4,5}
-```
-
----
+```---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

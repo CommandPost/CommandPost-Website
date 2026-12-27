@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851556855770">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851648837665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.851556855770" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.851648837665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851556855770" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851556855770" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
 
     <script>
         // Keep section links and query strings when following a local Retype redirect.
@@ -60,8 +60,44 @@
             }
         }
     </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
+        /* Keep header links within laptop and tablet viewports without horizontal scroll */
+        @media (min-width: 768px) and (max-width: 1400px) {
+            #retype-header > .container {
+                max-width: 100%;
+                min-width: 0;
+            }
+            #retype-header > .container > div:has(#retype-branding-logo) {
+                width: auto !important;
+                flex-shrink: 0;
+            }
+            #retype-header > .container > div:has(#retype-header-nav) {
+                min-width: 0;
+                flex: 1 1 auto;
+            }
+            #retype-header-nav {
+                min-width: 0;
+                overflow-x: auto;
+                scrollbar-width: none;
+            }
+            #retype-header-nav::-webkit-scrollbar {
+                display: none;
+            }
+            #retype-header-nav ul {
+                padding-left: 0.75rem !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.75rem !important;
+            }
+        }
+        @media (min-width: 768px) and (max-width: 1180px) {
+            #retype-header-nav li > a > svg {
+                display: none !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.6rem !important;
+            }
+        }
         /* Hide Logos on Mobile */
         @media (max-width: 959px) {
             img.rightLogo {
@@ -97,8 +133,70 @@
             font-size: 20px;
             color: #ccc;
         }
+        .fa-star::before {
+            content: "\2605";
+            font-style: normal;
+        }
         .fa-star.checked {
             color: orange;
+        }
+        /* Companion 3-step pairing strip */
+        .cp-pairing-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin: 1.25rem 0 1.5rem;
+        }
+        .cp-pairing-step {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            padding: 1rem 1.05rem;
+            border-radius: 12px;
+            background: #f4f6fa;
+            border: 1px solid #d0d8e5;
+            color: #141a24;
+        }
+        html.dark .cp-pairing-step {
+            background: #1b202b;
+            border-color: #2f394c;
+            color: #eef3fb;
+        }
+        .cp-pairing-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            background: #1f6feb;
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        html.dark .cp-pairing-num {
+            background: #539bf5;
+            color: #0d1117;
+        }
+        .cp-pairing-step h4 {
+            margin: 0.15rem 0 0;
+            font-size: 0.96rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .cp-pairing-step p {
+            margin: 0;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            color: #4b586e;
+        }
+        html.dark .cp-pairing-step p {
+            color: #9aa8bf;
+        }
+        @media (max-width: 780px) {
+            .cp-pairing-strip {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -130,6 +228,14 @@
                 <!-- Top Nav -->
                 <nav id="retype-header-nav" class="hidden md:flex">
                     <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/try-in-browser/">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <path d="M0 3.75C0 2.784.784 2 1.75 2h20.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 22.25 22H1.75A1.75 1.75 0 0 1 0 20.25ZM22.5 7h-21v13.25c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25Zm-10-3.5v2h10V3.75a.25.25 0 0 0-.25-.25ZM7 3.5v2h4v-2Zm-5.25 0a.25.25 0 0 0-.25.25V5.5h4v-2Z"/>
+                                </svg>
+                                <span>Demo</span>
+                            </a>
+                        </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/buy/">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
@@ -213,6 +319,14 @@
                     <div class="py-3 px-6 md:hidden border-b dark:border-base-border">
                         <nav>
                             <ul class="flex flex-wrap justify-center items-center">
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/try-in-browser/">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                            <path d="M0 3.75C0 2.784.784 2 1.75 2h20.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 22.25 22H1.75A1.75 1.75 0 0 1 0 20.25ZM22.5 7h-21v13.25c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25Zm-10-3.5v2h10V3.75a.25.25 0 0 0-.25-.25ZM7 3.5v2h4v-2Zm-5.25 0a.25.25 0 0 0-.25.25V5.5h4v-2Z"/>
+                                        </svg>
+                                        <span>Demo</span>
+                                    </a>
+                                </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/buy/">
                                         <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
@@ -413,6 +527,116 @@
 <li><strong>Blackmagic DeckLink &amp; UltraStudio output:</strong> Output the CommandPost A/V Output Monitor to Blackmagic hardware (requires Blackmagic Desktop Video).</li>
 <li><strong>Automatic Adobe Mercury Transmit pairing:</strong> Automatically pair the optional Adobe Mercury Transmit plug-in after verifying Adobe&#x27;s code signature (without the Helper, you simply click <strong>Allow</strong> once in CommandPost instead).</li>
 </ul>
+<h3 id="what-needs-commandpost-helper">What Needs CommandPost Helper?</h3>
+<p>You do not need <strong>CommandPost Helper</strong> to start using CommandPost v3. The table below summarises which companion, control-surface and macOS capabilities work standalone inside Apple&#x27;s Mac App Store App Sandbox versus which ones use the optional signed and notarised Helper:</p>
+<retype-table copy-text="| Feature / Capability | Standalone (App Sandbox) | Needs CommandPost Helper | Notes |
+| --- | :---: | :---: | --- |
+| **iPhone, iPad, Apple Watch &amp; Apple Vision Pro Companions** | Yes | — | Direct local-network mutual TLS 1.3 pairing &amp; Live A/V streaming work standalone on iPhone, iPad and Apple Vision Pro; Apple Watch relays standalone through your paired iPhone. *(Individual buttons assigned to Accessibility/shortcut actions or remote window input still need Helper.)* |
+| **Direct USB, HID, MIDI &amp; Ethernet Control Surfaces** | Yes | — | Hardware connections, artwork, displays, motorised faders, DAW Bridge &amp; Virtual Surface work standalone. |
+| **Built-in Media Extensions (RAW &amp; Cinema Formats)** | Yes | — | Bundled inside `CommandPost.app` for native playback &amp; Metal GPU RAW decoding. |
+| **Sandboxed Media, FCPXML, AAF, OTIO &amp; QC Toolkits** | Yes (file workflows) | Current-project capture | Marker Toolbox, Metaburner, Auto Sequence, Titles to Keywords, ASC MHL, Audio Mixer, Scopes and **AAF / OTIO file operations** run sandboxed. Capturing the current Final Cut Pro project directly for AAF/send workflows uses Helper and the Workflow Extension. |
+| **MIDI, OSC, HTTP, OBS, Slack, Discord &amp; Studio Lighting** | Yes | — | CoreMIDI, OSC 1.0, Keychain-backed HTTP, OBS WebSocket 5, Elgato Key Light, Home Assistant &amp; WLED run sandboxed. |
+| **Local MCP Server &amp; External Action Bridge** | Yes | — | Opt-in loopback (`127.0.0.1`) server runs in the main app; individual actions that drive other apps via Accessibility/input use Helper. |
+| **macOS Accessibility Automation (Menus, Inspectors, Windows)** | — | **Yes** | Required to click menu bar items, adjust Final Cut Pro Inspector / Colour controls, or tile/manage other apps' windows. |
+| **Keyboard Shortcuts, Text Typing &amp; Pointer Events** | — | **Yes** | Required to post keyboard shortcuts, held-key input or pointer drags into other apps. Supports macOS 27.3+ per-app **Choose Apps** grants (see [Security &amp; Architecture](/commandpost-v3/security/#macos-per-app-permissions--sandbox-boundary)). |
+| **Host Scripting (Resolve Studio, After Effects, Capture One, InDesign)** | — | **Yes** | Runs fixed, signed host-scripted actions for supported creative apps outside the App Sandbox. |
+| **Sony Timecode Repair Media Sidecars** | Granted camera folder | Automatic sidecar reads &amp; send | **Repair Sony Timecode in FCPXML File** works standalone when you choose a user-granted camera media folder; automatic sidecar reads beside media and send/conversion workflows use Helper. |
+| **Apple Motion Finder Quick Look Previews** | — | **Yes** | Renders Finder thumbnails and animated Quick Look previews for `.motn`, `.moti`, `.moef` and `.motr` files. |
+| **Blackmagic DeckLink / UltraStudio &amp; AJA SDI/HDMI Output** | — | **Yes** | Hardware video playout runs via isolated Helper bridges alongside your installed vendor driver. |
+| **Adobe Mercury Transmit Plug-in Pairing** | Manual **Allow** | Auto-pair | Works standalone with a one-time **Allow** click in CommandPost; Helper verifies Adobe's code signature to pair automatically. |">
+<div class="table-wrapper scrollbar overflow-hidden">
+<table class="comfortable">
+<thead>
+<tr>
+<th>Feature / Capability</th>
+<th style="text-align: center;">Standalone (App Sandbox)</th>
+<th style="text-align: center;">Needs CommandPost Helper</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>iPhone, iPad, Apple Watch &amp; Apple Vision Pro Companions</strong></td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">—</td>
+<td>Direct local-network mutual TLS 1.3 pairing &amp; Live A/V streaming work standalone on iPhone, iPad and Apple Vision Pro; Apple Watch relays standalone through your paired iPhone. <em>(Individual buttons assigned to Accessibility/shortcut actions or remote window input still need Helper.)</em></td>
+</tr>
+<tr>
+<td><strong>Direct USB, HID, MIDI &amp; Ethernet Control Surfaces</strong></td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">—</td>
+<td>Hardware connections, artwork, displays, motorised faders, DAW Bridge &amp; Virtual Surface work standalone.</td>
+</tr>
+<tr>
+<td><strong>Built-in Media Extensions (RAW &amp; Cinema Formats)</strong></td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">—</td>
+<td>Bundled inside <code translate="no" v-pre>CommandPost.app</code> for native playback &amp; Metal GPU RAW decoding.</td>
+</tr>
+<tr>
+<td><strong>Sandboxed Media, FCPXML, AAF, OTIO &amp; QC Toolkits</strong></td>
+<td style="text-align: center;">Yes (file workflows)</td>
+<td style="text-align: center;">Current-project capture</td>
+<td>Marker Toolbox, Metaburner, Auto Sequence, Titles to Keywords, ASC MHL, Audio Mixer, Scopes and <strong>AAF / OTIO file operations</strong> run sandboxed. Capturing the current Final Cut Pro project directly for AAF/send workflows uses Helper and the Workflow Extension.</td>
+</tr>
+<tr>
+<td><strong>MIDI, OSC, HTTP, OBS, Slack, Discord &amp; Studio Lighting</strong></td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">—</td>
+<td>CoreMIDI, OSC 1.0, Keychain-backed HTTP, OBS WebSocket 5, Elgato Key Light, Home Assistant &amp; WLED run sandboxed.</td>
+</tr>
+<tr>
+<td><strong>Local MCP Server &amp; External Action Bridge</strong></td>
+<td style="text-align: center;">Yes</td>
+<td style="text-align: center;">—</td>
+<td>Opt-in loopback (<code translate="no" v-pre>127.0.0.1</code>) server runs in the main app; individual actions that drive other apps via Accessibility/input use Helper.</td>
+</tr>
+<tr>
+<td><strong>macOS Accessibility Automation (Menus, Inspectors, Windows)</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>Yes</strong></td>
+<td>Required to click menu bar items, adjust Final Cut Pro Inspector / Colour controls, or tile/manage other apps&#x27; windows.</td>
+</tr>
+<tr>
+<td><strong>Keyboard Shortcuts, Text Typing &amp; Pointer Events</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>Yes</strong></td>
+<td>Required to post keyboard shortcuts, held-key input or pointer drags into other apps. Supports macOS 27.3+ per-app <strong>Choose Apps</strong> grants (see <a href="../security/#macos-per-app-permissions--sandbox-boundary">Security &amp; Architecture</a>).</td>
+</tr>
+<tr>
+<td><strong>Host Scripting (Resolve Studio, After Effects, Capture One, InDesign)</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>Yes</strong></td>
+<td>Runs fixed, signed host-scripted actions for supported creative apps outside the App Sandbox.</td>
+</tr>
+<tr>
+<td><strong>Sony Timecode Repair Media Sidecars</strong></td>
+<td style="text-align: center;">Granted camera folder</td>
+<td style="text-align: center;">Automatic sidecar reads &amp; send</td>
+<td><strong>Repair Sony Timecode in FCPXML File</strong> works standalone when you choose a user-granted camera media folder; automatic sidecar reads beside media and send/conversion workflows use Helper.</td>
+</tr>
+<tr>
+<td><strong>Apple Motion Finder Quick Look Previews</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>Yes</strong></td>
+<td>Renders Finder thumbnails and animated Quick Look previews for <code translate="no" v-pre>.motn</code>, <code translate="no" v-pre>.moti</code>, <code translate="no" v-pre>.moef</code> and <code translate="no" v-pre>.motr</code> files.</td>
+</tr>
+<tr>
+<td><strong>Blackmagic DeckLink / UltraStudio &amp; AJA SDI/HDMI Output</strong></td>
+<td style="text-align: center;">—</td>
+<td style="text-align: center;"><strong>Yes</strong></td>
+<td>Hardware video playout runs via isolated Helper bridges alongside your installed vendor driver.</td>
+</tr>
+<tr>
+<td><strong>Adobe Mercury Transmit Plug-in Pairing</strong></td>
+<td style="text-align: center;">Manual <strong>Allow</strong></td>
+<td style="text-align: center;">Auto-pair</td>
+<td>Works standalone with a one-time <strong>Allow</strong> click in CommandPost; Helper verifies Adobe&#x27;s code signature to pair automatically.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</retype-table>
 <h3 id="installing--updating-commandpost-helper">Installing &amp; Updating CommandPost Helper</h3>
 <ol>
 <li>Download <code translate="no" v-pre>CommandPost-Helper-&lt;version&gt;-&lt;build&gt;.dmg</code> matching your installed CommandPost v3 version and build from <a href="https://github.com/CommandPost/CommandPost/releases" class="outbound" target="_blank"><span>GitHub Releases</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</li>
@@ -504,13 +728,21 @@
 <hr>
 <h2 id="looking-for-commandpost-v2">Looking for CommandPost v2?</h2>
 <p>Older releases on the same <a href="https://github.com/CommandPost/CommandPost/releases" class="outbound" target="_blank"><span>GitHub Releases</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> page (<code translate="no" v-pre>2.1.0</code> and earlier, such as <code translate="no" v-pre>CommandPost_2.1.0.dmg</code>) are legacy open-source <strong>CommandPost v2</strong> releases, which are no longer actively maintained. See <a href="../../v2/download/">CommandPost v2 Download</a> for details.</p>
-<p>You don&#x27;t HAVE to install the CommandPost Helper to use CommandPost - but if you don&#x27;t install it, you can&#x27;t use any Accessibility features.</p>
-<p>The Helper also runs host scripts (for apps like After Effects, Capture One and DaVinci Resolve), reads media sidecar files for Sony Timecode Repair, renders Apple Motion Quick Look previews, outputs to Blackmagic DeckLink and UltraStudio devices, and automatically pairs the optional Adobe Mercury Transmit plug-in after checking Adobe&#x27;s code signature (without the Helper, you just click Allow once in CommandPost instead).</p>
-<p>Once installed, the Helper automatically installs matching updates when idle. The other optional companion installers (Adobe Mercury Transmit, the Apple Motion plug-ins for DaVinci Resolve, Premiere Pro and Media Composer, and the Stream Deck, Logitech Options+ and Raycast plugins) are on the same <a href="https://github.com/CommandPost/CommandPost/releases" class="outbound" target="_blank"><span>GitHub Releases</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a> page.</p>
-<p>For full feature details and supported host versions, see <a href="../integrations/">Integrations</a>, <a href="../control-surfaces/">Control Surfaces</a> and <a href="../system-requirements/">System Requirements</a>.</p>
+<p>For full feature details, security architecture and supported host versions, see <a href="../security/">Security &amp; Architecture</a>, <a href="../integrations/">Integrations</a>, <a href="../control-surfaces/">Control Surfaces</a> and <a href="../system-requirements/">System Requirements</a>.</p>
 <div id="retype-backlinks">
     <h2>See also</h2>
 <div class="card-compact-group">
+<div class="card-compact-container">
+    <a href="/v3/control-surfaces/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M11 18.25a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1-.75-.75Zm-8-12a.75.75 0 0 1 .75-.75h7.5a.75.75 0 0 1 0 1.5h-7.5A.75.75 0 0 1 3 6.25Zm13 6a.75.75 0 0 1 .75-.75h3.5a.75.75 0 0 1 0 1.5h-3.5a.75.75 0 0 1-.75-.75ZM8.75 16a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 .75-.75Z"/><path d="M3 18.25a.75.75 0 0 1 .75-.75h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1-.75-.75Zm0-6a.75.75 0 0 1 .75-.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.75.75 0 0 1-.75-.75ZM16.75 10a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 .75-.75ZM14 6.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 0 1.5h-5.5a.75.75 0 0 1-.75-.75ZM11.25 4a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 .75-.75Z"/></svg></span>
+                <span class="card-compact-title">Control Surfaces</span>
+            </div>
+            <p class="card-compact-description">CommandPost v3 connects directly to 74 dedicated hardware models across 25 brands, 15 shortcut and vendor-assisted controller profiles, standard Mac inputs, companion Apple devices and embedded host panels — natively on Apple silicon Macs.</p>
+        </div>
+    </a>
+</div>
 <div class="card-compact-container">
     <a href="/v3/integrations/" class="group card-compact no-link">
         <div class="card-compact-body">
@@ -534,6 +766,17 @@
     </a>
 </div>
 <div class="card-compact-container">
+    <a href="/v3/security/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M6 9V7.25C6 3.845 8.503 1 12 1s6 2.845 6 6.25V9h.5a2.5 2.5 0 0 1 2.5 2.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19.5v-8A2.5 2.5 0 0 1 5.5 9Zm-1.5 2.5v8a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1Zm3-4.25V9h9V7.25c0-2.67-1.922-4.75-4.5-4.75-2.578 0-4.5 2.08-4.5 4.75Z"/></svg></span>
+                <span class="card-compact-title">Security & Architecture</span>
+            </div>
+            <p class="card-compact-description">CommandPost v3 is engineered around least-privilege local control: the main Mac app runs inside Apple's Mac App Store App Sandbox, companion surfaces connect directly over your local network with mutual TLS 1.3 key-pinning, and sensitive automation requires physical confirmation on your Mac.</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
     <a href="/v3/system-requirements/" class="group card-compact no-link">
         <div class="card-compact-body">
             <div class="card-compact-header">
@@ -541,6 +784,17 @@
                 <span class="card-compact-title">System Requirements</span>
             </div>
             <p class="card-compact-description">Platform</p>
+        </div>
+    </a>
+</div>
+<div class="card-compact-container">
+    <a href="/v3/try-in-browser/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M0 3.75C0 2.784.784 2 1.75 2h20.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 22.25 22H1.75A1.75 1.75 0 0 1 0 20.25ZM22.5 7h-21v13.25c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25Zm-10-3.5v2h10V3.75a.25.25 0 0 0-.25-.25ZM7 3.5v2h4v-2Zm-5.25 0a.25.25 0 0 0-.25.25V5.5h4v-2Z"/></svg></span>
+                <span class="card-compact-title">Try CommandPost in Your Browser</span>
+            </div>
+            <p class="card-compact-description">Explore how CommandPost v3 connects physical control surfaces, companion touch decks, and local Model Context Protocol (MCP) AI clients to the exact same Action runtime — right here in your browser.</p>
         </div>
     </a>
 </div>

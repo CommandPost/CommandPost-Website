@@ -24,9 +24,7 @@ When you trigger the action, it will ask you for a **folder** to save the CSV to
 
 You can then open the CSV in something like Apple's Numbers:
 
-![](/static/homepage-csv.png){loading="lazy"}
-
----
+![](/static/homepage-csv.png){loading="lazy"}---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -44,9 +44,7 @@ This opens a Search Console, allowing you to select an Action for this Touch Bar
 
 Each Search Console remembers it's own settings (i.e. selected sections, favourites, hides, remember the last query entered, etc.).
 
-Each Search Console is also automatically sorted by last item selected, so the most recent item you used will always be at the top (unless you have any favourites, which take priority).
-
----
+Each Search Console is also automatically sorted by last item selected, so the most recent item you used will always be at the top (unless you have any favourites, which take priority).---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

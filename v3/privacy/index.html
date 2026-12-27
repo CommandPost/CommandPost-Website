@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <meta name="color-scheme" content="light dark">
-    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851556855770">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851648837665">
 
     <!-- See retype.com -->
     <meta name="generator" content="Retype 4.6.0">
@@ -12,7 +12,7 @@
     <!-- Primary Meta Tags -->
     <title>Privacy Policy</title>
     <meta name="title" content="Privacy Policy">
-    <meta name="description" content="This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.">
+    <meta name="description" content="This is the privacy policy for the CommandPost v3 macOS, iOS, iPadOS, watchOS and visionOS applications distributed on the Apple App Store and TestFlight.">
 
     <!-- Canonical -->
     <link rel="canonical" href="https://commandpost.fcp.cafe/v3/privacy/">
@@ -22,7 +22,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://commandpost.fcp.cafe/v3/privacy/">
     <meta property="og:title" content="Privacy Policy">
-    <meta property="og:description" content="This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.">
+    <meta property="og:description" content="This is the privacy policy for the CommandPost v3 macOS, iOS, iPadOS, watchOS and visionOS applications distributed on the Apple App Store and TestFlight.">
     <meta property="og:image" content="https://commandpost.fcp.cafe/static/thumbnail.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -34,7 +34,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:url" content="https://commandpost.fcp.cafe/v3/privacy/">
     <meta name="twitter:title" content="Privacy Policy">
-    <meta name="twitter:description" content="This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.">
+    <meta name="twitter:description" content="This is the privacy policy for the CommandPost v3 macOS, iOS, iPadOS, watchOS and visionOS applications distributed on the Apple App Store and TestFlight.">
     <meta name="twitter:image" content="https://commandpost.fcp.cafe/static/thumbnail.png">
     <meta name="twitter:image:alt" content="Privacy Policy">
 
@@ -44,11 +44,11 @@
     <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
 
     <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
-    <link href="../../resources/css/retype.css?v=4.6.0.851556855770" rel="stylesheet">
+    <link href="../../resources/css/retype.css?v=4.6.0.851648837665" rel="stylesheet">
 
-    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851556855770" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
     <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
-    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851556855770" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
 
     <script>
         // Keep section links and query strings when following a local Retype redirect.
@@ -60,8 +60,44 @@
             }
         }
     </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
+        /* Keep header links within laptop and tablet viewports without horizontal scroll */
+        @media (min-width: 768px) and (max-width: 1400px) {
+            #retype-header > .container {
+                max-width: 100%;
+                min-width: 0;
+            }
+            #retype-header > .container > div:has(#retype-branding-logo) {
+                width: auto !important;
+                flex-shrink: 0;
+            }
+            #retype-header > .container > div:has(#retype-header-nav) {
+                min-width: 0;
+                flex: 1 1 auto;
+            }
+            #retype-header-nav {
+                min-width: 0;
+                overflow-x: auto;
+                scrollbar-width: none;
+            }
+            #retype-header-nav::-webkit-scrollbar {
+                display: none;
+            }
+            #retype-header-nav ul {
+                padding-left: 0.75rem !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.75rem !important;
+            }
+        }
+        @media (min-width: 768px) and (max-width: 1180px) {
+            #retype-header-nav li > a > svg {
+                display: none !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.6rem !important;
+            }
+        }
         /* Hide Logos on Mobile */
         @media (max-width: 959px) {
             img.rightLogo {
@@ -97,8 +133,70 @@
             font-size: 20px;
             color: #ccc;
         }
+        .fa-star::before {
+            content: "\2605";
+            font-style: normal;
+        }
         .fa-star.checked {
             color: orange;
+        }
+        /* Companion 3-step pairing strip */
+        .cp-pairing-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin: 1.25rem 0 1.5rem;
+        }
+        .cp-pairing-step {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            padding: 1rem 1.05rem;
+            border-radius: 12px;
+            background: #f4f6fa;
+            border: 1px solid #d0d8e5;
+            color: #141a24;
+        }
+        html.dark .cp-pairing-step {
+            background: #1b202b;
+            border-color: #2f394c;
+            color: #eef3fb;
+        }
+        .cp-pairing-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            background: #1f6feb;
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        html.dark .cp-pairing-num {
+            background: #539bf5;
+            color: #0d1117;
+        }
+        .cp-pairing-step h4 {
+            margin: 0.15rem 0 0;
+            font-size: 0.96rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .cp-pairing-step p {
+            margin: 0;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            color: #4b586e;
+        }
+        html.dark .cp-pairing-step p {
+            color: #9aa8bf;
+        }
+        @media (max-width: 780px) {
+            .cp-pairing-strip {
+                grid-template-columns: 1fr;
+            }
         }
     </style>
 </head>
@@ -130,6 +228,14 @@
                 <!-- Top Nav -->
                 <nav id="retype-header-nav" class="hidden md:flex">
                     <ul class="flex flex-col mb-4 md:pl-16 md:mb-0 md:flex-row md:items-center">
+                        <li class="mr-6">
+                            <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/try-in-browser/">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                    <path d="M0 3.75C0 2.784.784 2 1.75 2h20.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 22.25 22H1.75A1.75 1.75 0 0 1 0 20.25ZM22.5 7h-21v13.25c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25Zm-10-3.5v2h10V3.75a.25.25 0 0 0-.25-.25ZM7 3.5v2h4v-2Zm-5.25 0a.25.25 0 0 0-.25.25V5.5h4v-2Z"/>
+                                </svg>
+                                <span>Demo</span>
+                            </a>
+                        </li>
                         <li class="mr-6">
                             <a class="py-2 md:mb-0 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/buy/">
                                 <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
@@ -213,6 +319,14 @@
                     <div class="py-3 px-6 md:hidden border-b dark:border-base-border">
                         <nav>
                             <ul class="flex flex-wrap justify-center items-center">
+                                <li class="mr-6">
+                                    <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/try-in-browser/">
+                                        <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                                            <path d="M0 3.75C0 2.784.784 2 1.75 2h20.5c.966 0 1.75.784 1.75 1.75v16.5A1.75 1.75 0 0 1 22.25 22H1.75A1.75 1.75 0 0 1 0 20.25ZM22.5 7h-21v13.25c0 .138.112.25.25.25h20.5a.25.25 0 0 0 .25-.25Zm-10-3.5v2h10V3.75a.25.25 0 0 0-.25-.25ZM7 3.5v2h4v-2Zm-5.25 0a.25.25 0 0 0-.25.25V5.5h4v-2Z"/>
+                                        </svg>
+                                        <span>Demo</span>
+                                    </a>
+                                </li>
                                 <li class="mr-6">
                                     <a class="block py-1 inline-flex items-center text-sm whitespace-nowrap transition-colors duration-200 ease-linear md:text-header-text font-header-text hover:text-header-text-hover" href="../../v3/buy/">
                                         <svg xmlns="http://www.w3.org/2000/svg" class="block shrink-0 mr-1.5" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
@@ -299,15 +413,35 @@
 
                 <!-- Page content  -->
 <h1 id="privacy-policy">Privacy Policy</h1>
-<p>This is the privacy policy for the CommandPost v3, macOS Application that is available on the macOS App Store and TestFlight.</p>
-<p>CommandPost v3 does not collect any user data. No personal information is transmitted, stored, or used by this application.</p>
-<p>CommandPost v3 does not use any third-party analytics or tracking tools. It does not contain any in-app purchases or advertisements.</p>
-<p>CommandPost v3 does not communicate with any external servers or services, and it does not access any data on your device beyond what is necessary for the application to function properly.</p>
-<p>Apple may collect and use certain usage and performance data from the apps that are available on the App Store. This data is used to help improve the App Store and the overall user experience.</p>
-<p>This data collection is not specific to any individual user, and it is not possible for app developers to opt out of this data collection by Apple.</p>
-<p>You can read Apple&#x27;s App Store Privacy Policy <a href="https://www.apple.com/legal/privacy/data/en/app-store/" class="outbound" target="_blank"><span>here</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
-<p>We use this GitHub Repository for documentation hosting and technical support. You can read GitHub&#x27;s Privacy Policy <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" class="outbound" target="_blank"><span>here</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
-<p>If you have any questions or concerns, you can <a href="https://github.com/latenitefilms/BRAWToolbox/issues" class="outbound" target="_blank"><span>submit an issue</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, or email us: <code translate="no" v-pre>support+commandpost@latenitefilms.com</code></p>
+<p>This is the privacy policy for the CommandPost v3 macOS, iOS, iPadOS, watchOS and visionOS applications distributed on the Apple App Store and TestFlight.</p>
+<p>CommandPost v3 collects <strong>no app analytics or telemetry</strong>. It does not use any third-party analytics or tracking SDKs, and it contains no in-app purchases or advertisements.</p>
+<h2 id="local-storage--optional-network-activity">Local Storage &amp; Optional Network Activity</h2>
+<ul>
+<li><strong>Local-first storage:</strong> Your profiles, control-surface layouts, notes and preferences are stored locally on your device. CommandPost does not collect or upload your personal data to LateNite servers.</li>
+<li><strong>Optional automatic CommandPost Helper update checks:</strong> By default, CommandPost periodically checks GitHub Releases for matching <strong>CommandPost Helper</strong> updates when launched and when due. You can disable automatic Helper update checks at any time in <strong>CommandPost › Settings › Software Updates</strong>.</li>
+<li><strong>User-directed outbound connections &amp; transfers:</strong> Any other network requests or data transfers happen only when you configure or trigger them — for example, HTTP Request actions, studio lighting or chat integrations, API-backed AI Ask actions, local AI/MCP clients you authorise on your Mac, or cloud-synced folders / Apple iCloud services you choose to use.</li>
+</ul>
+<h2 id="apple-app-store--github">Apple App Store &amp; GitHub</h2>
+<p>Apple may collect and use certain usage and performance data from apps distributed through the App Store to help improve the App Store and overall user experience. This data collection is not specific to any individual user, and developers cannot opt out of Apple&#x27;s App Store analytics. You can read Apple&#x27;s App Store Privacy Policy <a href="https://www.apple.com/legal/privacy/data/en/app-store/" class="outbound" target="_blank"><span>here</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
+<p>We use GitHub for documentation hosting, optional companion/Helper releases, and technical support. You can read GitHub&#x27;s Privacy Policy <a href="https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement" class="outbound" target="_blank"><span>here</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>.</p>
+<p>If you have any questions or concerns, you can <a href="https://github.com/CommandPost/CommandPost/issues" class="outbound" target="_blank"><span>submit an issue</span><svg xmlns="http://www.w3.org/2000/svg" class="retype-outbound-trigger docs-icon ml-1" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M15.5 2.25a.75.75 0 0 1 .75-.75h5.5a.75.75 0 0 1 .75.75v5.5a.75.75 0 0 1-1.5 0V4.06l-6.22 6.22a.75.75 0 1 1-1.06-1.06L19.94 3h-3.69a.75.75 0 0 1-.75-.75Z"/><path d="M2.5 4.25c0-.966.784-1.75 1.75-1.75h8.5a.75.75 0 0 1 0 1.5h-8.5a.25.25 0 0 0-.25.25v15.5c0 .138.112.25.25.25h15.5a.25.25 0 0 0 .25-.25v-8.5a.75.75 0 0 1 1.5 0v8.5a1.75 1.75 0 0 1-1.75 1.75H4.25a1.75 1.75 0 0 1-1.75-1.75V4.25Z"/></g></svg></a>, or email us: <code translate="no" v-pre>support+commandpost@latenitefilms.com</code></p>
+<p>For technical details on companion device mutual TLS 1.3 key-pinning, 6-digit pairing verification, macOS per-app permissions and on-device action confirmation, see <a href="../security/">Security &amp; Architecture</a>.</p>
+<div id="retype-backlinks">
+    <h2>See also</h2>
+<div class="card-compact-group">
+<div class="card-compact-container">
+    <a href="/v3/security/" class="group card-compact no-link">
+        <div class="card-compact-body">
+            <div class="card-compact-header">
+                <span class="card-compact-icon inline-flex shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="presentation" fill="currentColor"><!--icon--><path d="M6 9V7.25C6 3.845 8.503 1 12 1s6 2.845 6 6.25V9h.5a2.5 2.5 0 0 1 2.5 2.5v8a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 19.5v-8A2.5 2.5 0 0 1 5.5 9Zm-1.5 2.5v8a1 1 0 0 0 1 1h13a1 1 0 0 0 1-1v-8a1 1 0 0 0-1-1h-13a1 1 0 0 0-1 1Zm3-4.25V9h9V7.25c0-2.67-1.922-4.75-4.5-4.75-2.578 0-4.5 2.08-4.5 4.75Z"/></svg></span>
+                <span class="card-compact-title">Security & Architecture</span>
+            </div>
+            <p class="card-compact-description">CommandPost v3 is engineered around least-privilege local control: the main Mac app runs inside Apple's Mac App Store App Sandbox, companion surfaces connect directly over your local network with mutual TLS 1.3 key-pinning, and sensitive automation requires physical confirmation on your Mac.</p>
+        </div>
+    </a>
+</div>
+</div>
+</div>
 <hr>
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -144,9 +144,7 @@ Yes, simply rename the original `CommandPost.app` to `CommandPost v2.app` in Fin
 
 ### Do I need to redo all my control surface layouts?
 
-You can import your profiles from CommandPost v2, however you'll most likely need to customise.
-
----
+You can import your profiles from CommandPost v2, however you'll most likely need to customise.---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

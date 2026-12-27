@@ -12,9 +12,7 @@ Thanks for a decade of support and adventures! 🥳
 
 This preferences panel allows you to change various Final Cut Pro preferences.
 
-![](../static/prefs-final-cut-pro.png)
-
----
+![](../static/prefs-final-cut-pro.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

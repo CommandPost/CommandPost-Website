@@ -36,9 +36,7 @@ CommandPost supports the following AppleScript commands:
 >
 > **version** (text, r/o) : The version number of the application.
 
-The ability to mix and match AppleScript & Lua allows for all kinds of interesting possibilities!
-
----
+The ability to mix and match AppleScript & Lua allows for all kinds of interesting possibilities!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

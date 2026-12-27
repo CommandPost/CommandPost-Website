@@ -17,9 +17,7 @@ This Toolbox was thrown together for Knut Hake & Sam Pluemacher.
 Option for this toolbox is:
 - Remove Gaps
 
-![](../static/toolbox-auto-sequence.png)
-
----
+![](../static/toolbox-auto-sequence.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

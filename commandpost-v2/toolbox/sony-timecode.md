@@ -18,9 +18,7 @@ This Toolbox supports both Drop Frame (29.97fps, 59.94fps, 119.88fps) and Non-Dr
 
 This Toolbox was thrown together for Alister Robbie. Thanks George Elias, Jamie LeJeune & Valerio D'Andrassi.
 
-![](../static/toolbox-sony-timecode.png)
-
----
+![](../static/toolbox-sony-timecode.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

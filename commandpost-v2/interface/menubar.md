@@ -21,7 +21,6 @@ From this preferences you can pick and choose which menubar items you want to sh
 You can also switch between icon options, or to a text of your choice, which by default is "CP".
 
 ![](/static/menubar-text.png){loading="lazy"}
-
 ---
 
 <script src="https://giscus.app/client.js"

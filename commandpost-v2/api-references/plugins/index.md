@@ -300,7 +300,6 @@
 | [plugins.textedit.application.manager](plugins.textedit.application.manager.md)                          | Registers TextEdit with the Core Application Manager.     |
 | [plugins.zoom.application.manager](plugins.zoom.application.manager.md)                          | Registers Zoom with the Core Application Manager if installed.     |
 | [plugins.zoom.shortcuts](plugins.zoom.shortcuts.md)                          | Trigger Zoom Shortcuts     |
-
 ---
 
 <script src="https://giscus.app/client.js"

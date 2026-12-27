@@ -28,9 +28,7 @@ The **TourBox Elite** and **TourBox Elite Plus** support haptic feedback - the o
 
 Some of the modifier actions in the TourBox control surfaces panel currently only work with the original TourBox.
 
-If you want to use the TourBox with CommandPost, you should make sure that **TourBox Console** is closed - as CommandPost talks directly to the TourBox hardware, without the need for the official software.
-
----
+If you want to use the TourBox with CommandPost, you should make sure that **TourBox Console** is closed - as CommandPost talks directly to the TourBox hardware, without the need for the official software.---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

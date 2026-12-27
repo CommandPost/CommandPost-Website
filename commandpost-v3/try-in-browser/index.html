@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="h-full dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <meta name="turbo-cache-control" content="no-cache" data-turbo-track="reload" data-track-token="4.6.0.851648837665">
+
+    <!-- See retype.com -->
+    <meta name="generator" content="Retype 4.6.0">
+
+    <!-- Primary Meta Tags -->
+    <title>Try in browser</title>
+    <meta name="title" content="Try in browser">
+    <meta http-equiv="refresh" content="0; url=../../v3/try-in-browser/">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://commandpost.fcp.cafe/commandpost-v3/try-in-browser/">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://commandpost.fcp.cafe/sitemap.xml">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://commandpost.fcp.cafe/commandpost-v3/try-in-browser/">
+    <meta property="og:title" content="Try in browser">
+    <meta property="og:site_name" content="CommandPost">
+    <meta property="og:locale" content="en_US">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://commandpost.fcp.cafe/commandpost-v3/try-in-browser/">
+    <meta name="twitter:title" content="Try in browser">
+
+    <!-- Alternate Markdown -->
+    <link rel="alternate" type="text/markdown" href="https://commandpost.fcp.cafe/legacy-redirects/commandpost-v3/try-in-browser.md">
+
+    <script data-cfasync="false">(function(){var cl=document.documentElement.classList,ls=localStorage.getItem("retype_scheme"),hd=cl.contains("dark"),hl=cl.contains("light"),wm=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches;if(ls==="dark"||(!ls&&wm&&!hd&&!hl)){cl.remove("light");cl.add("dark")}else if(ls==="light"||(!ls&&!wm&&!hd&&!hl)){cl.remove("dark");cl.add("light")}})();</script>
+
+    <link id="retype-favicon" rel="icon" href="../../static/favicon.ico" />
+    <link href="../../resources/css/retype.css?v=4.6.0.851648837665" rel="stylesheet">
+
+    <script data-cfasync="false" src="../../resources/js/config.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
+    <script data-cfasync="false" src="../../resources/js/retype.js?v=4.6.0" data-turbo-eval="false" defer></script>
+    <script id="lunr-js" data-cfasync="false" src="../../resources/js/lunr.js?v=4.6.0.851648837665" data-turbo-eval="false" defer></script>
+
+    <script>
+        // Keep section links and query strings when following a local Retype redirect.
+        if (location.hash || location.search) {
+            const refresh = document.querySelector('meta[http-equiv="refresh"]');
+            const target = refresh?.content.match(/^0;\s*url=(.+)$/i)?.[1];
+            if (target && new URL(target, location.href).origin === location.origin) {
+                location.replace(target + location.search + location.hash);
+            }
+        }
+    </script>
+    <style>
+        /* Keep header links within laptop and tablet viewports without horizontal scroll */
+        @media (min-width: 768px) and (max-width: 1400px) {
+            #retype-header > .container {
+                max-width: 100%;
+                min-width: 0;
+            }
+            #retype-header > .container > div:has(#retype-branding-logo) {
+                width: auto !important;
+                flex-shrink: 0;
+            }
+            #retype-header > .container > div:has(#retype-header-nav) {
+                min-width: 0;
+                flex: 1 1 auto;
+            }
+            #retype-header-nav {
+                min-width: 0;
+                overflow-x: auto;
+                scrollbar-width: none;
+            }
+            #retype-header-nav::-webkit-scrollbar {
+                display: none;
+            }
+            #retype-header-nav ul {
+                padding-left: 0.75rem !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.75rem !important;
+            }
+        }
+        @media (min-width: 768px) and (max-width: 1180px) {
+            #retype-header-nav li > a > svg {
+                display: none !important;
+            }
+            #retype-header-nav li {
+                margin-right: 0.6rem !important;
+            }
+        }
+        /* Hide Logos on Mobile */
+        @media (max-width: 959px) {
+            img.rightLogo {
+                display: none !important;
+            }
+            #docs-site-logo > span.w-10.mr-2.grow-0.shrink-0.overflow-hidden {
+                display: none !important;
+            }
+        }
+        .review {
+            text-align: left;
+            color: #1956AF;
+            border-radius: 10px;
+            background-color: #E1EDFF;
+            border: 1px solid #1956AF;
+            margin-bottom: 20px;
+            padding-top: 15px;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-bottom: 0px;
+        }
+        html.dark .review {
+            background-color: rgb(39 39 39/var(--tw-bg-opacity));
+            color: rgb(189 189 189/var(--tw-text-opacity));
+        }
+        .review p {
+            font-size: 11px;
+        }
+        .review-rating {
+            margin-bottom: 5px;
+        }
+        .fa-star {
+            font-size: 20px;
+            color: #ccc;
+        }
+        .fa-star::before {
+            content: "\2605";
+            font-style: normal;
+        }
+        .fa-star.checked {
+            color: orange;
+        }
+        /* Companion 3-step pairing strip */
+        .cp-pairing-strip {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 0.9rem;
+            margin: 1.25rem 0 1.5rem;
+        }
+        .cp-pairing-step {
+            display: flex;
+            flex-direction: column;
+            gap: 0.45rem;
+            padding: 1rem 1.05rem;
+            border-radius: 12px;
+            background: #f4f6fa;
+            border: 1px solid #d0d8e5;
+            color: #141a24;
+        }
+        html.dark .cp-pairing-step {
+            background: #1b202b;
+            border-color: #2f394c;
+            color: #eef3fb;
+        }
+        .cp-pairing-num {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 28px;
+            height: 28px;
+            border-radius: 999px;
+            background: #1f6feb;
+            color: #ffffff;
+            font-size: 0.82rem;
+            font-weight: 700;
+        }
+        html.dark .cp-pairing-num {
+            background: #539bf5;
+            color: #0d1117;
+        }
+        .cp-pairing-step h4 {
+            margin: 0.15rem 0 0;
+            font-size: 0.96rem;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+        .cp-pairing-step p {
+            margin: 0;
+            font-size: 0.86rem;
+            line-height: 1.48;
+            color: #4b586e;
+        }
+        html.dark .cp-pairing-step p {
+            color: #9aa8bf;
+        }
+        @media (max-width: 780px) {
+            .cp-pairing-strip {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="redirectBody" class="hidden mt-6 text-center text-gray-900 dark:text-white">
+    <script data-cfasync="false">
+        var body = document.getElementById("redirectBody");
+        body.classList.add("hidden");
+
+        window.addEventListener("turbo:load", function() {
+            setTimeout(function () {
+                body.classList.remove("hidden");
+            }, 2000);
+        });
+    </script>
+
+    <p>
+        Please see <a href="../../v3/try-in-browser/" class="text-base-link hover:text-base-link-hover">../../v3/try-in-browser/</a>
+    </p>
+</div>
+
+
+    <div id="retype-overlay-target"></div>
+
+        <script data-cfasync="false">window.__DOCS__ = { "title": "Try in browser", level: 2, icon: "file", hasPrism: false, hasInstagram: false, hasMermaid: false, hasMath: false, tocDepth: 23, "md": "/legacy-redirects/commandpost-v3/try-in-browser.md" }</script>
+</body>
+</html>

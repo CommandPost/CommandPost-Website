@@ -39,9 +39,7 @@ local e = hs.math.randomFromRange(0, 9)
 local f = hs.math.randomFromRange(0, 9)
 
 return hs.drawing.color.asRGB({hex="#"..a..b..c..d..e..f})
-```
-
----
+```---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

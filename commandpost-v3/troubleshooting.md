@@ -1,8 +1,6 @@
 # Troubleshooting
 
-Coming soon!
-
----
+Coming soon!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

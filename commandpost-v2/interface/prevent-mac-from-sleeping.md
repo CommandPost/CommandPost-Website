@@ -7,7 +7,6 @@ Currently, the only way to access this function is from the menu bar. Click "Pre
 To preserve energy and extend the life of your display, you may dim the internal display or turn off the external display while rest assured that your Mac will not go to sleep.
 
 Although CommandPost saves the sleep prevention setting, it will not prevent sleep if CommandPost is not running.
-
 ---
 
 <script src="https://giscus.app/client.js"

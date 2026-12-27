@@ -140,7 +140,6 @@ CommandPost v3's Media Extensions work alongside the rest of the CommandPost eco
 - **Sidecar audio or `.cprawsidecar` files are ignored:** Because macOS Media Extensions run inside Apple's strict App Sandbox, `.wav` audio sidecars and `.cprawsidecar` files must be located in the **same directory** as the media files.
 - **Unsupported file errors:** Compressed ARRIRAW HDE, ARRICORE, Sony X-OCN `.mxf`, standard RED `.r3d`, JPEG-compressed `.cine` and Delta/LZMA-compressed `.mlv` clips are outside the scope of CommandPost's Media Extensions and are rejected cleanly.
 - **Need help?** Visit [Support](/commandpost-v3/support/) or join the [FCP Cafe Discord](https://ltnt.tv/discord).
-
 ---
 
 <script src="https://giscus.app/client.js"

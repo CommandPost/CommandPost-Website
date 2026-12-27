@@ -18,9 +18,7 @@ These features have been tested with Editor Keyboard Firmware v1.4 and Speed Edi
 
 Whilst CommandPost does support Bluetooth connections, we strongly recommend using a wired connection.
 
-![](../static/controlsurface-resolve.png)
-
----
+![](../static/controlsurface-resolve.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

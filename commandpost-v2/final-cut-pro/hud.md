@@ -86,9 +86,7 @@ We have a basic FCPXML editor, which allows you to drag any items from the Final
 
 ![](/static/hud-pasteboard.png){loading="lazy"}
 
-Similar to the FCPXML Editor, this panel allows you to easily manipulate the contents of the Final Cut Pro Pasteboard.
-
----
+Similar to the FCPXML Editor, this panel allows you to easily manipulate the contents of the Final Cut Pro Pasteboard.---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

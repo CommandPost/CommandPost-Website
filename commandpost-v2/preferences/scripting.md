@@ -16,9 +16,7 @@ You can also create Lua Snippets, which appear in the Search Console and can be 
 
 You can learn more about scripting Snippets [here](/commandpost-v2/scripting/snippets-for-actions/).
 
-![](../static/prefs-scripting.png)
-
----
+![](../static/prefs-scripting.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

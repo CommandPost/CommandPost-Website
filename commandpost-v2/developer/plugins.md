@@ -477,9 +477,7 @@ function plugin.postInit()
 end
 
 return plugin
-```
-
----
+```---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

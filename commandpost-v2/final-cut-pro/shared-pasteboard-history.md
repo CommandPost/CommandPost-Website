@@ -30,9 +30,7 @@ Once enabled, when you copy clips in the Browser or Timeline within Final Cut Pr
 
 Clicking the option representing the copied clips will paste the clip on your opened timeline.
 
-This makes sharing edit versions between machines as easy as copying and pasting!
-
----
+This makes sharing edit versions between machines as easy as copying and pasting!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

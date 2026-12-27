@@ -44,9 +44,7 @@ You can still, however, resist CommandPost's control by hiding Final Cut Pro and
 
 You should be presented with the completion message when all the clips in your selection has been added to the export queue, and you can then resume to use your computer.
 
-![](/static/batch-export-active-timeline-5.png){loading="lazy"}
-
----
+![](/static/batch-export-active-timeline-5.png){loading="lazy"}---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -4,9 +4,7 @@ Educational institutions can get a **50% discount** when they purchase 20 or mor
 
 Please [contact Apple](https://support.apple.com/contact) if you need help with Educational Pricing.
 
-However, if you're a film student, or in a country where Apple hardware and software is insanely expensive, please don't hesitate to [reach out](/commandpost-v3/support/) for some kind of sponsorship agreement, as we love helping out emerging filmmakers!
-
----
+However, if you're a film student, or in a country where Apple hardware and software is insanely expensive, please don't hesitate to [reach out](/commandpost-v3/support/) for some kind of sponsorship agreement, as we love helping out emerging filmmakers!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

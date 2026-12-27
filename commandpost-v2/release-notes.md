@@ -1411,9 +1411,7 @@ Thanks for a decade of support and adventures! 🥳
 
 Woohoo! 🎉
 
-After **78 releases** of **FCPX Hacks** and **91 beta releases** of CommandPost, we're extremely excited to announce that we're finally removing the beta label from CommandPost.
-
----
+After **78 releases** of **FCPX Hacks** and **91 beta releases** of CommandPost, we're extremely excited to announce that we're finally removing the beta label from CommandPost.---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

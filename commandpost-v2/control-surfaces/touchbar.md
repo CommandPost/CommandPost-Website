@@ -71,9 +71,7 @@ If you don't have a physical Touch Bar, you can also use [Duet](https://www.duet
 
 At the bottom of the Touch Bar Preferences screen there's an option to **Reset All Touch Bar Items** which will set all the Touch Bar Items to None. There's also a **Reset Application** option and a **Reset Bank** option that reset only the currently selected Application or Bank repsectively.
 
-You can toggle the Custom Touch Bar via shortcut keys, Search Console, or assign the toggle to a HUD or any control surfaces.
-
----
+You can toggle the Custom Touch Bar via shortcut keys, Search Console, or assign the toggle to a HUD or any control surfaces.---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

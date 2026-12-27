@@ -129,9 +129,7 @@ Thanks to all these amazing people for supporting CommandPost!
 
 <a href="https://github.com/Yuvalorr" target="_blank"><img src="https://avatars.githubusercontent.com/u/136588699?v=4&s=64" alt="Yuvalorr" width="64" height="64"></a> [Yuvalorr](https://github.com/Yuvalorr)
 
-You can join this list by sponsoring CommandPost on [GitHub](https://github.com/sponsors/commandpost) today!
-
----
+You can join this list by sponsoring CommandPost on [GitHub](https://github.com/sponsors/commandpost) today!---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

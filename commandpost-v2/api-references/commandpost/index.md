@@ -337,7 +337,6 @@
 | [cp.websocket.http](cp.websocket.http.md)                          | Provides a full HTTP-based websocket implementation.     |
 | [cp.websocket.serial](cp.websocket.serial.md)                          | A partial implementation of the websocket API communicating     |
 | [cp.websocket.status](cp.websocket.status.md)                          | A `table` of statuses used by both `cp.websocket.serial` and `cp.websocket.http` to describe the connection status.     |
-
 ---
 
 <script src="https://giscus.app/client.js"

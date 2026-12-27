@@ -1,4 +1,7 @@
 ---
+redirect: /commandpost-v3/support.md
+visibility: hidden
+------
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

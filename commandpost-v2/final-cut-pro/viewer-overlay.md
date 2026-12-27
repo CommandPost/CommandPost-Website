@@ -24,9 +24,7 @@ There's also the option to **Toggle Overlay's with Caps Lock**.
 
 It's extremely customisable and flexible, and a good compliment to Final Cut Pro's own **Custom Overlay** features.
 
-[![](/static/viewer-overlay-controls.jpg){loading="lazy"}](/static/viewer-overlay-controls.png "View the full-resolution Viewer Overlay controls")
-
----
+[![](/static/viewer-overlay-controls.jpg){loading="lazy"}](/static/viewer-overlay-controls.png "View the full-resolution Viewer Overlay controls")---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

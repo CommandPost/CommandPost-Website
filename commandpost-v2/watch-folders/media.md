@@ -16,9 +16,7 @@ From the notification you can then Import these files directly to your current F
 
 If you hold down **SHIFT** when pressing Import, it will import all the outstanding files.
 
-![](../static/media-watch-folder.png)
-
----
+![](../static/media-watch-folder.png)---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

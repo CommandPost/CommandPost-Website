@@ -3,7 +3,7 @@
 **The Swiss Army Knife for Hardcore Mac Nerds**
 
 !!!success
-[Buy now on the Apple App Store!](/commandpost-v3/buy/)
+[Buy now on the Apple App Store!](/commandpost-v3/buy/) · [Try CommandPost in your browser](/commandpost-v3/try-in-browser/)
 !!!
 
 **CommandPost v3** is a insanely powerful **software platform** that makes your macOS life **faster** and **lots more fun**!
@@ -177,7 +177,9 @@ It has deep support of Final Cut Pro, and includes an insanely powerful Workflow
 
 **CommandPost v3** has deep LLM support - with built-in support for the **Model Context Protocol (MCP)**.
 
-Anything CommandPost can do... can be triggered by Claude, Codex, Copilot, Siri, or your favourite local LLM.
+Supported assignable CommandPost actions can be triggered by Claude, Codex, Copilot, Siri, or your favourite local LLM — using the exact same Action IDs as your hardware and touch control surfaces, with scoped local-only (`127.0.0.1`) MCP access, while macOS permission grants, companion pairing and on-device sensitive-action approvals always stay with you on your Mac.
+
+[Try the interactive Virtual Control Surface & MCP browser demo →](/commandpost-v3/try-in-browser/) · [Read the Security & Architecture guide →](/commandpost-v3/security/)
 
 ---
 
@@ -280,9 +282,7 @@ The Search will also list all your [Keyboard Maestro](https://www.keyboardmaestr
 
 ---
 
-![](/static/commandpost-v3-09.png){loading="lazy"}
-
----
+![](/static/commandpost-v3-09.png){loading="lazy"}---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

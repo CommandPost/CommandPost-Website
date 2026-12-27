@@ -54,7 +54,6 @@ The Language settings section of CommandPost provides options for controlling th
 - **Enable Dock Icon**: This checkbox allows you to enable or disable the app's Dock Icon. When enabled, CommandPost will display an icon in the Dock when running.
 - **Open Debug Console on Dock Icon Click**: This checkbox allows you to enable or disable the opening of the Debug Console when the Dock Icon is clicked.
 - **Drag & Drop Text Action** and **Drag & Drop File Action** This dropdown menu allows you to select an action that will be performed when you drag and drop an FCPXML or a CSV into CommandPost.
-
 ---
 
 <script src="https://giscus.app/client.js"

@@ -47,7 +47,6 @@ CommandPost v3 can trigger shortcuts, menu items and window actions in any macOS
 | **Jumper** | Build 3658 |
 
 See [Integrations](/commandpost-v3/integrations/) for details on what each app supports and [Control Surfaces](/commandpost-v3/control-surfaces/) for the full list of supported hardware.
-
 ---
 
 <script src="https://giscus.app/client.js"

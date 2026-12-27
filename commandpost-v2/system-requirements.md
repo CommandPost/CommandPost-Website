@@ -62,9 +62,7 @@ It has limited experimental support for **DaVinci Resolve 16.2.7** and later. We
 
 If you're using **Catalina**, you can still download [CommandPost v1.4.13](https://github.com/CommandPost/CommandPost/releases/tag/1.4.13).
 
-If you're using **Mojave**, you can still download [CommandPost v1.2.16](https://github.com/CommandPost/CommandPost/releases/tag/1.2.16).
-
----
+If you're using **Mojave**, you can still download [CommandPost v1.2.16](https://github.com/CommandPost/CommandPost/releases/tag/1.2.16).---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"
