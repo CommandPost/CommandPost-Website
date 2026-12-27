@@ -100,6 +100,10 @@ jobs:
         with:
           python-version: "3.12"
 
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
       - name: Generate redirects for previous CommandPost URLs
         run: python .github/scripts/generate-redirects.py docs
 
@@ -141,6 +145,11 @@ jobs:
         run: |
           python -m pip install "Pillow==${PILLOW_VERSION}"
           python .github/scripts/optimize-images.py "$RETYPE_OUTPUT_PATH" "$RUNNER_TEMP/commandpost-image-cache"
+
+      - name: Verify Retype redirects before publishing
+        run: |
+          test -f "$RETYPE_OUTPUT_PATH/index.html"
+          node --test tests/redirects.test.js
 
       - uses: retypeapp/action-github-pages@latest
         with:
