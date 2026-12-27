@@ -218,7 +218,9 @@ This feature was removed in **CommandPost v1.6.0**, as it was rarely used, and V
 
 ### Why did you remove the Notion Toolbox?
 
-This feature was removed in **CommandPost v1.6.0**, as it was rarely used, and Vigneswaran Rajkumar has started work on a Swift rewrite of this functionality.---
+This feature was removed in **CommandPost v1.6.0**, as it was rarely used, and Vigneswaran Rajkumar has started work on a Swift rewrite of this functionality.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -27,7 +27,9 @@ For more information on contributing to Hammerspoon, refer to their [Contributio
 
 There's also a fantastic Hammerspoon Module Walkthrough [here](https://github.com/asmagill/HS_ModuleWalkthrough), which includes examples of how to make Objective-C extensions.
 
-If you have any questions about this, feel free to [submit an issue](https://github.com/CommandPost/CommandPost-App/issues).---
+If you have any questions about this, feel free to [submit an issue](https://github.com/CommandPost/CommandPost-App/issues).
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

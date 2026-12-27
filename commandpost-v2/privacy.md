@@ -81,7 +81,9 @@ Thanks for a decade of support and adventures! 🥳
 ### Contact Us
 
 * If you have concerns about the way CommandPost is handling your User Personal Information, please let us know immediately. We want to help.
-* If there are any questions regarding this privacy policy you may contact us via email (support+commandpost@latenitefilms.com) or [file an issue on GitHub](https://github.com/CommandPost/CommandPost/issues). We will respond promptly.---
+* If there are any questions regarding this privacy policy you may contact us via email (support+commandpost@latenitefilms.com) or [file an issue on GitHub](https://github.com/CommandPost/CommandPost/issues). We will respond promptly.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

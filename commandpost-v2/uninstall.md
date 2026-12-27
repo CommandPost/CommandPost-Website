@@ -51,7 +51,9 @@ CommandPost's WebKit, Crashlytics & Sparkle caches are stored within:
 ~/Library/Caches/com.apple.nsurlsessiond/Downloads/org.latenitefilms.CommandPost
 ```
 
-These folders can also be removed if required.---
+These folders can also be removed if required.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

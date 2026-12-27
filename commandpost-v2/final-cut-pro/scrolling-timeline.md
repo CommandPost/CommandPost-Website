@@ -28,7 +28,9 @@ Of course, this shortcut key can always be customised and changed via the Shortc
 
 If your playhead is not visible when you press play, CommandPost will automatically move your timeline to show the playhead, and the timeline will scroll along while playing.
 
-You can continue to use all your usual shortcuts (i.e. ‘Add Marker’ and ‘Blade’) whilst playing back and the playhead will remain static.---
+You can continue to use all your usual shortcuts (i.e. ‘Add Marker’ and ‘Blade’) whilst playing back and the playhead will remain static.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

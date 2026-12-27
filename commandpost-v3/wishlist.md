@@ -23,6 +23,7 @@ The above list is pulled from our [GitHub issues site](https://github.com/Comman
 Here's a list of the **30 most recently added** CommandPost feature requests:
 
 The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
+
 ---
 
 <script src="https://giscus.app/client.js"

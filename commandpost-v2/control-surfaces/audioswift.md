@@ -18,7 +18,9 @@ You can setup AudioSwift in the MIDI Preferences Panel using the 'Learn' feature
 
 You can learn more about AudioSwift [here](https://audioswiftapp.com/fcp/).
 
-![](../static/controlsurface-audioswift.png)---
+![](../static/controlsurface-audioswift.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

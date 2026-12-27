@@ -1,13 +1,6 @@
-﻿# README
-
-> redirect: /commandpost-v3/introduction.md visibility: hidden
-
-- [README](https://commandpost.fcp.cafe/readme.md): README
+﻿
 - [CommandPost v3](https://commandpost.fcp.cafe/commandpost-v3/introduction.md): The Swiss Army Knife for Hardcore Mac Nerds
 - [CommandPost](https://commandpost.fcp.cafe/commandpost-v2/introduction.md): Workflow Enhancements for Creatives
-- [Helper](https://commandpost.fcp.cafe/helper.md): redirect: /commandpost-v3/helper.md visibility: hidden
-- [Latenite](https://commandpost.fcp.cafe/latenite.md): label: Explore LateNite's Tools! icon: zap order: 9999999999 image: https://commandpost.fcp.cafe/static/thumbnail.png redirect: https://fcp.cafe/latenite/
-- [Support](https://commandpost.fcp.cafe/support.md): redirect: /commandpost-v3/support.md visibility: hidden
 
 ## CommandPost v3
 
@@ -22,7 +15,7 @@
 - [Security & Architecture](https://commandpost.fcp.cafe/commandpost-v3/security.md): CommandPost v3 is engineered around least-privilege local control: the main Mac app runs inside Apple's Mac App Store App Sandbox, companion surfaces connect directly over your local network with mutual TLS 1.3 key-pinning, and sensitive automation requires physical confirmation on your Mac.
 - [Support](https://commandpost.fcp.cafe/commandpost-v3/support.md): The best place to get support is the FCP Cafe Discord.
 - [Frequently Asked Questions](https://commandpost.fcp.cafe/commandpost-v3/faq.md): Back in 2016, FCPX Hacks was created by Chris Hocking as a proof-of-concept to make finding the Final Cut Pro browser playhead easier for Scott Simmons.
-- [Troubleshooting](https://commandpost.fcp.cafe/commandpost-v3/troubleshooting.md): Coming soon!---
+- [Troubleshooting](https://commandpost.fcp.cafe/commandpost-v3/troubleshooting.md): Coming soon!
 - [Wish List](https://commandpost.fcp.cafe/commandpost-v3/wishlist.md): This page is dedicated to keeping track of CommandPost feature requests, via our GitHub issues site.
 - [Bug Tracker](https://commandpost.fcp.cafe/commandpost-v3/bugtracker.md): This page is dedicated to keeping track of the latest CommandPost bugs and issues.
 - [Release Notes](https://commandpost.fcp.cafe/commandpost-v3/release-notes.md): 🎉 Released:

@@ -16,7 +16,9 @@ This feature requires CommandPost to have Automation permission for 'Shortcuts E
 
 You can enable and disable this feature in the Shortcuts preferences panel:
 
-![](../static/prefs-shortcuts.png)---
+![](../static/prefs-shortcuts.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

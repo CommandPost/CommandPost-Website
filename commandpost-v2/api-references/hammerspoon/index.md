@@ -145,6 +145,7 @@
 | [hs.window.layout](hs.window.layout.md)                          | **WARNING**: EXPERIMENTAL MODULE. DO **NOT** USE IN PRODUCTION.     |
 | [hs.window.switcher](hs.window.switcher.md)                          | Window-based cmd-tab replacement     |
 | [hs.window.tiling](hs.window.tiling.md)                          | **WARNING**: EXPERIMENTAL MODULE. DO **NOT** USE IN PRODUCTION.     |
+
 ---
 
 <script src="https://giscus.app/client.js"

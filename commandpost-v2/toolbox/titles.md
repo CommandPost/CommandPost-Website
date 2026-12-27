@@ -15,7 +15,9 @@ You can also Batch Process an entire folder. To do this, the FCPXML and CSV file
 
 This utility was commissioned by Connor Eberhart.
 
-![Screenshot](../static/fcpxml-titles.png)---
+![Screenshot](../static/fcpxml-titles.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

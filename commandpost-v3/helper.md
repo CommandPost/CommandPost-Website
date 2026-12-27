@@ -142,6 +142,7 @@ CommandPost v3 connects directly to most hardware control surfaces without needi
 Older releases on the same [GitHub Releases](https://github.com/CommandPost/CommandPost/releases) page (`2.1.0` and earlier, such as `CommandPost_2.1.0.dmg`) are legacy open-source **CommandPost v2** releases, which are no longer actively maintained. See [CommandPost v2 Download](/commandpost-v2/download/) for details.
 
 For full feature details, security architecture and supported host versions, see [Security & Architecture](/commandpost-v3/security/), [Integrations](/commandpost-v3/integrations/), [Control Surfaces](/commandpost-v3/control-surfaces/) and [System Requirements](/commandpost-v3/system-requirements/).
+
 ---
 
 <script src="https://giscus.app/client.js"

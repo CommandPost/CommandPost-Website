@@ -38,7 +38,9 @@ The last version of CommandPost v1 was [CommandPost v1.6.1](https://github.com/C
 
 If you're using **macOS Catalina v10.15**, you can still download [CommandPost v1.4.13](https://github.com/CommandPost/CommandPost/releases/tag/1.4.13).
 
-If you're using **macOS Mojave v10.14**, you can still download [CommandPost v1.2.16](https://github.com/CommandPost/CommandPost/releases/tag/1.2.16).---
+If you're using **macOS Mojave v10.14**, you can still download [CommandPost v1.2.16](https://github.com/CommandPost/CommandPost/releases/tag/1.2.16).
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

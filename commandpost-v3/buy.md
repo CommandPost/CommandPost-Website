@@ -26,7 +26,9 @@ You are purchasing from Apple, so please see [their website](https://support.app
 
 You can learn more about LateNite's amazing range of apps on [FCP Cafe](https://fcp.cafe/latenite/).
 
-[![](/static/lateniteapps.jpg)]()---
+[![](/static/lateniteapps.jpg)]()
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

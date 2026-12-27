@@ -58,6 +58,7 @@ Options include:
 - Step value
 - Padding
 - Duration
+
 ---
 
 <script src="https://giscus.app/client.js"

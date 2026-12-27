@@ -777,7 +777,9 @@
 
 **🎉 Initial TestFlight Release**
 - First public TestFlight release of **CommandPost v3**, a complete ground-up rewrite and redesign in Swift and SwiftUI for Apple silicon Macs.
-- Introduced **Profiles**, **Search Console**, direct driverless control surface support (Loupedeck, Stream Deck, Tangent, Blackmagic Speed Editor & Micro Color Panel, TourBox, Monogram, Xencelabs Quick Keys, Razer, MIDI and more), **Banks** with hold layers, **Automations**, **Custom Menus**, **Triggers**, **Watch Folders**, local **MCP** server and the optional **CommandPost Helper** for Final Cut Pro 12.3/12.4 and macOS Accessibility automation.---
+- Introduced **Profiles**, **Search Console**, direct driverless control surface support (Loupedeck, Stream Deck, Tangent, Blackmagic Speed Editor & Micro Color Panel, TourBox, Monogram, Xencelabs Quick Keys, Razer, MIDI and more), **Banks** with hold layers, **Automations**, **Custom Menus**, **Triggers**, **Watch Folders**, local **MCP** server and the optional **CommandPost Helper** for Final Cut Pro 12.3/12.4 and macOS Accessibility automation.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -163,7 +163,9 @@ In this case we create the menubar item and connect a callback (in this case `ca
 
 As you can see, with very few lines of code, we can do incredibly powerful things.
 
-What we've done with CommandPost is basically take all the power of Hammerspoon, and it's extensive Hammerspoon Extensions, and then built our own set of extensions, such as [`cp.finalcutpro`](/commandpost-v2/api-references/commandpost/cp.apple.finalcutpro/) - which allows use to control Final Cut Pro.---
+What we've done with CommandPost is basically take all the power of Hammerspoon, and it's extensive Hammerspoon Extensions, and then built our own set of extensions, such as [`cp.finalcutpro`](/commandpost-v2/api-references/commandpost/cp.apple.finalcutpro/) - which allows use to control Final Cut Pro.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

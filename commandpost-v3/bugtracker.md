@@ -28,7 +28,9 @@ Here's a list of the **30 most recently added** CommandPost bug reports:
 - [BM Color panel lag issue (December 27, 2026)](https://github.com/CommandPost/CommandPost/issues/3677)
 - [Loupedeck CT displays remain black after macOS wakes from sleep despite CommandPost reporting connected (December 26, 2026)](https://github.com/CommandPost/CommandPost/issues/3674)
 
-The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).---
+The above list is pulled from our [GitHub issues site](https://github.com/CommandPost/CommandPost/issues).
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

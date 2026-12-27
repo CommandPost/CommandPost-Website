@@ -19,6 +19,7 @@ We use GitHub for documentation hosting, optional companion/Helper releases, and
 If you have any questions or concerns, you can [submit an issue](https://github.com/CommandPost/CommandPost/issues), or email us: `support+commandpost@latenitefilms.com`
 
 For technical details on companion device mutual TLS 1.3 key-pinning, 6-digit pairing verification, macOS per-app permissions and on-device action confirmation, see [Security & Architecture](/commandpost-v3/security/).
+
 ---
 
 <script src="https://giscus.app/client.js"

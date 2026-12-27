@@ -2,7 +2,9 @@
 
 This feature allows you to access the offical Apple "Provide Final Cut Pro Feedback" website, but pre-populates a lot of the text boxes for faster access.
 
-![Apple Feedback](/static/apple-feedback.png)---
+![Apple Feedback](/static/apple-feedback.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

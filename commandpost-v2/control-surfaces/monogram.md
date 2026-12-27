@@ -30,6 +30,7 @@ Here's a collection of third-party videos:
 - [Brad and Donna: Supercharge your FCPX Workflow - Monogram Creative Console Review](https://www.youtube.com/watch?v=lj6tZaf7lCY)
 - [LVUP with Monogram - Final Cut Pro setup via CommandPost](https://www.youtube.com/watch?v=DYndh74Fa7U)
 - [Live Demo: Monogram Creative Console + Final Cut Pro](https://www.youtube.com/watch?v=sR7_TZQaZ9w)
+
 ---
 
 <script src="https://giscus.app/client.js"

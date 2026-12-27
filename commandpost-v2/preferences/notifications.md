@@ -12,7 +12,9 @@ Thanks for a decade of support and adventures! 🥳
 
 This preferences panel allows you to set up notifications for when a Final Cut Pro export is complete.
 
-![](../static/prefs-notifications.png)---
+![](../static/prefs-notifications.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

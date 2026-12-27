@@ -13,6 +13,7 @@ Thanks for a decade of support and adventures! 🥳
 The After Effects Preferences panel allows you to scan for Effects.
 
 ![](../static/prefs-after-effects.png)
+
 ---
 
 <script src="https://giscus.app/client.js"

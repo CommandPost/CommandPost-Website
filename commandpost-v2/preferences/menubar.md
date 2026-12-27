@@ -12,7 +12,9 @@ Thanks for a decade of support and adventures! 🥳
 
 This preferences panel allows you to customise the CommandPost menubar item.
 
-![](../static/prefs-menubar.png)---
+![](../static/prefs-menubar.png)
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

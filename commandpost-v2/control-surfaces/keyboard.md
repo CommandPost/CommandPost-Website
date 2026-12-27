@@ -35,7 +35,9 @@ The top drop-down allows you to select between "All Applications" Shortcuts or a
 
 The left column (Label), contains all of the Actions available as shortcuts for the selected group, which can be assigned to a modifier and key. A shortcut requires BOTH a modifier and a key to become active.
 
-There is also a **Reset to Default Shortcuts** button, which resets all the shortcuts to how they appeared when CommandPost was first installed, and a **Set All Shortcuts to None**, which sets all shortcuts to None.---
+There is also a **Reset to Default Shortcuts** button, which resets all the shortcuts to how they appeared when CommandPost was first installed, and a **Set All Shortcuts to None**, which sets all shortcuts to None.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

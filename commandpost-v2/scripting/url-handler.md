@@ -62,7 +62,9 @@ The following Handler IDs should not be used with the URL Handler:
 
 - `fcpx_midicontrols`
 - `fcpx_widgets`
-- `global_widgets`---
+- `global_widgets`
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -16,7 +16,9 @@ This feature is accessible from the CommandPost Menubar when Final Cut Pro is ac
 
 When enabled, anything you copy in Final Cut Pro will be saved to the Pasteboard History, and recalled later.
 
-You can clear the history from the menubar.---
+You can clear the history from the menubar.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

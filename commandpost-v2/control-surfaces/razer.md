@@ -39,7 +39,9 @@ You have lots of control over Razer devices:
 
 The Razer Stream Controller is essentially just a rebranded Loupedeck Live.
 
-![](/static/controlsurface-razer-stream-controller.png){loading="lazy"}---
+![](/static/controlsurface-razer-stream-controller.png){loading="lazy"}
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

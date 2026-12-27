@@ -114,6 +114,7 @@ To trash this file:
 
 * Navigate to the CommandPost project root directory.
 * Execute `./scripts/trash_commandpost_preferences.sh`
+
 ---
 
 <script src="https://giscus.app/client.js"

@@ -8,7 +8,9 @@ GitHub registration is free, and this GitHub repository is actively monitored by
 
 You can also email us: [support+commandpost@latenitefilms.com](mailto:support+commandpost@latenitefilms.com)
 
-We're based in **Melbourne, Australia** - you can check the timezone [here](https://www.timeanddate.com/worldclock/australia/melbourne).---
+We're based in **Melbourne, Australia** - you can check the timezone [here](https://www.timeanddate.com/worldclock/australia/melbourne).
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

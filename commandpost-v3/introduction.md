@@ -282,7 +282,9 @@ The Search will also list all your [Keyboard Maestro](https://www.keyboardmaestr
 
 ---
 
-![](/static/commandpost-v3-09.png){loading="lazy"}---
+![](/static/commandpost-v3-09.png){loading="lazy"}
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

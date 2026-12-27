@@ -16,7 +16,9 @@ CommandPost’s icon was designed by the amazing [Matthew Skiles](https://matthe
 
 **CommandPost v3** uses a whole bunch of open source technologies. You can find further information in the **Settings** of CommandPost v3.
 
-**CommandPost v2** also uses a whole bunch of open source technologies. You can find further information in the **Credits** of CommandPost v2.---
+**CommandPost v2** also uses a whole bunch of open source technologies. You can find further information in the **Credits** of CommandPost v2.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

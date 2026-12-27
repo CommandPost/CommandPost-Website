@@ -191,7 +191,9 @@ function plugin.init(deps)
 end
 
 return plugin
-```---
+```
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

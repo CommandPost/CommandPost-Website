@@ -89,7 +89,9 @@ It will then appear in Tangent Mapper:
 
 ![](/static/tangent-mapper-favourite.png){loading="lazy"}
 
-You can customise the Tangent panels however you want, and share your layouts with your friends via the Tangent Mapper.---
+You can customise the Tangent panels however you want, and share your layouts with your friends via the Tangent Mapper.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"

@@ -136,6 +136,7 @@ See [Security & Architecture](/commandpost-v3/security/) for details on mutual T
 - **Insta360 Link Camera:** 11 direct USB actions to read and adjust pan, tilt, zoom, manual focus and autofocus.
 - **Sound Devices MixPre-3 II:** 6 direct USB audio actions to select a recorder, inspect settings and adjust clock, USB stream formats and Core Audio buffer.
 - **Studio Lighting & Smart Home:** Native sandboxed control for **Elgato Key Light**, **Home Assistant** and **WLED** devices (see [Integrations](/commandpost-v3/integrations/)).
+
 ---
 
 <script src="https://giscus.app/client.js"

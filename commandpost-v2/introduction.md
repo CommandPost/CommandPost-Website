@@ -175,6 +175,7 @@ It's also fully compatible with [Hammerspoon](http://www.hammerspoon.org) Lua sc
 ---
 
 [Download now](/commandpost-v2/download/) for **free** and accelerate your post production workflow...
+
 ---
 
 <script src="https://giscus.app/client.js"

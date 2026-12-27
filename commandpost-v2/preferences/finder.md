@@ -32,7 +32,9 @@ The Finder section in CommandPost settings contains options to change the defaul
 ### Text Pasteboard History
 
 - **Enable Text Pasteboard History**: This checkbox allows you to enable or disable the text pasteboard history feature in CommandPost. When enabled, CommandPost will keep a history of the text that you have copied and pasted, allowing you to quickly access previous copied text.
-- **History Size**: This dropdown menu allows you to set the maximum number of items that will be stored in the text pasteboard history. The default value is 5.---
+- **History Size**: This dropdown menu allows you to set the maximum number of items that will be stored in the text pasteboard history. The default value is 5.
+
+---
 
 <script src="https://giscus.app/client.js"
         data-repo="CommandPost/CommandPost"
