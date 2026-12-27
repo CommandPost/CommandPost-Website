@@ -120,6 +120,11 @@ const getIssues = async ({ token = process.env.GITHUB_TOKEN } = {}) => {
 
 const main = async ({ outputDir = path.join('docs', '_includes'), fetchIssues = getIssues } = {}) => {
   const issues = await fetchIssues();
+  if (!Array.isArray(issues)) {
+    throw new TypeError(
+      `Expected GitHub issues response to be an array, received ${issues === null ? 'null' : typeof issues}`
+    );
+  }
   return generateBugTrackerFiles(issues, outputDir);
 };
 
