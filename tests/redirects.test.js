@@ -33,26 +33,37 @@ test('Retype publishes immediate redirects without a Giscus footer', built, () =
     const refresh = html.match(/<meta http-equiv="refresh" content="0;\s*url=([^"]+)"/i);
     assert.ok(refresh, 'Missing refresh in ' + file);
     assert.equal(new URL(refresh[1], new URL(file, base)).href, new URL(target, base).href, file);
+    assert.ok(!html.includes(giscus), file);
     assert.ok(!read(name.toLowerCase() + '.md').includes(giscus), name);
   }
+  assert.ok(read('faq/index.html').includes('<meta http-equiv="refresh" content="0; url=../v3/faq/">'));
+  assert.ok(read('commandpost-v3/introduction/index.html').includes('<meta http-equiv="refresh" content="0; url=../../v3/">'));
 });
 
 test('published pages keep frontmatter out of the body and metadata', built, () => {
   // Match page text and descriptions without flagging CSS such as visibility: hidden.
   const leaked = /(?:<p>|<title>|content=")(?:redirect: |visibility: hidden\b|label: [^"<\n]* redirect: )/;
+  let legacyCount = 0;
   for (const file of fs.readdirSync(output, { recursive: true })) {
     if (file.endsWith('.html') && fs.statSync(path.join(output, file)).isFile()) {
       assert.ok(!leaked.test(read(file)), 'Leaked frontmatter in ' + file);
     }
-    if (file.startsWith('legacy-redirects' + path.sep) && file.endsWith('.md')) {
-      assert.equal(read(file).trim(), '', 'Unexpected content in redirect ' + file);
+    if (file.endsWith('.md') && fs.statSync(path.join(output, file)).isFile()) {
+      const markdown = read(file);
+      assert.doesNotMatch(markdown, /[^\n]---\n\n<script src="https:\/\/giscus\.app\/client\.js"/, file);
+      if (file.startsWith('legacy-redirects' + path.sep)) {
+        legacyCount++;
+        assert.equal(markdown.trim(), '', 'Unexpected content in redirect ' + file);
+      }
     }
   }
+  assert.ok(legacyCount > 0, 'Expected generated legacy-redirects output');
 });
 
 test('Giscus stays separated from article text and off the demo and security pages', built, () => {
   const article = read('commandpost-v3/introduction.md');
   assert.ok(article.includes('\n\n---\n\n<script src="' + giscus + '"'));
+  assert.ok(read('v3/index.html').includes(giscus));
   for (const page of ['try-in-browser', 'security']) {
     assert.ok(!read('v3/' + page + '/index.html').includes(giscus), page);
   }
