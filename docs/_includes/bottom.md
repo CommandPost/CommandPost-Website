@@ -1,3 +1,4 @@
+{{- if page.filePath != "/commandpost-v3/try-in-browser.md" && page.filePath != "/commandpost-v3/security.md" -}}
 ---
 
 <script src="https://giscus.app/client.js"
@@ -15,3 +16,4 @@
         crossorigin="anonymous"
         async>
 </script>
+{{- end -}}

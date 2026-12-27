@@ -1,6 +1,6 @@
 /* CommandPost v3 Interactive Browser Demo
  * 100% original, self-contained, zero cookies, zero trackers, zero external runtime dependencies.
- * Every Action ID below is verified against CommandPost v3 documentation.
+ * Every Action ID and MCP argument shape below is verified against CommandPost v3 documentation.
  */
 (function () {
   "use strict";
@@ -8,6 +8,9 @@
   const DURATION_SEC = 12.0;
   const FPS = 24;
   const MIN_CLIP_SEC = 0.45;
+  const DAW_MIN_DB = -24.0;
+  const DAW_MAX_DB = 6.0;
+  const DAW_UNITY_NORM = 0.8; // (0.0 - (-24.0)) / (6.0 - (-24.0))
 
   const ICONS = {
     play: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4" fill="currentColor" fill-opacity="0.2"/></svg>',
@@ -31,19 +34,20 @@
       id: "video",
       appName: "Video Editor",
       bankLabel: "Final Cut Pro · Bank 1",
-      docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+      docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
       docsLabel: "Video Editing & Colour Integrations",
       dial: {
         title: "Colour / Gain Dial",
         actionID: "fcp.color.wheels.global.brightness.adjust",
         resetActionID: "fcp.color.wheels.global.brightness.reset",
+        mcpStepLabel: "+0.20 EV",
         min: -1.0,
         max: 1.0,
         step: 0.05,
         largeStep: 0.2,
         neutral: 0.0,
         helperRequired: true,
-        docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+        docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
         docsLabel: "Colour Wheel & Inspector Docs",
         description: "Adjusts global exposure / gain on the neutral sample grade using the same continuous dial binding as physical encoders.",
         format: function (v) {
@@ -56,9 +60,10 @@
           key: "play",
           label: "Play / Pause",
           icon: "play",
+          stateful: true,
           actionID: "fcp.command.PlayPause",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+          docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
           docsLabel: "Final Cut Pro Integration",
           description: "Toggles timeline playback and playhead motion."
         },
@@ -66,9 +71,10 @@
           key: "blade",
           label: "Blade / Cut",
           icon: "blade",
+          stateful: false,
           actionID: "fcp.command.Blade",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+          docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
           docsLabel: "Final Cut Pro Commands",
           description: "Splits the sample clip directly at the current playhead timecode."
         },
@@ -76,6 +82,8 @@
           key: "undo",
           label: "Undo",
           icon: "undo",
+          stateful: false,
+          focusFallbackKey: "blade",
           actionID: "fcp.menu.edit.undo",
           helperRequired: true,
           docsUrl: "/commandpost-v3/helper/#what-needs-commandpost-helper",
@@ -86,9 +94,10 @@
           key: "marker",
           label: "Add Marker",
           icon: "marker",
+          stateful: false,
           actionID: "fcp.menu.mark.marker.add-marker-and-modify",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#post-production-media-timeline-toolkits",
+          docsUrl: "/commandpost-v3/integrations/#post-production-media--timeline-toolkits",
           docsLabel: "Markers & Timeline Toolkits",
           description: "Drops a timeline marker at the current playhead position."
         },
@@ -96,6 +105,7 @@
           key: "snapping",
           label: "Snapping",
           icon: "snap",
+          stateful: true,
           actionID: "fcp.menu.view.snapping",
           helperRequired: true,
           docsUrl: "/commandpost-v3/control-surfaces/#direct-hardware-control-surfaces",
@@ -106,9 +116,10 @@
           key: "scopes",
           label: "Video Scopes",
           icon: "scopes",
+          stateful: true,
           actionID: "fcp.menu.view.show-in-viewer.video-scopes",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#post-production-media-timeline-toolkits",
+          docsUrl: "/commandpost-v3/integrations/#post-production-media--timeline-toolkits",
           docsLabel: "A/V Output & Scopes",
           description: "Toggles the neutral luma waveform overlay in the preview monitor."
         }
@@ -118,21 +129,22 @@
       id: "daw",
       appName: "Audio DAW",
       bankLabel: "DAW Bridge · Bank 1",
-      docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+      docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
       docsLabel: "Audio Post & DAW Integrations",
       dial: {
         title: "Channel Fader",
         actionID: "daw.track.fader.adjust",
         resetActionID: "daw.track.fader.set",
-        min: -24.0,
-        max: 6.0,
+        mcpStepLabel: "+13 ticks",
+        min: DAW_MIN_DB,
+        max: DAW_MAX_DB,
         step: 1.0,
         largeStep: 3.0,
         neutral: 0.0,
         helperRequired: false,
-        docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi-game-controllers",
+        docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi--game-controllers",
         docsLabel: "MIDI & DAW Control Surfaces",
-        description: "Adjusts the active audio track fader over the sandboxed DAW Bridge without vendor drivers.",
+        description: "Adjusts the active audio track fader over the sandboxed DAW Bridge using signed tick adjustments (1/128 travel per tick) and normalised 0–1 absolute set values.",
         format: function (v) {
           const sign = v > 0 ? "+" : "";
           return sign + v.toFixed(1) + " dB";
@@ -143,9 +155,10 @@
           key: "play",
           label: "Play / Pause",
           icon: "play",
+          stateful: true,
           actionID: "daw.transport.play",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi-game-controllers",
+          docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi--game-controllers",
           docsLabel: "DAW Transport Actions",
           description: "Starts or pauses DAW transport playback."
         },
@@ -153,9 +166,10 @@
           key: "stop",
           label: "Stop & Return",
           icon: "stop",
+          stateful: false,
           actionID: "daw.transport.stop",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi-game-controllers",
+          docsUrl: "/commandpost-v3/control-surfaces/#mac-inputs-midi--game-controllers",
           docsLabel: "DAW Transport Actions",
           description: "Stops playback and returns the playhead to the start of the cue."
         },
@@ -163,9 +177,10 @@
           key: "marker",
           label: "Drop Cue",
           icon: "marker",
+          stateful: false,
           actionID: "daw.transport.marker",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+          docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
           docsLabel: "Audio Post Workflows",
           description: "Places a cue marker at the current playhead position."
         },
@@ -174,31 +189,34 @@
           label: "Mute Track",
           icon: "mute",
           tone: "warn",
+          stateful: true,
           actionID: "daw.track.mute.toggle",
           helperRequired: false,
           docsUrl: "/commandpost-v3/control-surfaces/#direct-hardware-control-surfaces",
           docsLabel: "Motorised Fader & Track Controls",
-          description: "Toggles mute state on Track A1 with live button feedback."
+          description: "Toggles mute state on the selected audio strip with live button feedback."
         },
         {
           key: "solo",
           label: "Solo Track",
           icon: "solo",
           tone: "warn",
+          stateful: true,
           actionID: "daw.track.solo.toggle",
           helperRequired: false,
           docsUrl: "/commandpost-v3/control-surfaces/#direct-hardware-control-surfaces",
           docsLabel: "Motorised Fader & Track Controls",
-          description: "Isolates Track A1 for focused mix monitoring."
+          description: "Isolates the selected audio strip for focused mix monitoring."
         },
         {
           key: "recordArm",
           label: "Record Arm",
           icon: "record",
           tone: "danger",
+          stateful: true,
           actionID: "daw.track.record-arm.toggle",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/integrations/#video-editing-colour-audio-post",
+          docsUrl: "/commandpost-v3/integrations/#video-editing-colour--audio-post",
           docsLabel: "Audio DAW Controls",
           description: "Toggles record-arm readiness on the selected audio strip."
         }
@@ -208,21 +226,22 @@
       id: "system",
       appName: "System",
       bankLabel: "macOS Utilities · Bank 1",
-      docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+      docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
       docsLabel: "macOS Automation & Utilities",
       dial: {
         title: "System Volume",
         actionID: "mac.volume.adjust",
         resetActionID: "mac.volume.set",
+        mcpStepLabel: "+12%",
         min: 0,
         max: 100,
         step: 4,
         largeStep: 12,
         neutral: 68,
         helperRequired: false,
-        docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+        docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
         docsLabel: "Everyday Mac Utilities",
-        description: "Adjusts macOS output volume directly from the sandboxed CoreAudio runtime.",
+        description: "Adjusts macOS output volume directly from the sandboxed CoreAudio runtime (amount in percentage points for adjust, value 0–100 for set).",
         format: function (v) {
           return Math.round(v) + "%";
         }
@@ -232,6 +251,7 @@
           key: "play",
           label: "Media Play",
           icon: "play",
+          stateful: true,
           actionID: "mac.media.play-pause",
           helperRequired: true,
           docsUrl: "/commandpost-v3/helper/#what-needs-commandpost-helper",
@@ -242,6 +262,7 @@
           key: "searchConsole",
           label: "Search Console",
           icon: "search",
+          stateful: true,
           actionID: "commandpost.search-console.toggle",
           helperRequired: false,
           docsUrl: "/commandpost-v3/introduction/#powerful-search-console-redefines-navigation",
@@ -252,19 +273,22 @@
           key: "tileWindow",
           label: "Tile Window",
           icon: "tile",
+          stateful: true,
           actionID: "mac.window.tile",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
           docsLabel: "Window Workspaces & Tiling",
-          description: "Cycles window placement between Full, Left Half, and Right Half."
+          description: "Applies explicit window placement: Tile Left Half, Tile Right Half, or Fill Window."
         },
         {
           key: "undoWindow",
           label: "Undo Window",
           icon: "undo",
+          stateful: false,
+          focusFallbackKey: "tileWindow",
           actionID: "mac.window.undo-move",
           helperRequired: true,
-          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
           docsLabel: "Undo Last Window Move",
           description: "Restores the previous window layout in one press."
         },
@@ -273,26 +297,32 @@
           label: "Mute Output",
           icon: "mute",
           tone: "warn",
+          stateful: true,
           actionID: "mac.volume.toggle-mute",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
           docsLabel: "CoreAudio Volume Controls",
           description: "Mutes or unmutes Mac audio output inside the App Sandbox."
         },
         {
           key: "micMute",
-          label: "Mute Mic",
+          label: "Hold Mic Mute",
           icon: "mic",
           tone: "danger",
+          stateful: true,
+          holdOnly: true,
           actionID: "mac.input-volume.hold-mute",
           helperRequired: false,
-          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai-protocols",
+          docsUrl: "/commandpost-v3/integrations/#macos-automation-ai--protocols",
           docsLabel: "Hold to Mute Microphone",
-          description: "Toggles Mac microphone mute status with lit-key feedback."
+          description: "Mutes the Mac microphone only while pressed and held; releasing, leaving the bank, or blurring restores the mic immediately. MCP clients cannot hold an action indefinitely."
         }
       ]
     }
   };
+
+  const mountedRoots = new WeakMap();
+  const activeControllers = new Set();
 
   function createInitialClips() {
     return [
@@ -323,29 +353,44 @@
       .replace(/"/g, "&quot;");
   }
 
+  /* Tokenise raw JSON BEFORE HTML-escaping so keys and string values (including "2.0") highlight accurately without XSS risk. */
   function highlightJson(obj) {
     const raw = JSON.stringify(obj, null, 2);
-    const escaped = escapeHtml(raw);
-    return escaped.replace(
-      /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+-]?\d+)?)/g,
-      function (match) {
-        if (/^"/.test(match)) {
-          if (/:$/.test(match)) {
-            return '<span class="cp-json-k">' + match + "</span>";
-          }
-          return '<span class="cp-json-s">' + match + "</span>";
-        }
-        if (/true|false|null/.test(match)) {
-          return '<span class="cp-json-b">' + match + "</span>";
-        }
-        return '<span class="cp-json-n">' + match + "</span>";
+    const tokenRe = /("(?:\\u[a-fA-F0-9]{4}|\\[^u]|[^\\"])*")(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/g;
+    let out = "";
+    let lastIndex = 0;
+    let m;
+
+    while ((m = tokenRe.exec(raw)) !== null) {
+      if (m.index > lastIndex) {
+        out += escapeHtml(raw.slice(lastIndex, m.index));
       }
-    );
+      if (m[1] !== undefined) {
+        if (m[2] !== undefined) {
+          out += '<span class="cp-json-k">' + escapeHtml(m[1]) + "</span>" + escapeHtml(m[2]);
+        } else {
+          out += '<span class="cp-json-s">' + escapeHtml(m[1]) + "</span>";
+        }
+      } else if (m[3] !== undefined) {
+        out += '<span class="cp-json-b">' + escapeHtml(m[3]) + "</span>";
+      } else {
+        out += '<span class="cp-json-n">' + escapeHtml(m[0]) + "</span>";
+      }
+      lastIndex = tokenRe.lastIndex;
+    }
+
+    if (lastIndex < raw.length) {
+      out += escapeHtml(raw.slice(lastIndex));
+    }
+    return out;
   }
 
   function initDemo(root) {
-    if (!root || root.dataset.cpDemoInit === "1") return;
-    root.dataset.cpDemoInit = "1";
+    if (!root || !root.isConnected || mountedRoots.has(root)) return;
+
+    const ac = new AbortController();
+    const signal = ac.signal;
+    let disposed = false;
 
     const reducedMotionQuery = window.matchMedia
       ? window.matchMedia("(prefers-reduced-motion: reduce)")
@@ -375,6 +420,7 @@
       windowHistory: [],
       sysMute: false,
       micMute: false,
+      micHoldActive: false,
       undoStack: [],
       selectedAction: BANKS.video.buttons[0],
       rpcId: 0,
@@ -433,15 +479,56 @@
     let rafId = null;
     let lastTick = 0;
     let reducedTimer = null;
+    let liveRegionTimer = null;
+    let renderedDeckApp = null;
+    let renderedMcpApp = null;
+    let deckButtonNodes = new Map();
+    let mcpButtonNodes = new Map();
+
+    function stopPlaybackTimers() {
+      if (rafId !== null) {
+        window.cancelAnimationFrame(rafId);
+        rafId = null;
+      }
+      if (reducedTimer !== null) {
+        window.clearInterval(reducedTimer);
+        reducedTimer = null;
+      }
+    }
+
+    function dispose() {
+      if (disposed) return;
+      disposed = true;
+      state.playing = false;
+      state.micHoldActive = false;
+      state.micMute = false;
+      stopPlaybackTimers();
+      if (liveRegionTimer !== null) {
+        window.clearTimeout(liveRegionTimer);
+        liveRegionTimer = null;
+      }
+      ac.abort();
+      mountedRoots.delete(root);
+      activeControllers.delete(controller);
+    }
+
+    const controller = { root: root, dispose: dispose };
+    mountedRoots.set(root, controller);
+    activeControllers.add(controller);
 
     function announce(message) {
+      if (disposed || !root.isConnected) return;
       state.toastText = message;
       if (refs.statusLine) refs.statusLine.textContent = message;
       if (refs.toastOverlay) refs.toastOverlay.textContent = message;
       if (refs.liveRegion) {
+        if (liveRegionTimer !== null) window.clearTimeout(liveRegionTimer);
         refs.liveRegion.textContent = "";
-        window.setTimeout(function () {
-          if (refs.liveRegion) refs.liveRegion.textContent = message;
+        liveRegionTimer = window.setTimeout(function () {
+          liveRegionTimer = null;
+          if (!disposed && root.isConnected && refs.liveRegion) {
+            refs.liveRegion.textContent = message;
+          }
         }, 25);
       }
     }
@@ -460,24 +547,14 @@
       }
     }
 
-    function stopPlaybackTimers() {
-      if (rafId !== null) {
-        window.cancelAnimationFrame(rafId);
-        rafId = null;
-      }
-      if (reducedTimer !== null) {
-        window.clearInterval(reducedTimer);
-        reducedTimer = null;
-      }
-    }
-
     function startPlaybackTimers() {
       stopPlaybackTimers();
-      if (!state.playing) return;
+      if (disposed || !state.playing || !root.isConnected) return;
       if (isReducedMotion()) {
         reducedTimer = window.setInterval(function () {
-          if (!state.playing) {
-            stopPlaybackTimers();
+          if (disposed || !state.playing || !root.isConnected) {
+            if (!root.isConnected) dispose();
+            else stopPlaybackTimers();
             return;
           }
           state.playhead = (state.playhead + 1.0) % DURATION_SEC;
@@ -487,7 +564,11 @@
       }
       lastTick = performance.now();
       function tick(now) {
-        if (!state.playing) return;
+        if (disposed || !state.playing || !root.isConnected) {
+          if (!root.isConnected) dispose();
+          else stopPlaybackTimers();
+          return;
+        }
         const dt = Math.min(0.1, (now - lastTick) / 1000);
         lastTick = now;
         state.playhead += dt;
@@ -495,9 +576,33 @@
           state.playhead = state.playhead % DURATION_SEC;
         }
         renderTimelineAndMonitor();
-        rafId = window.requestAnimationFrame(tick);
+        if (!disposed && state.playing && root.isConnected) {
+          rafId = window.requestAnimationFrame(tick);
+        }
       }
       rafId = window.requestAnimationFrame(tick);
+    }
+
+    function releaseMicHold(reason) {
+      if (!state.micHoldActive) return;
+      state.micHoldActive = false;
+      state.micMute = false;
+      if (reason) {
+        announce("Released Hold Mic Mute (" + reason + ") — Mac microphone restored.");
+      } else {
+        announce("Released Hold Mic Mute — Mac microphone restored.");
+      }
+      renderAll();
+    }
+
+    function startMicHold() {
+      if (state.micHoldActive) return;
+      const micDef = BANKS.system.buttons.find(function (b) { return b.key === "micMute"; });
+      if (micDef) selectInspectorAction(micDef);
+      state.micHoldActive = true;
+      state.micMute = true;
+      announce("Holding Mic Mute — Mac microphone muted until released.");
+      renderAll();
     }
 
     function getDialValue() {
@@ -547,15 +652,27 @@
     function resetDial(source) {
       const bank = BANKS[state.activeApp];
       const d = bank.dial;
-      const prev = getDialValue();
-      if (state.activeApp === "video" && prev !== d.neutral) {
-        pushUndo("Gain " + d.format(prev));
-        state.gainEV = d.neutral;
+      let changed = false;
+
+      if (state.activeApp === "video") {
+        if (state.gainEV !== d.neutral) {
+          pushUndo("Gain " + d.format(state.gainEV));
+          state.gainEV = d.neutral;
+          changed = true;
+        }
       } else if (state.activeApp === "daw") {
-        state.faderDB = d.neutral;
+        if (state.faderDB !== d.neutral) {
+          state.faderDB = d.neutral;
+          changed = true;
+        }
       } else {
-        state.sysVolume = d.neutral;
+        if (state.sysVolume !== d.neutral || state.sysMute) {
+          state.sysVolume = d.neutral;
+          state.sysMute = false;
+          changed = true;
+        }
       }
+
       selectInspectorAction({
         label: "Reset " + d.title,
         actionID: d.resetActionID,
@@ -564,14 +681,44 @@
         docsLabel: d.docsLabel,
         description: "Resets " + d.title.toLowerCase() + " back to its neutral default (" + d.format(d.neutral) + ")."
       });
-      const msg = d.title + " reset to " + d.format(d.neutral) + (source === "mcp" ? " via MCP" : "");
+
+      const msg = changed
+        ? d.title + " reset to " + d.format(d.neutral) + (source === "mcp" ? " via MCP" : "")
+        : d.title + " already at default (" + d.format(d.neutral) + ")";
       announce(msg);
       renderAll();
+
       return {
-        status: "succeeded",
+        status: changed ? "succeeded" : "no_op",
         actionID: d.resetActionID,
-        value: d.neutral,
-        formatted: d.format(d.neutral)
+        value: state.activeApp === "daw" ? DAW_UNITY_NORM : d.neutral,
+        formatted: d.format(d.neutral),
+        illustrativeSimulation: true
+      };
+    }
+
+    function getNextWindowLayoutAction() {
+      if (state.windowLayout === "full") {
+        return {
+          layout: "left",
+          actionID: "mac.window.tile",
+          parameters: { position: "left-half" },
+          label: "Tile Window (Left Half)"
+        };
+      }
+      if (state.windowLayout === "left") {
+        return {
+          layout: "right",
+          actionID: "mac.window.tile",
+          parameters: { position: "right-half" },
+          label: "Tile Window (Right Half)"
+        };
+      }
+      return {
+        layout: "full",
+        actionID: "mac.window.fill",
+        parameters: {},
+        label: "Fill Window"
       };
     }
 
@@ -588,7 +735,8 @@
         status: "succeeded",
         actionID: btnDef.actionID,
         application: bank.appName,
-        source: source === "mcp" ? "mcp" : "virtual-control-surface"
+        source: source === "mcp" ? "mcp" : "virtual-control-surface",
+        illustrativeSimulation: true
       };
 
       switch (actionKey) {
@@ -675,18 +823,29 @@
         }
         case "marker": {
           const mt = Number(state.playhead.toFixed(2));
-          if (state.activeApp === "video") {
-            pushUndo("Marker at " + formatTimecode(mt));
-          }
-          if (!state.markers.some(function (m) { return Math.abs(m - mt) < 0.15; })) {
+          const exists = state.markers.some(function (m) {
+            return Math.abs(m - mt) < 0.15;
+          });
+          if (exists) {
+            resultData.status = "no_op";
+            resultData.detail = "A marker already exists at " + formatTimecode(mt) + ".";
+            resultData.state = {
+              markerTimecode: formatTimecode(mt),
+              markerCount: state.markers.length
+            };
+            announce("Marker already exists at " + formatTimecode(mt) + ".");
+          } else {
+            if (state.activeApp === "video") {
+              pushUndo("Marker at " + formatTimecode(mt));
+            }
             state.markers.push(mt);
             state.markers.sort(function (a, b) { return a - b; });
+            resultData.state = {
+              markerTimecode: formatTimecode(mt),
+              markerCount: state.markers.length
+            };
+            announce("Added marker at " + formatTimecode(mt) + via);
           }
-          resultData.state = {
-            markerTimecode: formatTimecode(mt),
-            markerCount: state.markers.length
-          };
-          announce("Added marker at " + formatTimecode(mt) + via);
           break;
         }
         case "snapping": {
@@ -703,19 +862,19 @@
         }
         case "mute": {
           state.dawMute = !state.dawMute;
-          resultData.state = { track: "A1", muted: state.dawMute };
+          resultData.state = { slot: "selected", muted: state.dawMute };
           announce("Track A1 " + (state.dawMute ? "muted" : "unmuted") + via);
           break;
         }
         case "solo": {
           state.dawSolo = !state.dawSolo;
-          resultData.state = { track: "A1", solo: state.dawSolo };
+          resultData.state = { slot: "selected", solo: state.dawSolo };
           announce("Track A1 Solo " + (state.dawSolo ? "engaged" : "off") + via);
           break;
         }
         case "recordArm": {
           state.dawRecordArm = !state.dawRecordArm;
-          resultData.state = { track: "A1", recordArmed: state.dawRecordArm };
+          resultData.state = { slot: "selected", recordArmed: state.dawRecordArm };
           announce("Track A1 Record Arm " + (state.dawRecordArm ? "armed" : "disarmed") + via);
           break;
         }
@@ -726,12 +885,15 @@
           break;
         }
         case "tileWindow": {
-          const order = ["full", "left", "right"];
+          const nextStep = getNextWindowLayoutAction();
           state.windowHistory.push(state.windowLayout);
-          const nextIdx = (order.indexOf(state.windowLayout) + 1) % order.length;
-          state.windowLayout = order[nextIdx];
-          resultData.state = { layout: state.windowLayout };
-          announce("Window tiled: " + state.windowLayout + via);
+          state.windowLayout = nextStep.layout;
+          resultData.actionID = nextStep.actionID;
+          resultData.state = {
+            layout: state.windowLayout,
+            position: nextStep.parameters.position || "fill"
+          };
+          announce(nextStep.label + via);
           break;
         }
         case "undoWindow": {
@@ -752,9 +914,13 @@
           break;
         }
         case "micMute": {
-          state.micMute = !state.micMute;
-          resultData.state = { microphoneMuted: state.micMute };
-          announce("Mac microphone " + (state.micMute ? "muted" : "live") + via);
+          /* MCP cannot sustain an indefinite hold action; physical Tab 1 uses pointer/key press-and-release. */
+          state.micHoldActive = false;
+          state.micMute = false;
+          resultData.status = "unavailable";
+          resultData.detail = "MCP clients cannot hold an action indefinitely. Hold the control on Tab 1 for press-and-release, or use mac.input-volume.toggle-mute for a toggle.";
+          resultData.state = { microphoneMuted: false, holdActionRequiresPhysicalRelease: true };
+          announce("Hold Mic Mute requires press-and-release; MCP cannot hold a button indefinitely.");
           break;
         }
         default:
@@ -765,9 +931,9 @@
       return resultData;
     }
 
-    function appendMcpLog(requestPayload, responsePayload, isPending) {
-      if (!refs.mcpLog) return;
-      state.lastLogJson = { request: requestPayload, response: responsePayload };
+    function appendMcpLog(requestPayload, responsePayload, metaKind) {
+      if (!refs.mcpLog || disposed) return;
+      state.lastLogJson = { request: requestPayload, illustrativePreview: responsePayload };
 
       const nowStr = new Date().toLocaleTimeString([], {
         hour: "2-digit",
@@ -782,16 +948,26 @@
         requestPayload.id +
         " · " +
         nowStr +
-        ' · POST /mcp</div><pre class="cp-log-pre">' +
+        ' · POST /mcp (wire payload)</div><pre class="cp-log-pre">' +
         highlightJson(requestPayload) +
         "</pre>";
 
+      const isWaiting = metaKind === "pending";
+      const isUnavailable = metaKind === "unavailable";
       const resDiv = document.createElement("div");
-      resDiv.className = "cp-log-entry " + (isPending ? "cp-log-entry--pending" : "cp-log-entry--response");
+      resDiv.className =
+        "cp-log-entry " +
+        (isWaiting || isUnavailable ? "cp-log-entry--pending" : "cp-log-entry--response");
+      const metaLabel = isWaiting
+        ? "← Illustrative Waiting UI State #" +
+          responsePayload.id +
+          " · Mac Confirmation Pill (not a final wire reply until you click Allow or Cancel on Mac)"
+        : "← Illustrative Example Response #" +
+          responsePayload.id +
+          " · simulated structuredContent.result";
       resDiv.innerHTML =
-        '<div class="cp-log-meta">← CommandPost Response #' +
-        responsePayload.id +
-        (isPending ? " · On-Device Confirmation Required" : " · structuredContent.result") +
+        '<div class="cp-log-meta">' +
+        escapeHtml(metaLabel) +
         '</div><pre class="cp-log-pre">' +
         highlightJson(responsePayload) +
         "</pre>";
@@ -801,36 +977,67 @@
       refs.mcpLog.scrollTop = refs.mcpLog.scrollHeight;
     }
 
-    function triggerMcpAction(actionID, params, runner) {
+    function triggerMcpAction(actionID, params, extraArgs, runner) {
       state.rpcId += 1;
       const reqId = state.rpcId;
+      const argsObj = {
+        call: {
+          actionID: actionID,
+          parameters: params || {}
+        }
+      };
+      if (extraArgs && typeof extraArgs === "object") {
+        Object.keys(extraArgs).forEach(function (k) {
+          argsObj[k] = extraArgs[k];
+        });
+      }
+
       const req = {
         jsonrpc: "2.0",
         id: reqId,
         method: "tools/call",
         params: {
           name: "action_execute",
-          arguments: {
-            call: {
-              actionID: actionID,
-              parameters: params || {}
-            }
-          }
+          arguments: argsObj
         }
       };
 
       const outcome = runner();
-      const res = {
-        jsonrpc: "2.0",
-        id: reqId,
-        result: {
-          isError: outcome && outcome.status === "unavailable",
-          structuredContent: {
-            result: outcome
+      const isPending = outcome && outcome.status === "pending_confirmation";
+      const isUnavailable = outcome && outcome.status === "unavailable";
+      const res = isPending
+        ? {
+            id: reqId,
+            illustrativeWaitingUI: true,
+            macConfirmationPill: outcome
           }
-        }
-      };
-      appendMcpLog(req, res, outcome && outcome.status === "pending_confirmation");
+        : {
+            jsonrpc: "2.0",
+            id: reqId,
+            result: {
+              isError: Boolean(isUnavailable),
+              structuredContent: {
+                result: outcome
+              }
+            }
+          };
+
+      appendMcpLog(req, res, isPending ? "pending" : isUnavailable ? "unavailable" : "ok");
+    }
+
+    function getMcpRequestSpecForButton(btnDef) {
+      if (btnDef.key === "tileWindow") {
+        const nextStep = getNextWindowLayoutAction();
+        return { actionID: nextStep.actionID, parameters: nextStep.parameters, extraArgs: null };
+      }
+      if (
+        btnDef.actionID === "daw.track.mute.toggle" ||
+        btnDef.actionID === "daw.track.solo.toggle" ||
+        btnDef.actionID === "daw.track.record-arm.toggle"
+      ) {
+        return { actionID: btnDef.actionID, parameters: { slot: "selected" }, extraArgs: null };
+      }
+      return { actionID: btnDef.actionID, parameters: {}, extraArgs: null };
     }
 
     function isButtonActive(key) {
@@ -854,7 +1061,7 @@
         case "sysMute":
           return state.sysMute;
         case "micMute":
-          return state.micMute;
+          return state.micHoldActive;
         default:
           return false;
       }
@@ -890,52 +1097,148 @@
       }
     }
 
+    function buildDeckButtonsForBank(bank) {
+      if (!refs.keyGrid) return;
+      refs.keyGrid.innerHTML = "";
+      deckButtonNodes = new Map();
+
+      bank.buttons.forEach(function (btnDef) {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const toneClass = btnDef.tone ? " cp-key--" + btnDef.tone : "";
+        btn.className = "cp-key" + toneClass;
+        btn.dataset.cpKey = btnDef.key;
+
+        btn.innerHTML =
+          '<span class="cp-key-top"><span class="cp-key-icon" data-cp-icon></span>' +
+          '<span class="cp-key-led" aria-hidden="true"></span></span>' +
+          '<span class="cp-key-label" data-cp-label></span>' +
+          '<span class="cp-key-id" data-cp-id></span>';
+
+        btn.addEventListener("focus", function () {
+          selectInspectorAction(btnDef);
+        }, { signal: signal });
+
+        if (btnDef.holdOnly) {
+          btn.addEventListener("pointerdown", function (e) {
+            if (e.button !== 0 && e.pointerType === "mouse") return;
+            try { btn.setPointerCapture(e.pointerId); } catch (_) {}
+            btn.focus();
+            startMicHold();
+          }, { signal: signal });
+          btn.addEventListener("pointerup", function () {
+            releaseMicHold("released");
+          }, { signal: signal });
+          btn.addEventListener("pointercancel", function () {
+            releaseMicHold("cancelled");
+          }, { signal: signal });
+          btn.addEventListener("pointerleave", function (e) {
+            if (e.pointerType === "mouse" && state.micHoldActive) {
+              releaseMicHold("pointer left control");
+            }
+          }, { signal: signal });
+          btn.addEventListener("lostpointercapture", function () {
+            releaseMicHold("capture lost");
+          }, { signal: signal });
+          btn.addEventListener("keydown", function (e) {
+            if ((e.key === " " || e.key === "Enter") && !e.repeat) {
+              e.preventDefault();
+              startMicHold();
+            }
+          }, { signal: signal });
+          btn.addEventListener("keyup", function (e) {
+            if (e.key === " " || e.key === "Enter") {
+              e.preventDefault();
+              releaseMicHold("key released");
+            }
+          }, { signal: signal });
+          btn.addEventListener("blur", function () {
+            releaseMicHold("focus left control");
+          }, { signal: signal });
+          btn.addEventListener("click", function (e) {
+            e.preventDefault();
+          }, { signal: signal });
+        } else {
+          btn.addEventListener("click", function () {
+            executeAction(btnDef.key, "surface");
+            if (btn.disabled && btnDef.focusFallbackKey) {
+              const fallback = deckButtonNodes.get(btnDef.focusFallbackKey);
+              if (fallback && !fallback.disabled) fallback.focus();
+            }
+          }, { signal: signal });
+        }
+
+        refs.keyGrid.appendChild(btn);
+        deckButtonNodes.set(btnDef.key, btn);
+      });
+
+      renderedDeckApp = bank.id;
+    }
+
+    function updateDeckButtonsInPlace(bank) {
+      bank.buttons.forEach(function (btnDef) {
+        const btn = deckButtonNodes.get(btnDef.key);
+        if (!btn) return;
+        const active = isButtonActive(btnDef.key);
+        const disabled = isButtonDisabled(btnDef.key);
+        const wasFocused = document.activeElement === btn;
+
+        btn.disabled = disabled;
+        if (btnDef.stateful) {
+          btn.setAttribute("aria-pressed", active ? "true" : "false");
+        } else {
+          btn.removeAttribute("aria-pressed");
+        }
+
+        let displayLabel = btnDef.label;
+        let displayActionID = btnDef.actionID;
+        if (btnDef.key === "tileWindow") {
+          const nextStep = getNextWindowLayoutAction();
+          displayActionID = nextStep.actionID;
+          displayLabel =
+            nextStep.layout === "left"
+              ? "Tile Left Half"
+              : nextStep.layout === "right"
+                ? "Tile Right Half"
+                : "Fill Window";
+        }
+
+        btn.setAttribute("aria-label", displayLabel + " (" + displayActionID + ")");
+        const iconSlot = btn.querySelector("[data-cp-icon]");
+        const labelSlot = btn.querySelector("[data-cp-label]");
+        const idSlot = btn.querySelector("[data-cp-id]");
+
+        const iconMarkup =
+          btnDef.key === "play" && state.playing
+            ? ICONS.pause
+            : ICONS[btnDef.icon] || ICONS.play;
+
+        if (iconSlot && iconSlot.dataset.cpIconKey !== (btnDef.key === "play" && state.playing ? "pause" : btnDef.icon)) {
+          iconSlot.innerHTML = iconMarkup;
+          iconSlot.dataset.cpIconKey = btnDef.key === "play" && state.playing ? "pause" : btnDef.icon;
+        }
+        if (labelSlot && labelSlot.textContent !== displayLabel) {
+          labelSlot.textContent = displayLabel;
+        }
+        if (idSlot && idSlot.textContent !== displayActionID) {
+          idSlot.textContent = displayActionID;
+        }
+
+        if (wasFocused && disabled && btnDef.focusFallbackKey) {
+          const fallback = deckButtonNodes.get(btnDef.focusFallbackKey);
+          if (fallback && !fallback.disabled) fallback.focus();
+        }
+      });
+    }
+
     function renderDeck() {
       const bank = BANKS[state.activeApp];
       if (refs.deckBankLabel) refs.deckBankLabel.textContent = bank.bankLabel;
 
-      if (refs.keyGrid) {
-        refs.keyGrid.innerHTML = "";
-        bank.buttons.forEach(function (btnDef) {
-          const btn = document.createElement("button");
-          btn.type = "button";
-          const active = isButtonActive(btnDef.key);
-          const disabled = isButtonDisabled(btnDef.key);
-          const toneClass = btnDef.tone ? " cp-key--" + btnDef.tone : "";
-          btn.className = "cp-key" + toneClass;
-          btn.disabled = disabled;
-          btn.setAttribute("aria-pressed", active ? "true" : "false");
-          btn.setAttribute(
-            "aria-label",
-            btnDef.label + " (" + btnDef.actionID + ")"
-          );
-
-          const iconMarkup =
-            btnDef.key === "play" && state.playing
-              ? ICONS.pause
-              : ICONS[btnDef.icon] || ICONS.play;
-
-          btn.innerHTML =
-            '<span class="cp-key-top"><span class="cp-key-icon">' +
-            iconMarkup +
-            '</span><span class="cp-key-led" aria-hidden="true"></span></span>' +
-            '<span class="cp-key-label">' +
-            escapeHtml(btnDef.label) +
-            "</span>" +
-            '<span class="cp-key-id">' +
-            escapeHtml(btnDef.actionID) +
-            "</span>";
-
-          btn.addEventListener("focus", function () {
-            selectInspectorAction(btnDef);
-          });
-          btn.addEventListener("click", function () {
-            executeAction(btnDef.key, "surface");
-          });
-
-          refs.keyGrid.appendChild(btn);
-        });
+      if (renderedDeckApp !== bank.id) {
+        buildDeckButtonsForBank(bank);
       }
+      updateDeckButtonsInPlace(bank);
 
       // Render rotary dial
       const d = bank.dial;
@@ -967,31 +1270,32 @@
       }
     }
 
-    function renderMcpButtons() {
+    function buildMcpButtonsForBank(bank) {
       if (!refs.mcpActions) return;
-      const bank = BANKS[state.activeApp];
       refs.mcpActions.innerHTML = "";
+      mcpButtonNodes = new Map();
 
       bank.buttons.forEach(function (btnDef) {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "cp-mcp-trigger";
-        btn.disabled = isButtonDisabled(btnDef.key);
         btn.innerHTML =
-          '<span class="cp-mcp-trigger-title">action_execute · ' +
-          escapeHtml(btnDef.label) +
-          '</span><span class="cp-mcp-trigger-id">' +
-          escapeHtml(btnDef.actionID) +
-          "</span>";
+          '<span class="cp-mcp-trigger-title" data-cp-mcp-title></span>' +
+          '<span class="cp-mcp-trigger-id" data-cp-mcp-id></span>';
         btn.addEventListener("click", function () {
-          triggerMcpAction(btnDef.actionID, {}, function () {
+          const spec = getMcpRequestSpecForButton(btnDef);
+          triggerMcpAction(spec.actionID, spec.parameters, spec.extraArgs, function () {
             return executeAction(btnDef.key, "mcp");
           });
-        });
+          if (btn.disabled && btnDef.focusFallbackKey) {
+            const fallback = mcpButtonNodes.get(btnDef.focusFallbackKey);
+            if (fallback && !fallback.disabled) fallback.focus();
+          }
+        }, { signal: signal });
         refs.mcpActions.appendChild(btn);
+        mcpButtonNodes.set(btnDef.key, btn);
       });
 
-      // Dial +step and Reset via MCP
       const d = bank.dial;
       const stepBtn = document.createElement("button");
       stepBtn.type = "button";
@@ -999,29 +1303,37 @@
       stepBtn.innerHTML =
         '<span class="cp-mcp-trigger-title">action_execute · ' +
         escapeHtml(d.title) +
-        " (+" +
-        d.largeStep +
+        " (" +
+        escapeHtml(d.mcpStepLabel) +
         ')</span><span class="cp-mcp-trigger-id">' +
         escapeHtml(d.actionID) +
         "</span>";
       stepBtn.addEventListener("click", function () {
-        const next = getDialValue() + d.largeStep;
-        triggerMcpAction(
-          d.actionID,
-          { delta: d.largeStep },
-          function () {
-            const out = setDialValue(next, "mcp", state.activeApp === "video");
-            return {
-              status: out.changed ? "succeeded" : "clamped",
-              actionID: d.actionID,
-              value: out.value,
-              formatted: d.format(out.value),
-              source: "mcp"
-            };
-          }
-        );
-      });
+        let reqParams = {};
+        let nextVal = getDialValue() + d.largeStep;
+        if (bank.id === "video") {
+          reqParams = { delta: d.largeStep };
+        } else if (bank.id === "daw") {
+          const ticks = 13; // ~+3.0 dB on 1/128 normalized travel
+          reqParams = { slot: "selected", value: ticks };
+          nextVal = getDialValue() + (ticks / 128) * (DAW_MAX_DB - DAW_MIN_DB);
+        } else {
+          reqParams = { amount: d.largeStep };
+        }
+        triggerMcpAction(d.actionID, reqParams, null, function () {
+          const out = setDialValue(nextVal, "mcp", bank.id === "video");
+          return {
+            status: out.changed ? "succeeded" : "clamped",
+            actionID: d.actionID,
+            value: bank.id === "daw" ? Number(((out.value - DAW_MIN_DB) / (DAW_MAX_DB - DAW_MIN_DB)).toFixed(3)) : out.value,
+            formatted: d.format(out.value),
+            source: "mcp",
+            illustrativeSimulation: true
+          };
+        });
+      }, { signal: signal });
       refs.mcpActions.appendChild(stepBtn);
+      mcpButtonNodes.set("__dialStep", stepBtn);
 
       const resetBtn = document.createElement("button");
       resetBtn.type = "button";
@@ -1033,21 +1345,28 @@
         escapeHtml(d.resetActionID) +
         "</span>";
       resetBtn.addEventListener("click", function () {
-        triggerMcpAction(d.resetActionID, {}, function () {
+        let resetParams = {};
+        if (bank.id === "daw") {
+          resetParams = { slot: "selected", value: DAW_UNITY_NORM };
+        } else if (bank.id === "system") {
+          resetParams = { value: d.neutral };
+        }
+        triggerMcpAction(d.resetActionID, resetParams, null, function () {
           const out = resetDial("mcp");
           out.source = "mcp";
           return out;
         });
-      });
+      }, { signal: signal });
       refs.mcpActions.appendChild(resetBtn);
+      mcpButtonNodes.set("__dialReset", resetBtn);
 
-      // Sensitive action on-device confirmation example
+      // Sensitive action on-device confirmation example (targetApplicationID beside call per MCP.md:7,393)
       const safetyBtn = document.createElement("button");
       safetyBtn.type = "button";
       safetyBtn.className = "cp-mcp-trigger cp-mcp-trigger--safety";
       safetyBtn.innerHTML =
         '<span class="cp-mcp-trigger-title">Preview On-Device Safety Gate · Sensitive Action</span>' +
-        '<span class="cp-mcp-trigger-id">mac.keyboard.type-text (waits for human Allow on Mac — never self-approved by AI)</span>';
+        '<span class="cp-mcp-trigger-id">mac.keyboard.type-text (targetApplicationID beside call — waits for human Allow on Mac)</span>';
       safetyBtn.addEventListener("click", function () {
         selectInspectorAction({
           label: "Type Text (On-Device Confirmation)",
@@ -1059,28 +1378,72 @@
         });
         triggerMcpAction(
           "mac.keyboard.type-text",
-          { text: "SCENE 12 TAKE 4", targetApplicationID: "com.apple.FinalCut" },
+          { text: "SCENE 12 TAKE 4" },
+          { targetApplicationID: "com.apple.FinalCut" },
           function () {
             announce("Sensitive action paused: requires physical approval on the Mac.");
             return {
               status: "pending_confirmation",
               actionID: "mac.keyboard.type-text",
+              targetApplicationID: "com.apple.FinalCut",
               confirmationRequiredOnMac: true,
               selfApprovalBlocked: true,
-              detail: "Waiting for on-device human confirmation in the CommandPost pill."
+              detail: "Illustrative waiting state: on a Mac, CommandPost displays the on-device confirmation pill until you physically click Allow or Cancel."
             };
           }
         );
-      });
+      }, { signal: signal });
       refs.mcpActions.appendChild(safetyBtn);
+      mcpButtonNodes.set("__safety", safetyBtn);
+
+      renderedMcpApp = bank.id;
+    }
+
+    function updateMcpButtonsInPlace(bank) {
+      bank.buttons.forEach(function (btnDef) {
+        const btn = mcpButtonNodes.get(btnDef.key);
+        if (!btn) return;
+        const disabled = isButtonDisabled(btnDef.key);
+        const wasFocused = document.activeElement === btn;
+        btn.disabled = disabled;
+
+        let label = btnDef.label;
+        let aid = btnDef.actionID;
+        if (btnDef.key === "tileWindow") {
+          const nextStep = getNextWindowLayoutAction();
+          label = nextStep.label;
+          aid = nextStep.actionID;
+        } else if (btnDef.key === "micMute") {
+          label = "Hold Mic Mute (MCP bounded refusal)";
+        }
+
+        const tEl = btn.querySelector("[data-cp-mcp-title]");
+        const idEl = btn.querySelector("[data-cp-mcp-id]");
+        const nextTitle = "action_execute · " + label;
+        if (tEl && tEl.textContent !== nextTitle) tEl.textContent = nextTitle;
+        if (idEl && idEl.textContent !== aid) idEl.textContent = aid;
+
+        if (wasFocused && disabled && btnDef.focusFallbackKey) {
+          const fallback = mcpButtonNodes.get(btnDef.focusFallbackKey);
+          if (fallback && !fallback.disabled) fallback.focus();
+        }
+      });
+    }
+
+    function renderMcpButtons() {
+      const bank = BANKS[state.activeApp];
+      if (renderedMcpApp !== bank.id) {
+        buildMcpButtonsForBank(bank);
+      }
+      updateMcpButtonsInPlace(bank);
     }
 
     function renderTimelineAndMonitor() {
+      if (disposed || !root.isConnected) return;
       const bank = BANKS[state.activeApp];
       if (refs.editorAppPill) refs.editorAppPill.textContent = bank.appName;
       if (refs.editorTc) refs.editorTc.textContent = formatTimecode(state.playhead);
 
-      // Neutral grade visual shift on preview monitor
       const brightness = Math.max(0.42, Math.min(1.75, 1 + state.gainEV * 0.55));
       const contrast = 1 + state.gainEV * 0.14;
       if (refs.previewGradeGroup) {
@@ -1090,8 +1453,7 @@
 
       if (refs.previewHudGain) {
         if (state.activeApp === "video") {
-          refs.previewHudGain.textContent =
-            "GAIN " + BANKS.video.dial.format(state.gainEV);
+          refs.previewHudGain.textContent = "GAIN " + BANKS.video.dial.format(state.gainEV);
         } else if (state.activeApp === "daw") {
           refs.previewHudGain.textContent =
             "A1 " + (state.dawMute ? "MUTED" : BANKS.daw.dial.format(state.faderDB));
@@ -1105,29 +1467,20 @@
         const parts = [];
         parts.push(state.playing ? "PLAYING" : "PAUSED");
         if (state.dawRecordArm) parts.push("REC ARM");
-        if (state.micMute) parts.push("MIC MUTED");
+        if (state.micMute) parts.push("MIC MUTED (HELD)");
         refs.previewHudState.textContent = parts.join(" · ");
         refs.previewHudState.className =
           "cp-hud-pill" + (state.dawRecordArm || state.micMute ? " cp-hud-pill--rec" : "");
       }
 
-      // Waveform scope overlay responds to Gain EV
       if (refs.previewScopesGroup) {
         refs.previewScopesGroup.setAttribute("opacity", state.scopes ? "0.92" : "0");
       }
       if (refs.previewScopePath) {
         const lift = -state.gainEV * 34;
         const pts = [
-          [26, 134],
-          [72, 118],
-          [120, 102],
-          [168, 88],
-          [220, 96],
-          [276, 76],
-          [328, 106],
-          [378, 122],
-          [424, 92],
-          [454, 128]
+          [26, 134], [72, 118], [120, 102], [168, 88], [220, 96],
+          [276, 76], [328, 106], [378, 122], [424, 92], [454, 128]
         ]
           .map(function (p) {
             const y = Math.max(24, Math.min(182, p[1] + lift));
@@ -1137,18 +1490,15 @@
         refs.previewScopePath.setAttribute("d", "M " + pts);
       }
 
-      // Window tile preview
       if (refs.editorStage) {
         refs.editorStage.classList.toggle("is-tile-left", state.windowLayout === "left");
         refs.editorStage.classList.toggle("is-tile-right", state.windowLayout === "right");
       }
 
-      // Search Console overlay
       if (refs.searchOverlay) {
         refs.searchOverlay.hidden = !state.searchConsoleOpen;
       }
 
-      // Timeline clips SVG (viewBox 0 0 560 116; track x: 16..544 = width 528)
       const trackX = 16;
       const trackW = 528;
       if (refs.timelineClips) {
@@ -1185,7 +1535,6 @@
         refs.timelineClips.innerHTML = html;
       }
 
-      // Timeline markers
       if (refs.timelineMarkers) {
         let mHtml = "";
         state.markers.forEach(function (m) {
@@ -1202,10 +1551,9 @@
         refs.timelineMarkers.innerHTML = mHtml;
       }
 
-      // Audio track meter width responds to faderDB & mute
       if (refs.timelineAudioBar) {
         const effectiveMuted = state.dawMute || state.sysMute;
-        const dbNorm = (state.faderDB + 24) / 30;
+        const dbNorm = (state.faderDB - DAW_MIN_DB) / (DAW_MAX_DB - DAW_MIN_DB);
         const volNorm = state.sysVolume / 100;
         const level = effectiveMuted ? 0.04 : Math.max(0.08, Math.min(1, dbNorm * 0.7 + volNorm * 0.3));
         refs.timelineAudioBar.setAttribute("width", (trackW * level).toFixed(1));
@@ -1215,7 +1563,6 @@
         );
       }
 
-      // Playhead line
       if (refs.timelinePlayhead) {
         const px = trackX + (state.playhead / DURATION_SEC) * trackW;
         refs.timelinePlayhead.setAttribute("transform", "translate(" + px.toFixed(1) + ", 0)");
@@ -1252,6 +1599,7 @@
     }
 
     function renderAll() {
+      if (disposed || !root.isConnected) return;
       refs.appBtns.forEach(function (b) {
         const active = b.dataset.cpApp === state.activeApp;
         b.setAttribute("aria-pressed", active ? "true" : "false");
@@ -1263,6 +1611,9 @@
     }
 
     function setActiveTab(tabName) {
+      if (state.micHoldActive && tabName !== "surface") {
+        releaseMicHold("switched tab");
+      }
       state.activeTab = tabName;
       refs.tabs.forEach(function (t) {
         const selected = t.dataset.cpTab === tabName;
@@ -1273,11 +1624,10 @@
       if (refs.panelMcp) refs.panelMcp.hidden = tabName !== "mcp";
     }
 
-    // Tab clicks & keyboard navigation (ArrowLeft / ArrowRight / Home / End)
     refs.tabs.forEach(function (tab, idx) {
       tab.addEventListener("click", function () {
         setActiveTab(tab.dataset.cpTab);
-      });
+      }, { signal: signal });
       tab.addEventListener("keydown", function (e) {
         let nextIdx = null;
         if (e.key === "ArrowRight") nextIdx = (idx + 1) % refs.tabs.length;
@@ -1289,14 +1639,14 @@
           refs.tabs[nextIdx].focus();
           setActiveTab(refs.tabs[nextIdx].dataset.cpTab);
         }
-      });
+      }, { signal: signal });
     });
 
-    // App switcher clicks
     refs.appBtns.forEach(function (btn) {
       btn.addEventListener("click", function () {
         const nextApp = btn.dataset.cpApp;
         if (!BANKS[nextApp] || nextApp === state.activeApp) return;
+        if (state.micHoldActive) releaseMicHold("switched bank");
         state.activeApp = nextApp;
         state.selectedAction = BANKS[nextApp].buttons[0];
         announce(
@@ -1305,10 +1655,9 @@
             " — button bank updated automatically."
         );
         renderAll();
-      });
+      }, { signal: signal });
     });
 
-    // Dial pointer drag & keyboard control
     if (refs.dialEl) {
       let dragging = false;
       let startX = 0;
@@ -1322,9 +1671,9 @@
         startX = e.clientX;
         startY = e.clientY;
         startVal = getDialValue();
-        refs.dialEl.setPointerCapture(e.pointerId);
+        try { refs.dialEl.setPointerCapture(e.pointerId); } catch (_) {}
         refs.dialEl.focus();
-      });
+      }, { signal: signal });
 
       refs.dialEl.addEventListener("pointermove", function (e) {
         if (!dragging) return;
@@ -1337,13 +1686,13 @@
         const shouldRecord = !undoCaptured && state.activeApp === "video";
         const out = setDialValue(next, "surface", shouldRecord);
         if (out.changed && shouldRecord) undoCaptured = true;
-      });
+      }, { signal: signal });
 
       function endDrag() {
         dragging = false;
       }
-      refs.dialEl.addEventListener("pointerup", endDrag);
-      refs.dialEl.addEventListener("pointercancel", endDrag);
+      refs.dialEl.addEventListener("pointerup", endDrag, { signal: signal });
+      refs.dialEl.addEventListener("pointercancel", endDrag, { signal: signal });
 
       refs.dialEl.addEventListener("keydown", function (e) {
         const d = BANKS[state.activeApp].dial;
@@ -1367,30 +1716,29 @@
           e.preventDefault();
           setDialValue(d.max, "surface", state.activeApp === "video");
         }
-      });
+      }, { signal: signal });
     }
 
     if (refs.dialDec) {
       refs.dialDec.addEventListener("click", function () {
         const d = BANKS[state.activeApp].dial;
         setDialValue(getDialValue() - d.step, "surface", state.activeApp === "video");
-      });
+      }, { signal: signal });
     }
 
     if (refs.dialInc) {
       refs.dialInc.addEventListener("click", function () {
         const d = BANKS[state.activeApp].dial;
         setDialValue(getDialValue() + d.step, "surface", state.activeApp === "video");
-      });
+      }, { signal: signal });
     }
 
     if (refs.dialReset) {
       refs.dialReset.addEventListener("click", function () {
         resetDial("surface");
-      });
+      }, { signal: signal });
     }
 
-    // Timeline scrubbing (pointer + keyboard)
     if (refs.timelineArea) {
       let scrubbing = false;
       function scrubToClientX(clientX) {
@@ -1412,18 +1760,18 @@
 
       refs.timelineArea.addEventListener("pointerdown", function (e) {
         scrubbing = true;
-        refs.timelineArea.setPointerCapture(e.pointerId);
+        try { refs.timelineArea.setPointerCapture(e.pointerId); } catch (_) {}
         scrubToClientX(e.clientX);
-      });
+      }, { signal: signal });
       refs.timelineArea.addEventListener("pointermove", function (e) {
         if (scrubbing) scrubToClientX(e.clientX);
-      });
+      }, { signal: signal });
       refs.timelineArea.addEventListener("pointerup", function () {
         scrubbing = false;
-      });
+      }, { signal: signal });
       refs.timelineArea.addEventListener("pointercancel", function () {
         scrubbing = false;
-      });
+      }, { signal: signal });
       refs.timelineArea.addEventListener("keydown", function (e) {
         if (e.key === "ArrowRight") {
           e.preventDefault();
@@ -1442,25 +1790,24 @@
           state.playhead = DURATION_SEC;
           renderTimelineAndMonitor();
         }
-      });
+      }, { signal: signal });
     }
 
-    // MCP log utility buttons
     if (refs.mcpCopyBtn) {
       refs.mcpCopyBtn.addEventListener("click", function () {
         if (!state.lastLogJson || !navigator.clipboard) {
-          announce("Trigger an MCP action first to copy its JSON payload.");
+          announce("Trigger an MCP action first to copy its JSON request payload.");
           return;
         }
         navigator.clipboard
-          .writeText(JSON.stringify(state.lastLogJson, null, 2))
+          .writeText(JSON.stringify(state.lastLogJson.request, null, 2))
           .then(function () {
-            announce("Copied latest MCP JSON request & response to clipboard.");
+            announce("Copied latest MCP action_execute JSON request to clipboard.");
           })
           .catch(function () {
             announce("Could not access clipboard in this browser context.");
           });
-      });
+      }, { signal: signal });
     }
 
     if (refs.mcpClearBtn) {
@@ -1468,7 +1815,7 @@
         if (refs.mcpLog) refs.mcpLog.innerHTML = "";
         state.lastLogJson = null;
         announce("Cleared MCP log.");
-      });
+      }, { signal: signal });
     }
 
     if (refs.resetDemoBtn) {
@@ -1491,14 +1838,25 @@
         state.windowHistory = [];
         state.sysMute = false;
         state.micMute = false;
+        state.micHoldActive = false;
         state.undoStack = [];
         announce("Sample timeline and controls reset.");
         renderAll();
-      });
+      }, { signal: signal });
     }
 
-    // Seed an initial explanatory MCP log item
+    if (reducedMotionQuery && typeof reducedMotionQuery.addEventListener === "function") {
+      reducedMotionQuery.addEventListener("change", function () {
+        if (state.playing) startPlaybackTimers();
+      }, { signal: signal });
+    }
+
+    window.addEventListener("blur", function () {
+      if (state.micHoldActive) releaseMicHold("window lost focus");
+    }, { signal: signal });
+
     if (refs.mcpLog) {
+      refs.mcpLog.innerHTML = "";
       const seed = document.createElement("div");
       seed.className = "cp-log-entry cp-log-entry--response";
       seed.innerHTML =
@@ -1508,7 +1866,7 @@
           protocolVersion: "2025-03-26",
           transport: "Streamable HTTP (127.0.0.1 loopback only)",
           tool: "action_execute",
-          hint: "Choose any action above to run the exact same CommandPost Action ID on the live editor."
+          note: "Requests match real CommandPost v3 action_execute payloads; responses below are illustrative browser simulations."
         }) +
         "</pre>";
       refs.mcpLog.appendChild(seed);
@@ -1518,14 +1876,69 @@
     renderAll();
   }
 
-  function boot() {
-    const roots = document.querySelectorAll("[data-cp-demo]");
-    roots.forEach(initDemo);
+  function disposeAll() {
+    Array.from(activeControllers).forEach(function (ctrl) {
+      ctrl.dispose();
+    });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", boot);
-  } else {
-    boot();
+  function scanAndMount() {
+    Array.from(activeControllers).forEach(function (ctrl) {
+      if (!ctrl.root.isConnected) {
+        ctrl.dispose();
+      }
+    });
+    const roots = document.querySelectorAll("[data-cp-demo]");
+    roots.forEach(function (root) {
+      if (root.isConnected && !mountedRoots.has(root)) {
+        initDemo(root);
+      }
+    });
+  }
+
+  if (window.__cpInteractiveDemoLoaded) {
+    if (typeof window.__cpInteractiveDemoRescan === "function") {
+      window.__cpInteractiveDemoRescan();
+    }
+    return;
+  }
+  window.__cpInteractiveDemoLoaded = true;
+  window.__cpInteractiveDemoRescan = scanAndMount;
+  window.__cpInteractiveDemoDisposeAll = disposeAll;
+
+  let scanQueued = false;
+  function scheduleScan() {
+    if (scanQueued) return;
+    scanQueued = true;
+    queueMicrotask(function () {
+      scanQueued = false;
+      scanAndMount();
+    });
+  }
+
+  if (typeof MutationObserver === "function") {
+    const observer = new MutationObserver(function (mutations) {
+      for (let i = 0; i < mutations.length; i++) {
+        if (mutations[i].addedNodes.length > 0 || mutations[i].removedNodes.length > 0) {
+          scheduleScan();
+          break;
+        }
+      }
+    });
+    const target = document.documentElement || document;
+    observer.observe(target, { childList: true, subtree: true });
+  }
+
+  document.addEventListener("DOMContentLoaded", scanAndMount);
+  window.addEventListener("load", scanAndMount);
+  window.addEventListener("pageshow", scanAndMount);
+  window.addEventListener("pagehide", disposeAll);
+  document.addEventListener("turbo:load", scanAndMount);
+  document.addEventListener("turbo:render", scanAndMount);
+  document.addEventListener("turbo:before-cache", disposeAll);
+  document.addEventListener("turbo:before-render", disposeAll);
+
+  if (document.readyState !== "loading") {
+    scanAndMount();
   }
 })();

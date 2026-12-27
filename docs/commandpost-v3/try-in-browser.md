@@ -83,7 +83,7 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
           <p class="cp-inspector-desc" data-cp-insp-desc>Toggles timeline playback and playhead motion.</p>
           <div class="cp-inspector-links">
             <span class="cp-helper-pill cp-helper-pill--helper" data-cp-insp-helper>Uses optional CommandPost Helper</span>
-            <a class="cp-doc-link" data-cp-insp-doc href="/commandpost-v3/integrations/#video-editing-colour-audio-post">Final Cut Pro Integration →</a>
+            <a class="cp-doc-link" data-cp-insp-doc href="/commandpost-v3/integrations/#video-editing-colour--audio-post">Final Cut Pro Integration →</a>
           </div>
         </div>
       </section>
@@ -93,12 +93,12 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
             <span class="cp-mcp-url">http://127.0.0.1:51626/mcp</span>
             <span class="cp-badge cp-badge--neutral">Localhost Only · Opt-In</span>
           </div>
-          <p class="cp-mcp-note"><strong>Action + MCP parity:</strong> AI clients call <code>action_execute</code> with the exact same verified CommandPost Action IDs used by Tab 1, updating the same workspace below.</p>
+          <p class="cp-mcp-note"><strong>Action + MCP parity:</strong> AI clients call <code>action_execute</code> with the exact same verified CommandPost Action IDs used by Tab 1, updating the same workspace below. Request payloads match real CommandPost v3 calls; logged replies and waiting pills are illustrative browser simulations.</p>
           <div class="cp-mcp-actions" data-cp-mcp-actions role="group" aria-label="MCP action_execute triggers"></div>
           <div class="cp-mcp-log-head">
-            <span class="cp-mcp-log-title">Live JSON-RPC Request / Response Log</span>
+            <span class="cp-mcp-log-title">Live JSON-RPC Request / Illustrative Response Log</span>
             <div class="cp-mcp-log-tools">
-              <button type="button" class="cp-mini-btn cp-mini-btn--light" data-cp-mcp-copy>Copy Last JSON</button>
+              <button type="button" class="cp-mini-btn cp-mini-btn--light" data-cp-mcp-copy>Copy Last Request</button>
               <button type="button" class="cp-mini-btn cp-mini-btn--light" data-cp-mcp-clear>Clear</button>
             </div>
           </div>
@@ -212,11 +212,11 @@ Switch between the **Virtual Control Surface** tab and the **MCP Client** tab be
 
 ## Why Action + MCP Parity Matters
 
-In **CommandPost v3**, every action is registered once in a shared catalogue and exposed consistently across:
+In **CommandPost v3**, supported assignable actions are registered once in a shared catalogue and exposed consistently across:
 
 - **Direct Hardware Control Surfaces** — 74 dedicated hardware models across 25 brands (see [Control Surfaces](/commandpost-v3/control-surfaces/)).
-- **Apple Companion Devices** — iPhone, iPad, Apple Watch and Apple Vision Pro connected directly over your local network or cable with mutual TLS 1.3 key-pinning (see [Security & Architecture](/commandpost-v3/security/)).
+- **Apple Companion Devices** — iPhone, iPad and Apple Vision Pro connected directly over your local network or cable with mutual TLS 1.3 key-pinning, plus Apple Watch relayed through your paired iPhone (see [Security & Architecture](/commandpost-v3/security/)).
 - **Embedded Host Panels & Search Console** — native panels inside Final Cut Pro, DaVinci Resolve, Adobe Premiere Pro, Adobe Photoshop and Avid Media Composer (see [Integrations](/commandpost-v3/integrations/)).
-- **Local Model Context Protocol (MCP)** — opt-in loopback server (`127.0.0.1`) so Claude, Codex, Copilot or local models trigger the exact same Action IDs with scoped credentials and on-device human confirmation for sensitive actions.
+- **Local Model Context Protocol (MCP)** — opt-in loopback server (`127.0.0.1`) so Claude, Codex, Copilot or local models can trigger supported assignable Action IDs with scoped credentials, while macOS permission grants, companion pairing and on-device sensitive-action approvals remain strictly under human control on your Mac.
 
 Ready to install? See [Buy on Mac App Store](/commandpost-v3/buy/) or review [What Needs CommandPost Helper](/commandpost-v3/helper/#what-needs-commandpost-helper).

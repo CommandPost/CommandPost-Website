@@ -101,23 +101,23 @@ Your single CommandPost v3 purchase includes companion control surfaces across A
   <div class="cp-pairing-step" role="listitem">
     <span class="cp-pairing-num" aria-hidden="true">1</span>
     <h4>Install on Mac &amp; Companion</h4>
-    <p>Install CommandPost v3 on your Apple silicon Mac and on your iPhone, iPad, Apple Watch or Apple Vision Pro using your single Universal Purchase.</p>
+    <p>Install CommandPost v3 on your Apple silicon Mac and on your iPhone, iPad or Apple Vision Pro using your single Universal Purchase. <em>(For Apple Watch, install the Watch app via your paired iPhone.)</em></p>
   </div>
   <div class="cp-pairing-step" role="listitem">
     <span class="cp-pairing-num" aria-hidden="true">2</span>
     <h4>Scan or Enter Pairing Code</h4>
-    <p>Open <strong>Settings › iPhone, iPad and Apple Vision Pro</strong> on your Mac to generate a single-use 5-minute code, then scan the QR code or enter it on your companion.</p>
+    <p>Open <strong>Settings › iPhone, iPad and Apple Vision Pro</strong> on your Mac to generate a single-use 5-minute code, then scan or enter it on your iPhone, iPad or Vision Pro. <em>(Apple Watch connects automatically through your paired iPhone.)</em></p>
   </div>
   <div class="cp-pairing-step" role="listitem">
     <span class="cp-pairing-num" aria-hidden="true">3</span>
     <h4>Verify Matching Digits &amp; Approve</h4>
-    <p>Confirm the 6-digit verification code matches on both screens and click <strong>Allow</strong> on your Mac to pin both devices over mutual TLS 1.3.</p>
+    <p>Confirm the 6-digit verification code matches on both screens and click <strong>Allow</strong> on your Mac to pin your iPhone, iPad or Vision Pro over mutual TLS 1.3.</p>
   </div>
 </div>
 
-- **CommandPost for iPhone & iPad:** Touch button grids with live bank switching and artwork, continuous colour grading wheels, customisable multi-touch and Apple Pencil gestures, and Live A/V Output & 2D Scopes monitoring.
-- **CommandPost for Apple Watch:** Independent banks on your wrist with Digital Crown encoder, Double Tap and clutched wrist motion, relayed automatically through your paired iPhone.
-- **CommandPost for Apple Vision Pro:** Native visionOS control surface supporting Wi-Fi and the Apple Vision Pro Developer Strap cable, Shared Space and dual-hand Full Space gestures with safety clutch, Live A/V Output & interactive NLE window streaming (including HDR, 360° and stereoscopic timelines), and volumetric **3D Colour Cube** and **3D Hectorscope** scopes.
+- **CommandPost for iPhone & iPad:** Direct local-network or cable pairing over mutual TLS 1.3, touch button grids with live bank switching and artwork, continuous colour grading wheels, customisable multi-touch and Apple Pencil gestures, and Live A/V Output & 2D Scopes monitoring.
+- **CommandPost for Apple Watch:** Independent banks on your wrist with Digital Crown encoder, Double Tap and clutched wrist motion, relayed automatically through your paired iPhone's authenticated TLS 1.3 connection (no separate Mac pairing code or A/V streaming on Watch).
+- **CommandPost for Apple Vision Pro:** Direct native visionOS control surface supporting Wi-Fi and the Apple Vision Pro Developer Strap cable over mutual TLS 1.3, Shared Space and dual-hand Full Space gestures with safety clutch, Live A/V Output & interactive NLE window streaming (including HDR, 360° and stereoscopic timelines), and volumetric **3D Colour Cube** and **3D Hectorscope** scopes.
 
 See [Security & Architecture](/commandpost-v3/security/) for details on mutual TLS 1.3 key-pinning and 6-digit verification, [What Needs CommandPost Helper](/commandpost-v3/helper/#what-needs-commandpost-helper) for sandbox vs Helper capabilities, or [Try CommandPost in Your Browser](/commandpost-v3/try-in-browser/) to explore a virtual touch deck right now.
 

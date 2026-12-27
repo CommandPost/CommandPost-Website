@@ -8,8 +8,44 @@
         }
     }
 </script>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 <style>
+    /* Keep header links within laptop and tablet viewports without horizontal scroll */
+    @media (min-width: 768px) and (max-width: 1400px) {
+        #retype-header > .container {
+            max-width: 100%;
+            min-width: 0;
+        }
+        #retype-header > .container > div:has(#retype-branding-logo) {
+            width: auto !important;
+            flex-shrink: 0;
+        }
+        #retype-header > .container > div:has(#retype-header-nav) {
+            min-width: 0;
+            flex: 1 1 auto;
+        }
+        #retype-header-nav {
+            min-width: 0;
+            overflow-x: auto;
+            scrollbar-width: none;
+        }
+        #retype-header-nav::-webkit-scrollbar {
+            display: none;
+        }
+        #retype-header-nav ul {
+            padding-left: 0.75rem !important;
+        }
+        #retype-header-nav li {
+            margin-right: 0.75rem !important;
+        }
+    }
+    @media (min-width: 768px) and (max-width: 1180px) {
+        #retype-header-nav li > a > svg {
+            display: none !important;
+        }
+        #retype-header-nav li {
+            margin-right: 0.6rem !important;
+        }
+    }
     /* Hide Logos on Mobile */
     @media (max-width: 959px) {
         img.rightLogo {
@@ -44,6 +80,10 @@
     .fa-star {
         font-size: 20px;
         color: #ccc;
+    }
+    .fa-star::before {
+        content: "\2605";
+        font-style: normal;
     }
     .fa-star.checked {
         color: orange;

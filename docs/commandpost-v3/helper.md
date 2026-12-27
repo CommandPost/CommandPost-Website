@@ -50,16 +50,16 @@ You do not need **CommandPost Helper** to start using CommandPost v3. The table 
 
 | Feature / Capability | Standalone (App Sandbox) | Needs CommandPost Helper | Notes |
 | --- | :---: | :---: | --- |
-| **iPhone, iPad, Apple Watch & Apple Vision Pro Companions** | Yes | — | Local-network mutual TLS 1.3 pairing, layouts, gestures & A/V streaming work standalone. *(Individual buttons assigned to Accessibility/shortcut actions still need Helper.)* |
+| **iPhone, iPad, Apple Watch & Apple Vision Pro Companions** | Yes | — | Direct local-network mutual TLS 1.3 pairing & Live A/V streaming work standalone on iPhone, iPad and Apple Vision Pro; Apple Watch relays standalone through your paired iPhone. *(Individual buttons assigned to Accessibility/shortcut actions or remote window input still need Helper.)* |
 | **Direct USB, HID, MIDI & Ethernet Control Surfaces** | Yes | — | Hardware connections, artwork, displays, motorised faders, DAW Bridge & Virtual Surface work standalone. |
 | **Built-in Media Extensions (RAW & Cinema Formats)** | Yes | — | Bundled inside `CommandPost.app` for native playback & Metal GPU RAW decoding. |
-| **Sandboxed Media, FCPXML, AAF, OTIO & QC Toolkits** | Yes | — | Marker Toolbox, Metaburner, Auto Sequence, Titles to Keywords, ASC MHL, Audio Mixer & Scopes run sandboxed. |
+| **Sandboxed Media, FCPXML, AAF, OTIO & QC Toolkits** | Yes (file workflows) | Current-project capture | Marker Toolbox, Metaburner, Auto Sequence, Titles to Keywords, ASC MHL, Audio Mixer, Scopes and **AAF / OTIO file operations** run sandboxed. Capturing the current Final Cut Pro project directly for AAF/send workflows uses Helper and the Workflow Extension. |
 | **MIDI, OSC, HTTP, OBS, Slack, Discord & Studio Lighting** | Yes | — | CoreMIDI, OSC 1.0, Keychain-backed HTTP, OBS WebSocket 5, Elgato Key Light, Home Assistant & WLED run sandboxed. |
 | **Local MCP Server & External Action Bridge** | Yes | — | Opt-in loopback (`127.0.0.1`) server runs in the main app; individual actions that drive other apps via Accessibility/input use Helper. |
 | **macOS Accessibility Automation (Menus, Inspectors, Windows)** | — | **Yes** | Required to click menu bar items, adjust Final Cut Pro Inspector / Colour controls, or tile/manage other apps' windows. |
-| **Keyboard Shortcuts, Text Typing & Pointer Events** | — | **Yes** | Required to post keyboard shortcuts, held-key input or pointer drags into other apps. Supports macOS 27.3+ per-app **Choose Apps** grants (see [Security & Architecture](/commandpost-v3/security/#macos-per-app-permissions-sandbox-boundary)). |
+| **Keyboard Shortcuts, Text Typing & Pointer Events** | — | **Yes** | Required to post keyboard shortcuts, held-key input or pointer drags into other apps. Supports macOS 27.3+ per-app **Choose Apps** grants (see [Security & Architecture](/commandpost-v3/security/#macos-per-app-permissions--sandbox-boundary)). |
 | **Host Scripting (Resolve Studio, After Effects, Capture One, InDesign)** | — | **Yes** | Runs fixed, signed host-scripted actions for supported creative apps outside the App Sandbox. |
-| **Sony Timecode Repair Media Sidecars** | — | **Yes** | Reads external media sidecar files outside the App Sandbox. |
+| **Sony Timecode Repair Media Sidecars** | Granted camera folder | Automatic sidecar reads & send | **Repair Sony Timecode in FCPXML File** works standalone when you choose a user-granted camera media folder; automatic sidecar reads beside media and send/conversion workflows use Helper. |
 | **Apple Motion Finder Quick Look Previews** | — | **Yes** | Renders Finder thumbnails and animated Quick Look previews for `.motn`, `.moti`, `.moef` and `.motr` files. |
 | **Blackmagic DeckLink / UltraStudio & AJA SDI/HDMI Output** | — | **Yes** | Hardware video playout runs via isolated Helper bridges alongside your installed vendor driver. |
 | **Adobe Mercury Transmit Plug-in Pairing** | Manual **Allow** | Auto-pair | Works standalone with a one-time **Allow** click in CommandPost; Helper verifies Adobe's code signature to pair automatically. |

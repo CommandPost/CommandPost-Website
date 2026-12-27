@@ -13,7 +13,7 @@ nav:
     mode: pages # Pro key required: icons on pages only, so section headings sit flush left
 
 links:
-- text: Try in Browser
+- text: Demo
   link: /commandpost-v3/try-in-browser.md
   icon: browser
 
