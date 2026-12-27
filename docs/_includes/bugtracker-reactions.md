@@ -1,0 +1,1 @@
+- [Loupedeck CT displays remain black after macOS wakes from sleep despite CommandPost reporting connected (December 26, 2026)](https://github.com/CommandPost/CommandPost/issues/3674)

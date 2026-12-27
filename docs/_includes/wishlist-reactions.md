@@ -1,1 +1,1 @@
-- [Add deep support for Adobe InDesign (December 23, 2026)](https://github.com/CommandPost/CommandPost/issues/3668)
+- [Audio mixer ducking (December 26, 2026)](https://github.com/CommandPost/CommandPost/issues/3672)
