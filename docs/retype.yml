@@ -13,6 +13,10 @@ nav:
     mode: pages # Pro key required: icons on pages only, so section headings sit flush left
 
 links:
+- text: Demo
+  link: /commandpost-v3/try-in-browser.md
+  icon: browser
+
 - text: Buy
   link: /commandpost-v3/buy.md
   icon: desktop-download

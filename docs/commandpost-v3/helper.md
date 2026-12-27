@@ -44,6 +44,26 @@ You don't have to install **CommandPost Helper** to use CommandPost v3 — core 
 - **Blackmagic DeckLink & UltraStudio output:** Output the CommandPost A/V Output Monitor to Blackmagic hardware (requires Blackmagic Desktop Video).
 - **Automatic Adobe Mercury Transmit pairing:** Automatically pair the optional Adobe Mercury Transmit plug-in after verifying Adobe's code signature (without the Helper, you simply click **Allow** once in CommandPost instead).
 
+### What Needs CommandPost Helper?
+
+You do not need **CommandPost Helper** to start using CommandPost v3. The table below summarises which companion, control-surface and macOS capabilities work standalone inside Apple's Mac App Store App Sandbox versus which ones use the optional signed and notarised Helper:
+
+| Feature / Capability | Standalone (App Sandbox) | Needs CommandPost Helper | Notes |
+| --- | :---: | :---: | --- |
+| **iPhone, iPad, Apple Watch & Apple Vision Pro Companions** | Yes | — | Direct local-network mutual TLS 1.3 pairing & Live A/V streaming work standalone on iPhone, iPad and Apple Vision Pro; Apple Watch relays standalone through your paired iPhone. *(Individual buttons assigned to Accessibility/shortcut actions or remote window input still need Helper.)* |
+| **Direct USB, HID, MIDI & Ethernet Control Surfaces** | Yes | — | Hardware connections, artwork, displays, motorised faders, DAW Bridge & Virtual Surface work standalone. |
+| **Built-in Media Extensions (RAW & Cinema Formats)** | Yes | — | Bundled inside `CommandPost.app` for native playback & Metal GPU RAW decoding. |
+| **Sandboxed Media, FCPXML, AAF, OTIO & QC Toolkits** | Yes (file workflows) | Current-project capture | Marker Toolbox, Metaburner, Auto Sequence, Titles to Keywords, ASC MHL, Audio Mixer, Scopes and **AAF / OTIO file operations** run sandboxed. Capturing the current Final Cut Pro project directly for AAF/send workflows uses Helper and the Workflow Extension. |
+| **MIDI, OSC, HTTP, OBS, Slack, Discord & Studio Lighting** | Yes | — | CoreMIDI, OSC 1.0, Keychain-backed HTTP, OBS WebSocket 5, Elgato Key Light, Home Assistant & WLED run sandboxed. |
+| **Local MCP Server & External Action Bridge** | Yes | — | Opt-in loopback (`127.0.0.1`) server runs in the main app; individual actions that drive other apps via Accessibility/input use Helper. |
+| **macOS Accessibility Automation (Menus, Inspectors, Windows)** | — | **Yes** | Required to click menu bar items, adjust Final Cut Pro Inspector / Colour controls, or tile/manage other apps' windows. |
+| **Keyboard Shortcuts, Text Typing & Pointer Events** | — | **Yes** | Required to post keyboard shortcuts, held-key input or pointer drags into other apps. Supports macOS 27.3+ per-app **Choose Apps** grants (see [Security & Architecture](/commandpost-v3/security/#macos-per-app-permissions--sandbox-boundary)). |
+| **Host Scripting (Resolve Studio, After Effects, Capture One, InDesign)** | — | **Yes** | Runs fixed, signed host-scripted actions for supported creative apps outside the App Sandbox. |
+| **Sony Timecode Repair Media Sidecars** | Granted camera folder | Automatic sidecar reads & send | **Repair Sony Timecode in FCPXML File** works standalone when you choose a user-granted camera media folder; automatic sidecar reads beside media and send/conversion workflows use Helper. |
+| **Apple Motion Finder Quick Look Previews** | — | **Yes** | Renders Finder thumbnails and animated Quick Look previews for `.motn`, `.moti`, `.moef` and `.motr` files. |
+| **Blackmagic DeckLink / UltraStudio & AJA SDI/HDMI Output** | — | **Yes** | Hardware video playout runs via isolated Helper bridges alongside your installed vendor driver. |
+| **Adobe Mercury Transmit Plug-in Pairing** | Manual **Allow** | Auto-pair | Works standalone with a one-time **Allow** click in CommandPost; Helper verifies Adobe's code signature to pair automatically. |
+
 ### Installing & Updating CommandPost Helper
 
 1. Download `CommandPost-Helper-<version>-<build>.dmg` matching your installed CommandPost v3 version and build from [GitHub Releases](https://github.com/CommandPost/CommandPost/releases).
@@ -121,10 +141,4 @@ CommandPost v3 connects directly to most hardware control surfaces without needi
 
 Older releases on the same [GitHub Releases](https://github.com/CommandPost/CommandPost/releases) page (`2.1.0` and earlier, such as `CommandPost_2.1.0.dmg`) are legacy open-source **CommandPost v2** releases, which are no longer actively maintained. See [CommandPost v2 Download](/commandpost-v2/download/) for details.
 
-You don't HAVE to install the CommandPost Helper to use CommandPost - but if you don't install it, you can't use any Accessibility features.
-
-The Helper also runs host scripts (for apps like After Effects, Capture One and DaVinci Resolve), reads media sidecar files for Sony Timecode Repair, renders Apple Motion Quick Look previews, outputs to Blackmagic DeckLink and UltraStudio devices, and automatically pairs the optional Adobe Mercury Transmit plug-in after checking Adobe's code signature (without the Helper, you just click Allow once in CommandPost instead).
-
-Once installed, the Helper automatically installs matching updates when idle. The other optional companion installers (Adobe Mercury Transmit, the Apple Motion plug-ins for DaVinci Resolve, Premiere Pro and Media Composer, and the Stream Deck, Logitech Options+ and Raycast plugins) are on the same [GitHub Releases](https://github.com/CommandPost/CommandPost/releases) page.
-
-For full feature details and supported host versions, see [Integrations](/commandpost-v3/integrations/), [Control Surfaces](/commandpost-v3/control-surfaces/) and [System Requirements](/commandpost-v3/system-requirements/).
+For full feature details, security architecture and supported host versions, see [Security & Architecture](/commandpost-v3/security/), [Integrations](/commandpost-v3/integrations/), [Control Surfaces](/commandpost-v3/control-surfaces/) and [System Requirements](/commandpost-v3/system-requirements/).
