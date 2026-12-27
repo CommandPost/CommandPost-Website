@@ -1,1 +1,0 @@
-- [Audio mixer ducking (December 26, 2026)](https://github.com/CommandPost/CommandPost/issues/3672)
